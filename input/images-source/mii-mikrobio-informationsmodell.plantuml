@@ -36,7 +36,7 @@ class Befund {
   Klinischer Bezugszeitpunkt: Zeitpunkt[1]
   Quelle Bezugszeitpunkt: Coding[0..1]
   Dokumentationszeitpunkt: Zeitpunkt[0..1]
-  Anforderung: Referenz[0..1]
+  Anforderung: Referenz[1..*]
   Befundinterpret: Referenz[0..*]
   Beurteilung: Text[0..1]
 }

@@ -144,9 +144,9 @@
         "id": "mii-lm-mikrobio-logical-model-de.Anforderung",
         "path": "mii-lm-mikrobio-logical-model-de.Anforderung",
         "short": "Anforderung",
-        "definition": "Zugrunde liegende Laboranforderung.",
-        "min": 0,
-        "max": "1",
+        "definition": "Zugrunde liegende Laboranforderung; ein Befund kann mehrere Anforderungen zusammenfassen.",
+        "min": 1,
+        "max": "*",
         "type": [
           {
             "code": "Reference",
