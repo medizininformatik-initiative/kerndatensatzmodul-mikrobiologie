@@ -21,12 +21,15 @@ ordinalen Code. Ein solcher Befund gehört in die allgemeine Mikroskopie, obwohl
 die Färbung zielgerichtet ist, denn die Antwort ist dann das gesehene Objekt. Die
 Skala folgt der Unterscheidung, sie begründet sie nicht.
 
-Beide Profile antworten `Detected` / `Not detected`, und getrennt bleiben sie
-durch das Subjekt, über das sie sprechen: Die
+Wie die
 [Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html)
-benennt eine Erregerspezies, dieses Profil ein mikroskopisch sichtbares Objekt —
-Wirtszellen, eine morphologische Form, einen Parasiten — und führt die Menge mit,
-in der es gesehen wurde.
+antwortet dieses Profil `Detected` / `Not detected`; getrennt sind beide durch das
+Verfahren. Was am Mikroskop erkannt wird, gefärbt oder lichtmikroskopisch, gehört
+hierher, auch wenn der Code einen Erreger nennt. Molekulare, immunologische
+(auch Immunfluoreszenz) und biochemische Verfahren sowie die gezielte Kultur
+gehören in die Spezifische Bestimmung. Warum die Mikroskopie die Ausnahme vom
+methodenneutralen Modell ist, steht unter [Profilauswahl und
+Abgrenzung](profilauswahl-und-abgrenzung.html#own-profile).
 
 ### Färbung
 

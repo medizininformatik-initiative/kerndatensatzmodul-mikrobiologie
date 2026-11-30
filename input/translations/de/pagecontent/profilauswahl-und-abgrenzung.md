@@ -9,6 +9,7 @@ Dass ein Profil unter mehreren Bereichen auftaucht, ist Absicht. Das Modell ist
 methodenneutral: *wie* eine Untersuchung durchgeführt wurde, steht in
 `Observation.method` und nicht in der Wahl eines anderen Profils. Die Spezifische
 Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.
+Einzige Ausnahme ist die Mikroskopie, siehe [unten](#own-profile).
 
 **Kultur**
 
@@ -51,6 +52,8 @@ Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.
 
 ### Warum manche Verfahren ein eigenes Profil haben und andere nicht
 
+<a id="own-profile"></a>
+
 Ein Profil wird durch die **Fragestellung und den Ergebnistyp** bestimmt, nicht
 durch das Verfahren. Deshalb fällt die Antwort bei qualitativen und quantitativen
 Ergebnissen unterschiedlich aus, was auf den ersten Blick inkonsequent wirkt:
@@ -65,9 +68,16 @@ Ergebnissen unterschiedlich aus, was auf den ersten Blick inkonsequent wirkt:
 * **Kultur** ist aus demselben Grund eigenständig: ihr Ergebnis ist weder ein
   Organismus noch nachgewiesen/nicht nachgewiesen, sondern Wachstum oder kein
   Wachstum.
+* **Mikroskopie** ist die Ausnahme. Ein gezielter mikroskopischer Nachweis
+  antwortet zwar auch `Detected` / `Not detected`, trägt aber die Färbung und eine
+  Menge bezogen auf das Gesichtsfeld, und sein Ziel ist oft kein Erreger
+  (Leukozyten, Clue Cells). Er ist deshalb Spezifische Mikroskopie, auch wenn der
+  Code einen Erreger nennt, etwa *Giardia* oder *Plasmodium*. Immunfluoreszenz
+  zählt als immunologisches Verfahren zur Spezifischen Bestimmung, auch wenn sie
+  am Mikroskop abgelesen wird.
 
-Die Regel ist also jedes Mal dieselbe; nur die Zahl der unterscheidbaren
-Ergebnisräume ist verschieden.
+Bis auf die Mikroskopie ist die Regel also jedes Mal dieselbe; nur die Zahl der
+unterscheidbaren Ergebnisräume ist verschieden.
 
 ### Ein Testcode, zwei Profile
 
@@ -213,7 +223,8 @@ Mikroskopie.
 
 | Fragestellung | Profil | `Observation.code` | `Observation.value` |
 |---|---|---|---|
-| Ist ein vordefiniertes Ziel nachweisbar? (nicht kulturell) | Spezifische Bestimmung | LOINC-Nachweistest, z. B. `105904-7` | `Detected` / `Not detected` |
+| Ist ein vordefiniertes Ziel nachweisbar? (molekular, immunologisch oder biochemisch) | Spezifische Bestimmung | LOINC-Nachweistest, z. B. `105904-7` | `Detected` / `Not detected` |
+| Ist ein vordefiniertes Objekt mikroskopisch nachweisbar? | Spezifische Mikroskopie | LOINC-Präsenzcode mit Färbung oder Mikroskopie, z. B. `104404-9` | `Detected` / `Not detected` |
 | Ist ein vordefinierter Mikroorganismus da, kulturell gesucht? | Spezifische Bestimmung | LOINC-Kulturtest, z. B. `13316-5` | `Detected` / `Not detected` |
 | Ist ein Resistenzgen nachweisbar? | Resistenzmechanismen / Determinanten | LOINC-Determinante, z. B. `48813-0` | `Detected` / `Not detected` |
 | Wie empfindlich ist ein identifiziertes Isolat gegen eine Substanz? | Empfindlichkeit | LOINC `[Susceptibility]`, z. B. `29258-1` | MHK als `Quantity`, Bewertung in `interpretation` (S / I / R) |

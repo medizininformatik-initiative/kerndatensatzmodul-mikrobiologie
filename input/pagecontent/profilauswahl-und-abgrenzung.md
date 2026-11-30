@@ -7,7 +7,8 @@ Detection, susceptibility testing and classification are different diagnostic st
 A profile appears under more than one area on purpose. The model is
 method-neutral: how an investigation was performed is stated in
 `Observation.method`, not by choosing a different profile. Specific determination
-therefore serves the molecular bench and the serology bench alike.
+therefore serves the molecular bench and the serology bench alike. Microscopy is
+the one exception; see [below](#own-profile).
 
 **Culture**
 
@@ -50,6 +51,8 @@ therefore serves the molecular bench and the serology bench alike.
 
 ### Why some techniques get their own profile and others do not
 
+<a id="own-profile"></a>
+
 A profile is defined by the **question asked and the type of its result**, not by
 the technique. That is why the answer differs between qualitative and
 quantitative results, which can look inconsistent at first sight:
@@ -63,9 +66,16 @@ quantitative results, which can look inconsistent at first sight:
   separate profiles.
 * **Culture** is separate again for the same reason: its result is neither an
   organism nor detected/not-detected, but growth or no growth.
+* **Microscopy** is the exception. A targeted microscopic detection also answers
+  `Detected` / `Not detected`, but it carries the stain and an amount related to
+  the field of view, and its target is often not a pathogen (leukocytes, clue
+  cells). It is therefore specific microscopy even when the code names a
+  pathogen, such as *Giardia* or *Plasmodium*. Immunofluorescence counts as an
+  immunological technique and belongs to specific determination, even though it
+  is read under the microscope.
 
-So the rule is the same in each case; only the number of distinct result spaces
-differs.
+Apart from microscopy, the rule is the same in each case; only the number of
+distinct result spaces differs.
 
 ### One test code, two profiles
 
@@ -210,7 +220,8 @@ The question decides the profile, not whether an amount is present.
 
 | Question | Profile | `Observation.code` | `Observation.value` |
 |---|---|---|---|
-| Is a predefined target detectable? (non-culture) | Specific determination | LOINC detection test, e.g. `105904-7` | `Detected` / `Not detected` |
+| Is a predefined target detectable? (molecular, immunological or biochemical) | Specific determination | LOINC detection test, e.g. `105904-7` | `Detected` / `Not detected` |
+| Is a predefined object visible under the microscope? | Specific microscopy | LOINC presence code with a stain or microscopy, e.g. `104404-9` | `Detected` / `Not detected` |
 | Is a predefined microorganism there, sought by culture? | Specific determination | LOINC culture test, e.g. `13316-5` | `Detected` / `Not detected` |
 | Is a resistance gene detectable? | Resistance mechanisms / determinants | LOINC determinant, e.g. `48813-0` | `Detected` / `Not detected` |
 | How susceptible is an identified isolate to a substance? | Susceptibility | LOINC `[Susceptibility]`, e.g. `29258-1` | MIC as `Quantity`, assessment in `interpretation` (S / I / R) |

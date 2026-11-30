@@ -20,11 +20,15 @@ a finding belongs in general microscopy even though the stain is targeted,
 because the answer is then the object seen. The scale follows the distinction; it
 does not define it.
 
-Both profiles answer `Detected` / `Not detected`, and they stay apart for the
-subject they speak about: [Specific
-determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html)
-names a pathogen species, this one a microscopically visible object — host cells,
-a morphological form, a parasite — and carries the amount in which it was seen.
+Like [Specific
+determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html),
+this profile answers `Detected` / `Not detected`; the technique separates the two.
+Whatever is recognised under the microscope, stained or by light microscopy,
+belongs here, even when the code names a pathogen. Molecular, immunological
+(including immunofluorescence) and biochemical techniques and targeted culture
+belong to specific determination. Why microscopy is the exception to the
+method-neutral model is explained under [Profile Selection and
+Delimitation](profilauswahl-und-abgrenzung.html#own-profile).
 
 ### Staining
 
