@@ -1,7 +1,7 @@
 MII_IG_Mikrobiologie : Validation Results
 =========================================
 
-err = 0, warn = 62, info = 232
+err = 0, warn = 65, info = 232
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.mikrobiologie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-mikrobio)
  Build Errors : 0 / 1 / 0
@@ -17,7 +17,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-antigen-antikoerper-quantitativ : 0 / 0 / 6
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-aviditaet : 0 / 0 / 5
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-bartlett-score : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-ct-wert : 0 / 0 / 5
+ /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-ct-wert : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-empfindlichkeit : 0 / 0 / 6
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-keimzahl : 0 / 0 / 6
@@ -25,10 +25,10 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-keimzahl-semiquantitativ : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-mikroskopie : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-mikroskopie-gram-kokken-wenig : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-molekulare-pathogenlast : 0 / 0 / 6
+ /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-molekulare-pathogenlast : 0 / 1 / 6
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-mrgn-klasse : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-mrgn-klasse-negativ : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-nugent-score : 0 / 0 / 5
+ /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-nugent-score : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-resistenzkategorie-vre-negativ : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/Observation-mii-exa-mikrobio-resistenzmechanismen-determinanten : 0 / 0 / 4
@@ -175,37 +175,38 @@ INFORMATION: Observation/mii-exa-mikrobio-allgemeine-kultur-methodenneutral: Obs
 == fsh-generated/resources/Observation-mii-exa-mikrobio-antigen-antikoerper-quantitativ.json ==
 INFORMATION: Observation/mii-exa-mikrobio-antigen-antikoerper-quantitativ: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-antigen-antikoerper-quantitativ: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-antigen-antikoerper-quantitativ: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-antigen-antikoerper-quantitativ: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-antigen-antikoerper-quantitativ: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-antigen-antikoerper-quantitativ: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-aviditaet.json ==
 INFORMATION: Observation/mii-exa-mikrobio-aviditaet: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-aviditaet: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-aviditaet: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-aviditaet: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-bartlett-score.json ==
 INFORMATION: Observation/mii-exa-mikrobio-bartlett-score: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-bartlett-score: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
 == fsh-generated/resources/Observation-mii-exa-mikrobio-ct-wert.json ==
 INFORMATION: Observation/mii-exa-mikrobio-ct-wert: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-ct-wert: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-ct-wert: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-ct-wert: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-mikrobio-ct-wert: Observation.value.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 == fsh-generated/resources/Observation-mii-exa-mikrobio-empfindlichkeit.json ==
 INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.json ==
 INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit-nur-kategorie: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-empfindlichkeit-nur-kategorie: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
 == fsh-generated/resources/Observation-mii-exa-mikrobio-keimzahl.json ==
 INFORMATION: Observation/mii-exa-mikrobio-keimzahl: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-keimzahl: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-keimzahl: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-keimzahl: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-keimzahl: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-keimzahl: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-keimzahl-katheterspitze.json ==
 INFORMATION: Observation/mii-exa-mikrobio-keimzahl-katheterspitze: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-keimzahl-katheterspitze: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-keimzahl-katheterspitze: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-keimzahl-katheterspitze: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-keimzahl-katheterspitze: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-keimzahl-katheterspitze: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.json ==
 INFORMATION: Observation/mii-exa-mikrobio-keimzahl-semiquantitativ: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-keimzahl-semiquantitativ: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
@@ -218,8 +219,9 @@ INFORMATION: Observation/mii-exa-mikrobio-mikroskopie-gram-kokken-wenig: Observa
 == fsh-generated/resources/Observation-mii-exa-mikrobio-molekulare-pathogenlast.json ==
 INFORMATION: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.value.ofType(Quantity).code: Unknown Code '1/mL' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
+INFORMATION: Observation/mii-exa-mikrobio-molekulare-pathogenlast: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-mrgn-klasse.json ==
 INFORMATION: Observation/mii-exa-mikrobio-mrgn-klasse: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-mrgn-klasse: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
@@ -229,7 +231,8 @@ INFORMATION: Observation/mii-exa-mikrobio-mrgn-klasse-negativ: Observation.code.
 == fsh-generated/resources/Observation-mii-exa-mikrobio-nugent-score.json ==
 INFORMATION: Observation/mii-exa-mikrobio-nugent-score: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-nugent-score: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-nugent-score: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-nugent-score: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-mikrobio-nugent-score: Observation.value.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 == fsh-generated/resources/Observation-mii-exa-mikrobio-resistenzkategorie-vre-negativ.json ==
 INFORMATION: Observation/mii-exa-mikrobio-resistenzkategorie-vre-negativ: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-resistenzkategorie-vre-negativ: Observation.code.coding[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status|2027.0.0-ballot2 (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -263,10 +266,10 @@ INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-kinyoun-zweipl
 == fsh-generated/resources/Observation-mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld.json ==
 INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).low.code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).high.code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).low.code: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld: Observation.component[0].value.ofType(Range).high.code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-titer.json ==
 INFORMATION: Observation/mii-exa-mikrobio-titer: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-titer: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
@@ -285,28 +288,28 @@ INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-02-identifikation: Obser
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-meropenem: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-meropenem: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-meropenem: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-meropenem: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-meropenem: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-meropenem: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-05-mrgn-klasse: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-urin-05-mrgn-klasse: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
@@ -319,8 +322,8 @@ INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-02-identifikation: Observ
 == fsh-generated/resources/Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.json ==
 INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
-INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
+INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit: Observation.value.ofType(Quantity).code: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/Organization-mii-exa-mikrobio-labor.json ==
 == fsh-generated/resources/Patient-mii-exa-mikrobio-patient.json ==
 == fsh-generated/resources/SearchParameter-ObservationInterpretation.json ==
@@ -493,18 +496,18 @@ INFORMATION: ValueSet.where(id = 'mii-vs-mikrobio-allgemeine-bestimmung-ergebnis
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-allgemeine-mikroskopie-tests-loinc.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-antigen-antikoerper-methode-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum.json ==
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[6]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[7]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[8]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[9]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-WARNING: ValueSet.where(id = 'mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 1.0.2
-Information: X-Request-Id: 4f967fc6-91ee-496e-8548-417b2471ec78
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[6]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[7]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[8]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[9]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: ValueSet.where(id = 'mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
+Information: X-Request-Id: 648c5eb9-24d1-4aec-b971-5c9e55504298
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-antigen-antikoerper-quantitative-tests-loinc.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-aviditaet-ergebnis.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-aviditaet-tests-loinc.json ==
@@ -515,45 +518,45 @@ Information: X-Request-Id: 4f967fc6-91ee-496e-8548-417b2471ec78
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-detected-not-detected-equivocal-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-detected-not-detected-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-empfindlichkeit-einheiten-ucum.json ==
-INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-WARNING: ValueSet.where(id = 'mii-vs-mikrobio-empfindlichkeit-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 1.0.2
-Information: X-Request-Id: ad5c769c-a12f-40e7-bfff-30d2d3e87dcd
+INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: ValueSet.where(id = 'mii-vs-mikrobio-empfindlichkeit-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
+Information: X-Request-Id: e02bdf92-6f2a-4b76-b496-4647a014e580
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-empfindlichkeit-genotyp-loinc.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-empfindlichkeit-methode-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-empfindlichkeit-phenotyp-loinc.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-faerbung-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-keimzahl-einheiten-ucum.json ==
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[6]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-WARNING: ValueSet.where(id = 'mii-vs-mikrobio-keimzahl-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 1.0.2
-Information: X-Request-Id: 188832ae-0bb2-4f76-8f11-16652990296c
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[6]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: ValueSet.where(id = 'mii-vs-mikrobio-keimzahl-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
+Information: X-Request-Id: 674af097-48f1-467a-86a2-7fb974df9ba7
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-keimzahl-loinc.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-kultur-ergebnis-snomed.json ==
 INFORMATION: ValueSet/mii-vs-mikrobio-kultur-ergebnis-snomed: ValueSet.compose.include[0]: This SNOMED-CT based include has some concepts with semantic tags (FSN terms) and some without (preferred terms) - check that this is what is intended (examples for FSN: [No growth (qualifier value)] and examples for no FSN: [Organism growth, Equivocal result])
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum.json ==
-INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-WARNING: ValueSet.where(id = 'mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 1.0.2
-Information: X-Request-Id: 560daf24-1ac6-4a3a-930b-a5e2eef94ed4
+INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: ValueSet.where(id = 'mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
+Information: X-Request-Id: 1df860eb-c226-4701-aa48-4f2d490e52c0
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum.json ==
-INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|1.0.2
-WARNING: ValueSet.where(id = 'mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 1.0.2
-Information: X-Request-Id: c51e2314-125a-4a29-b8ed-b0b3b7b278b7
+INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[2]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: ValueSet.where(id = 'mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
+Information: X-Request-Id: b4ca41f6-f65f-40fb-9108-cb994cb4c898
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-molekulare-pathogenlast-methode-snomed.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-molekulare-pathogenlast-tests-loinc.json ==
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-morphologie-ergebnis-snomed.json ==

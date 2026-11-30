@@ -26,8 +26,8 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 ","Dokumentationszeitpunkt","Zeitpunkt, zu dem der Befund freigegeben bzw. verfügbar gemacht wurde.","","","","","","","","","",,,,,"",,,,"mii-lm-mikrobio-logical-model-de.Dokumentationszeitpunkt",0,1,"",""
 "mii-lm-mikrobio-logical-model-de.Beurteilung","mii-lm-mikrobio-logical-model-de.Beurteilung","","","",0,1,"","","","string {[]} {[]}
 ","Beurteilung","Zusammenfassende Beurteilung des Labors im Freitext, etwa wenn sich die Aussage erst aus mehreren Einzelergebnissen ergibt.","","","","","","","","","",,,,,"",,,,"mii-lm-mikrobio-logical-model-de.Beurteilung",0,1,"",""
-"mii-lm-mikrobio-logical-model-de.Anforderung","mii-lm-mikrobio-logical-model-de.Anforderung","","","",0,1,"","","","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/ServiceRequest]]}
-","Anforderung","Zugrunde liegende Laboranforderung.","","","","","","","","","",,,,,"",,,,"mii-lm-mikrobio-logical-model-de.Anforderung",0,1,"",""
+"mii-lm-mikrobio-logical-model-de.Anforderung","mii-lm-mikrobio-logical-model-de.Anforderung","","","",1,*,"","","","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/ServiceRequest]]}
+","Anforderung","Zugrunde liegende Laboranforderung; ein Befund kann mehrere Anforderungen zusammenfassen.","","","","","","","","","",,,,,"",,,,"mii-lm-mikrobio-logical-model-de.Anforderung",1,*,"",""
 "mii-lm-mikrobio-logical-model-de.Befundinterpret","mii-lm-mikrobio-logical-model-de.Befundinterpret","","","",0,*,"","","","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/Practitioner]]}
 ","Befundinterpret","Person, die den Befund fachlich beurteilt und verantwortet.","","","","","","","","","",,,,,"",,,,"mii-lm-mikrobio-logical-model-de.Befundinterpret",0,*,"",""
 "mii-lm-mikrobio-logical-model-de.Probenmaterial","mii-lm-mikrobio-logical-model-de.Probenmaterial","","","",0,*,"","","","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/Specimen]]}

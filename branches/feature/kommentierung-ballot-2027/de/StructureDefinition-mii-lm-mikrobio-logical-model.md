@@ -40,7 +40,7 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 
 ** Summary **
 
-Mandatory: 0 element(4 nested mandatory elements)
+Mandatory: 0 element(5 nested mandatory elements)
 
 **Structures**
 
@@ -64,7 +64,7 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 
 ** Summary **
 
-Mandatory: 0 element(4 nested mandatory elements)
+Mandatory: 0 element(5 nested mandatory elements)
 
 **Structures**
 
@@ -90,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
   "title" : "MII LM Mikrobio Befund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T17:02:44+00:00",
+  "date" : "2026-11-30T18:28:19+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -226,9 +226,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "id" : "mii-lm-mikrobio-logical-model-de.Anforderung",
       "path" : "mii-lm-mikrobio-logical-model-de.Anforderung",
       "short" : "Anforderung",
-      "definition" : "Zugrunde liegende Laboranforderung.",
-      "min" : 0,
-      "max" : "1",
+      "definition" : "Zugrunde liegende Laboranforderung; ein Befund kann mehrere Anforderungen zusammenfassen.",
+      "min" : 1,
+      "max" : "*",
       "type" : [{
         "code" : "Reference",
         "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/ServiceRequest"]
