@@ -69,6 +69,19 @@ Description: "Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Co
       SCALE_TYP = "LP7751-3" and
       METHOD_TYP = "LP6393-5" and
       STATUS = "ACTIVE"
+// 2026-11-30 ergaenzt: dasselbe fuer die Lichtmikroskopie (LP6398-4
+// Microscopy.light), die gleichrangige Methode neben LP6393-5. Anlass war
+// 108163-7 (Giardia sp [Presence] in Stool by Light microscopy) aus derselben
+// Rueckfrage (#130). Ebenfalls auf CLASS = MICRO beschraenkt; die
+// Urinanalytik-Codes (z. B. 20457-8, CLASS UA) bleiben draussen (#134).
+// Gemessen am 2026-11-30 gegen tx.fhir.org: 47 Codes, u. a. Plasmodium sp,
+// Trichomonas, Hefen und Bakterien in einzelnen Materialien.
+* include codes from system $loinc
+    where CLASS = "LP7819-8" and
+      PROPERTY = "LP217195-9" and
+      SCALE_TYP = "LP7751-3" and
+      METHOD_TYP = "LP6398-4" and
+      STATUS = "ACTIVE"
 // Unter LOINC 2.83 traegt 107527-4 keine Methode mehr (bis 2.82: Gram stain) und
 // faellt damit aus den Filtern oben. Einzeln aufgenommen (HDB-1051).
 * $loinc#107527-4 "Clue cells [Presence] in Vaginal fluid"
