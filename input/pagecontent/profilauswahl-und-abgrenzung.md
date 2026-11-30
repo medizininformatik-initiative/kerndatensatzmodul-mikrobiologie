@@ -206,13 +206,14 @@ microscopy.
 
 #### Assigning microscopy findings
 
-The question decides the profile, not whether an amount is present.
+Whether an amount is present does not change the profile; the amount always goes
+in `component[menge]`.
 
 | Finding | Profile | `code` | `value` | Amount |
 |---|---|---|---|---|
 | Gram-negative cocci | General microscopy | `105059-0` | `18383003 \|Gram-negative coccus\|` | – |
 | Gram-negative cocci, ++ of +++ | General microscopy | `105059-0` | `18383003 \|Gram-negative coccus\|` | `441517005 \|Present two plus out of three plus\|` |
-| Giardia, sought specifically | Specific microscopy | `104405-6` | `260373001 \|Detected\|` | optional |
+| Giardia, sought specifically under the microscope | Specific microscopy | `104404-9` (cysts), `104405-6` (trophozoites) | `260373001 \|Detected\|` | optional |
 | Giardia, open investigation | General determination | `41852-5` | `78181009 \|Giardia duodenalis\|`, method microscopy | – |
 | *P. falciparum* in a blood smear, ++ | General determination | `41852-5` | `30020004 \|Plasmodium falciparum\|`, method microscopy | `441517005 \|Present two plus out of three plus\|` |
 

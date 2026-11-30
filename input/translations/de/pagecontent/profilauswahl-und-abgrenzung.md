@@ -209,13 +209,14 @@ Mikroskopie.
 
 #### Mikroskopische Befunde zuordnen
 
-Über das Profil entscheidet die Fragestellung, nicht ob eine Menge vorliegt.
+Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in
+`component[menge]`.
 
 | Befund | Profil | `code` | `value` | Menge |
 |---|---|---|---|---|
 | gramnegative Kokken | Allgemeine Mikroskopie | `105059-0` | `18383003 \|Gram-negative coccus\|` | – |
 | gramnegative Kokken, ++ von +++ | Allgemeine Mikroskopie | `105059-0` | `18383003 \|Gram-negative coccus\|` | `441517005 \|Present two plus out of three plus\|` |
-| Giardia, gezielt gesucht | Spezifische Mikroskopie | `104405-6` | `260373001 \|Detected\|` | optional |
+| Giardia, gezielt mikroskopisch gesucht | Spezifische Mikroskopie | `104404-9` (Zysten), `104405-6` (Trophozoiten) | `260373001 \|Detected\|` | optional |
 | Giardia, offene Untersuchung | Allgemeine Bestimmung | `41852-5` | `78181009 \|Giardia duodenalis\|`, Methode Mikroskopie | – |
 | *P. falciparum* im Blutausstrich, ++ | Allgemeine Bestimmung | `41852-5` | `30020004 \|Plasmodium falciparum\|`, Methode Mikroskopie | `441517005 \|Present two plus out of three plus\|` |
 
