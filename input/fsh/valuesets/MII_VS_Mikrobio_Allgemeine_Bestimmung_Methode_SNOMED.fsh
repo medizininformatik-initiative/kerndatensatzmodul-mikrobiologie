@@ -14,6 +14,23 @@ Description: "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasi
 // identification"). Ohne diesen Code waere sequenzierungsbasierte
 // Identifizierung nicht kodierbar.
 * $sct#1304162005 "Nucleic acid sequencing technique (qualifier value)"
+// Automatisierte biochemische Identifizierung (z. B. VITEK, Phoenix).
+// Unter den Techniken (Qualifier Values), aus denen dieses ValueSet sonst
+// kodiert, gibt es keinen Code; die HL7 EU Lab Semantic Workgroup hat einen
+// angefordert (s. unten). Bis dahin die Prozedur unter 386053000 |Evaluation
+// procedure|, die das FHIR-Kern-ValueSet observation-methods einschliesst; das
+// EU-IG verwendet denselben Code. 53465007 ist ein Kind von 108264004
+// |Microbial identification kit method|; darunter stehen auch Codes einzelner
+// Systeme und manueller Kits (z. B. 46144006 Microscan, 49411005 API 20E),
+// aufzunehmen, sobald ein Labor sie belegt.
+* $sct#53465007 "Microbial identification, automated and semiautomated methods (procedure)"
+// Typisierung: Das Ergebnis kann unterhalb der Art liegen, denn das
+// Organismen-ValueSet umfasst auch Biovare und Serovare. Wer einen Biovar oder
+// Serovar bestimmt, gibt das Typisierungsverfahren an. Biotyping kommt aus der
+// Ballot-Kommentierung, Serotyping ist der in der Routine haeufigere Fall,
+// etwa bei Salmonellen.
+* $sct#264788002 "Biotyping (qualifier value)"
+* $sct#258075003 "Serotyping (qualifier value)"
 
 // FEHLT IN SNOMED, im Datenmodell angefordert: "Targeted rapid biochemical
 // microbial detection technique" fuer die manuelle biochemische Identifizierung
@@ -22,4 +39,5 @@ Description: "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasi
 // dieses ValueSet, nicht in das der Spezifischen Bestimmung. Naechstliegender
 // vorhandener Code ist 23093004 "Microbial identification, Minitek biochemical
 // differentiation disk method", der aber ein einzelnes Testsystem benennt.
+// Bis der angeforderte Code existiert: 53465007 (oben).
 
