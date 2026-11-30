@@ -28,7 +28,7 @@ Both halves are microscopy; what separates them is the question and the type of 
 
 LOINC usually mirrors that distinction in the scale — nominal where the answer is the object, ordinal where it is a presence — but not reliably. For some stains only the nominal form exists: rhodamine-auramine has no ordinal code at all. Such a finding belongs in general microscopy even though the stain is targeted, because the answer is then the object seen. The scale follows the distinction; it does not define it.
 
-Both profiles answer `Detected` / `Not detected`, and they stay apart for the subject they speak about: [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) names a pathogen species, this one a microscopically visible object — host cells, a morphological form, a parasite — and carries the amount in which it was seen.
+Like [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md), this profile answers `Detected` / `Not detected`; the technique separates the two. Whatever is recognised under the microscope, stained or by light microscopy, belongs here, even when the code names a pathogen. Molecular, immunological (including immunofluorescence) and biochemical techniques and targeted culture belong to specific determination. Why microscopy is the exception to the method-neutral model is explained under [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md#own-profile).
 
 ### Staining
 
@@ -209,7 +209,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
   "title" : "MII PR Mikrobio Spezifische Mikroskopie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T16:49:40+00:00",
+  "date" : "2026-11-30T17:02:44+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

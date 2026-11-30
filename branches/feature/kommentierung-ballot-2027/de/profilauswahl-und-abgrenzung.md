@@ -14,7 +14,7 @@ Nachweis, Empfindlichkeitstestung und Klassifikation sind unterschiedliche diagn
 
 ### Welche Profile gehören zu meinem Laborbereich?
 
-Dass ein Profil unter mehreren Bereichen auftaucht, ist Absicht. Das Modell ist methodenneutral: **wie** eine Untersuchung durchgeführt wurde, steht in `Observation.method` und nicht in der Wahl eines anderen Profils. Die Spezifische Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.
+Dass ein Profil unter mehreren Bereichen auftaucht, ist Absicht. Das Modell ist methodenneutral: **wie** eine Untersuchung durchgeführt wurde, steht in `Observation.method` und nicht in der Wahl eines anderen Profils. Die Spezifische Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen. Einzige Ausnahme ist die Mikroskopie, siehe [unten](#own-profile).
 
 **Kultur**
 
@@ -65,8 +65,9 @@ Ein Profil wird durch die **Fragestellung und den Ergebnistyp** bestimmt, nicht 
 * **Qualitativer Nachweis** hat einen einzigen Ergebnisraum — `Detected` / `Not detected` —, gleich ob das Ziel per PCR oder per Immunoassay gefunden wurde. Ein Profil genügt; `Observation.method` nennt das Verfahren.
 * **Quantitative Messung** nicht. Kopien pro Milliliter, eine Konzentration und eine Verdünnungsstufe sind verschiedene Ergebnisräume mit verschiedenen Einheiten — molekulare Pathogenlast, quantitative Antigen-/Antikörpertests und Titer sind deshalb eigene Profile.
 * **Kultur** ist aus demselben Grund eigenständig: ihr Ergebnis ist weder ein Organismus noch nachgewiesen/nicht nachgewiesen, sondern Wachstum oder kein Wachstum.
+* **Mikroskopie** ist die Ausnahme. Ein gezielter mikroskopischer Nachweis antwortet zwar auch `Detected` / `Not detected`, trägt aber die Färbung und eine Menge bezogen auf das Gesichtsfeld, und sein Ziel ist oft kein Erreger (Leukozyten, Clue Cells). Er ist deshalb Spezifische Mikroskopie, auch wenn der Code einen Erreger nennt, etwa **Giardia** oder **Plasmodium**. Immunfluoreszenz zählt als immunologisches Verfahren zur Spezifischen Bestimmung, auch wenn sie am Mikroskop abgelesen wird.
 
-Die Regel ist also jedes Mal dieselbe; nur die Zahl der unterscheidbaren Ergebnisräume ist verschieden.
+Bis auf die Mikroskopie ist die Regel also jedes Mal dieselbe; nur die Zahl der unterscheidbaren Ergebnisräume ist verschieden.
 
 ### Ein Testcode, zwei Profile
 
@@ -127,13 +128,13 @@ Eine ungerichtete Speziesidentifizierung gehört nicht in die Allgemeine Mikrosk
 
 #### Mikroskopische Befunde zuordnen
 
-Über das Profil entscheidet die Fragestellung, nicht ob eine Menge vorliegt.
+Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in `component[menge]`.
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | gramnegative Kokken | Allgemeine Mikroskopie | `105059-0` | `18383003 \|Gram-negative coccus\|` | – |
 | gramnegative Kokken, ++ von +++ | Allgemeine Mikroskopie | `105059-0` | `18383003 \|Gram-negative coccus\|` | `441517005 \|Present two plus out of three plus\|` |
-| Giardia, gezielt gesucht | Spezifische Mikroskopie | `104405-6` | `260373001 \|Detected\|` | optional |
+| Giardia, gezielt mikroskopisch gesucht | Spezifische Mikroskopie | `104404-9`(Zysten),`104405-6`(Trophozoiten) | `260373001 \|Detected\|` | optional |
 | Giardia, offene Untersuchung | Allgemeine Bestimmung | `41852-5` | `78181009 \|Giardia duodenalis\|`, Methode Mikroskopie | – |
 | **P. falciparum**im Blutausstrich, ++ | Allgemeine Bestimmung | `41852-5` | `30020004 \|Plasmodium falciparum\|`, Methode Mikroskopie | `441517005 \|Present two plus out of three plus\|` |
 
@@ -141,7 +142,8 @@ Eine ungerichtete Speziesidentifizierung gehört nicht in die Allgemeine Mikrosk
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| Ist ein vordefiniertes Ziel nachweisbar? (nicht kulturell) | Spezifische Bestimmung | LOINC-Nachweistest, z. B.`105904-7` | `Detected`/`Not detected` |
+| Ist ein vordefiniertes Ziel nachweisbar? (molekular, immunologisch oder biochemisch) | Spezifische Bestimmung | LOINC-Nachweistest, z. B.`105904-7` | `Detected`/`Not detected` |
+| Ist ein vordefiniertes Objekt mikroskopisch nachweisbar? | Spezifische Mikroskopie | LOINC-Präsenzcode mit Färbung oder Mikroskopie, z. B.`104404-9` | `Detected`/`Not detected` |
 | Ist ein vordefinierter Mikroorganismus da, kulturell gesucht? | Spezifische Bestimmung | LOINC-Kulturtest, z. B.`13316-5` | `Detected`/`Not detected` |
 | Ist ein Resistenzgen nachweisbar? | Resistenzmechanismen / Determinanten | LOINC-Determinante, z. B.`48813-0` | `Detected`/`Not detected` |
 | Wie empfindlich ist ein identifiziertes Isolat gegen eine Substanz? | Empfindlichkeit | LOINC`[Susceptibility]`, z. B.`29258-1` | MHK als`Quantity`, Bewertung in`interpretation`(S / I / R) |

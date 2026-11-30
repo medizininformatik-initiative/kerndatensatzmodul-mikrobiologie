@@ -44,7 +44,7 @@ Mengen-ValueSet der Mikroskopie: der semiquantitative Wert, mit dem ein mikrosko
   "title" : "MII VS Mikrobio Mikroskopie Semiquantitativ [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T16:49:40+00:00",
+  "date" : "2026-11-30T17:02:44+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

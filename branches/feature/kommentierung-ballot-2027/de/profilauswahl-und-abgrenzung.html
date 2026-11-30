@@ -345,7 +345,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Dass ein Profil unter mehreren Bereichen auftaucht, ist Absicht. Das Modell ist
 methodenneutral: <em>wie</em> eine Untersuchung durchgeführt wurde, steht in
 <code class="language-plaintext highlighter-rouge">Observation.method</code> und nicht in der Wahl eines anderen Profils. Die Spezifische
-Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.</p>
+Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.
+Einzige Ausnahme ist die Mikroskopie, siehe <a href="#own-profile">unten</a>.</p>
 
 <p><strong>Kultur</strong></p>
 
@@ -405,6 +406,8 @@ Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.
 
 <h3 id="warum-manche-verfahren-ein-eigenes-profil-haben-und-andere-nicht">Warum manche Verfahren ein eigenes Profil haben und andere nicht</h3>
 
+<p><a id="own-profile"></a></p>
+
 <p>Ein Profil wird durch die <strong>Fragestellung und den Ergebnistyp</strong> bestimmt, nicht
 durch das Verfahren. Deshalb fällt die Antwort bei qualitativen und quantitativen
 Ergebnissen unterschiedlich aus, was auf den ersten Blick inkonsequent wirkt:</p>
@@ -420,10 +423,17 @@ Titer sind deshalb eigene Profile.</li>
   <li><strong>Kultur</strong> ist aus demselben Grund eigenständig: ihr Ergebnis ist weder ein
 Organismus noch nachgewiesen/nicht nachgewiesen, sondern Wachstum oder kein
 Wachstum.</li>
+  <li><strong>Mikroskopie</strong> ist die Ausnahme. Ein gezielter mikroskopischer Nachweis
+antwortet zwar auch <code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code>, trägt aber die Färbung und eine
+Menge bezogen auf das Gesichtsfeld, und sein Ziel ist oft kein Erreger
+(Leukozyten, Clue Cells). Er ist deshalb Spezifische Mikroskopie, auch wenn der
+Code einen Erreger nennt, etwa <em>Giardia</em> oder <em>Plasmodium</em>. Immunfluoreszenz
+zählt als immunologisches Verfahren zur Spezifischen Bestimmung, auch wenn sie
+am Mikroskop abgelesen wird.</li>
 </ul>
 
-<p>Die Regel ist also jedes Mal dieselbe; nur die Zahl der unterscheidbaren
-Ergebnisräume ist verschieden.</p>
+<p>Bis auf die Mikroskopie ist die Regel also jedes Mal dieselbe; nur die Zahl der
+unterscheidbaren Ergebnisräume ist verschieden.</p>
 
 <h3 id="ein-testcode-zwei-profile">Ein Testcode, zwei Profile</h3>
 
@@ -579,7 +589,8 @@ Mikroskopie.</p>
 
 <h4 id="mikroskopische-befunde-zuordnen">Mikroskopische Befunde zuordnen</h4>
 
-<p>Über das Profil entscheidet die Fragestellung, nicht ob eine Menge vorliegt.</p>
+<p>Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in
+<code class="language-plaintext highlighter-rouge">component[menge]</code>.</p>
 
 <table>
   <thead>
@@ -607,9 +618,9 @@ Mikroskopie.</p>
       <td><code class="language-plaintext highlighter-rouge">441517005 \|Present two plus out of three plus\|</code></td>
     </tr>
     <tr>
-      <td>Giardia, gezielt gesucht</td>
+      <td>Giardia, gezielt mikroskopisch gesucht</td>
       <td>Spezifische Mikroskopie</td>
-      <td><code class="language-plaintext highlighter-rouge">104405-6</code></td>
+      <td><code class="language-plaintext highlighter-rouge">104404-9</code> (Zysten), <code class="language-plaintext highlighter-rouge">104405-6</code> (Trophozoiten)</td>
       <td><code class="language-plaintext highlighter-rouge">260373001 \|Detected\|</code></td>
       <td>optional</td>
     </tr>
@@ -643,9 +654,15 @@ Mikroskopie.</p>
   </thead>
   <tbody>
     <tr>
-      <td>Ist ein vordefiniertes Ziel nachweisbar? (nicht kulturell)</td>
+      <td>Ist ein vordefiniertes Ziel nachweisbar? (molekular, immunologisch oder biochemisch)</td>
       <td>Spezifische Bestimmung</td>
       <td>LOINC-Nachweistest, z. B. <code class="language-plaintext highlighter-rouge">105904-7</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code></td>
+    </tr>
+    <tr>
+      <td>Ist ein vordefiniertes Objekt mikroskopisch nachweisbar?</td>
+      <td>Spezifische Mikroskopie</td>
+      <td>LOINC-Präsenzcode mit Färbung oder Mikroskopie, z. B. <code class="language-plaintext highlighter-rouge">104404-9</code></td>
       <td><code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code></td>
     </tr>
     <tr>
@@ -1020,7 +1037,7 @@ MRGN-Klasse
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 16:49+0000">2026-11-30</span>
+          Erstellt <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -370,7 +370,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>A profile appears under more than one area on purpose. The model is
 method-neutral: how an investigation was performed is stated in
 <code class="language-plaintext highlighter-rouge">Observation.method</code>, not by choosing a different profile. Specific determination
-therefore serves the molecular bench and the serology bench alike.</p>
+therefore serves the molecular bench and the serology bench alike. Microscopy is
+the one exception; see <a href="#own-profile">below</a>.</p>
 
 <p><strong>Culture</strong></p>
 
@@ -430,6 +431,8 @@ therefore serves the molecular bench and the serology bench alike.</p>
 
 <h3 id="why-some-techniques-get-their-own-profile-and-others-do-not">Why some techniques get their own profile and others do not</h3>
 
+<p><a id="own-profile"></a></p>
+
 <p>A profile is defined by the <strong>question asked and the type of its result</strong>, not by
 the technique. That is why the answer differs between qualitative and
 quantitative results, which can look inconsistent at first sight:</p>
@@ -444,10 +447,17 @@ molecular pathogen load, quantitative antigen/antibody testing and titre are
 separate profiles.</li>
   <li><strong>Culture</strong> is separate again for the same reason: its result is neither an
 organism nor detected/not-detected, but growth or no growth.</li>
+  <li><strong>Microscopy</strong> is the exception. A targeted microscopic detection also answers
+<code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code>, but it carries the stain and an amount related to
+the field of view, and its target is often not a pathogen (leukocytes, clue
+cells). It is therefore specific microscopy even when the code names a
+pathogen, such as <em>Giardia</em> or <em>Plasmodium</em>. Immunofluorescence counts as an
+immunological technique and belongs to specific determination, even though it
+is read under the microscope.</li>
 </ul>
 
-<p>So the rule is the same in each case; only the number of distinct result spaces
-differs.</p>
+<p>Apart from microscopy, the rule is the same in each case; only the number of
+distinct result spaces differs.</p>
 
 <h3 id="one-test-code-two-profiles">One test code, two profiles</h3>
 
@@ -602,7 +612,8 @@ microscopy.</p>
 
 <h4 id="assigning-microscopy-findings">Assigning microscopy findings</h4>
 
-<p>The question decides the profile, not whether an amount is present.</p>
+<p>Whether an amount is present does not change the profile; the amount always goes
+in <code class="language-plaintext highlighter-rouge">component[menge]</code>.</p>
 
 <table>
   <thead>
@@ -630,9 +641,9 @@ microscopy.</p>
       <td><code class="language-plaintext highlighter-rouge">441517005 \|Present two plus out of three plus\|</code></td>
     </tr>
     <tr>
-      <td>Giardia, sought specifically</td>
+      <td>Giardia, sought specifically under the microscope</td>
       <td>Specific microscopy</td>
-      <td><code class="language-plaintext highlighter-rouge">104405-6</code></td>
+      <td><code class="language-plaintext highlighter-rouge">104404-9</code> (cysts), <code class="language-plaintext highlighter-rouge">104405-6</code> (trophozoites)</td>
       <td><code class="language-plaintext highlighter-rouge">260373001 \|Detected\|</code></td>
       <td>optional</td>
     </tr>
@@ -666,9 +677,15 @@ microscopy.</p>
   </thead>
   <tbody>
     <tr>
-      <td>Is a predefined target detectable? (non-culture)</td>
+      <td>Is a predefined target detectable? (molecular, immunological or biochemical)</td>
       <td>Specific determination</td>
       <td>LOINC detection test, e.g. <code class="language-plaintext highlighter-rouge">105904-7</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code></td>
+    </tr>
+    <tr>
+      <td>Is a predefined object visible under the microscope?</td>
+      <td>Specific microscopy</td>
+      <td>LOINC presence code with a stain or microscopy, e.g. <code class="language-plaintext highlighter-rouge">104404-9</code></td>
       <td><code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code></td>
     </tr>
     <tr>
@@ -1040,7 +1057,7 @@ MRGN class
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 16:49+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

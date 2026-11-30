@@ -6,7 +6,7 @@ The method used should generally be given via `Observation.method` where it is k
 
 For the delimitation against susceptibility testing and classification, and for code selection, see [Profile selection and delimitation](profilauswahl-und-abgrenzung.html).
 
-Investigations without a predefined target, where the result is the naming of the identified pathogen, are represented via [General determination](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.html).
+Investigations without a predefined target, where the result is the naming of the identified pathogen, are represented via [General determination](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.html). Targeted microscopic detection is represented via [Specific microscopy](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html); immunofluorescence belongs here.
 
 ### Position in the diagnostic chain
 
