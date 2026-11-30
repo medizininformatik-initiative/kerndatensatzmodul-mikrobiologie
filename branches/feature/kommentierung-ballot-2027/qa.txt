@@ -3,7 +3,7 @@ MII_IG_Mikrobiologie : Validation Results
 
 err = 3618, warn = 193, info = 192
 IG Publisher Version: 2.3.2 Out of date - current version is 3.0.8
-Generated Mon Nov 30 14:30:56 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-mikrobio)
+Generated Mon Nov 30 14:48:14 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-mikrobio)
  Build Errors : 0 / 1 / 0
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CapabilityStatement-mii-cps-mikrobio-metadata : 6 / 2 / 61
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CodeSystem-mii-cs-mikrobio-mrgn-ergebnis : 2 / 2 / 1
@@ -4106,7 +4106,7 @@ ERROR: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: 
 WARNING: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
 INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: 2830f443-9e6c-4a27-a42a-022fb89ac996
+Information: X-Request-Id: 7604ca72-487b-4daf-8122-ff47a75d17bc
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-antigen-antikoerper-quantitative-tests-loinc.json ==
 ERROR: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitative-tests-loinc: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
 ERROR: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitative-tests-loinc: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The value provided ('de') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
@@ -4149,7 +4149,7 @@ ERROR: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.publish
 WARNING: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
 INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-empfindlichkeit-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: 1ed2e4d6-a98d-42d0-bb65-9ce097f9e378
+Information: X-Request-Id: 7ab3006f-6291-4c4d-a333-149b7467fe06
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-empfindlichkeit-genotyp-loinc.json ==
 ERROR: ValueSet/mii-vs-mikrobio-empfindlichkeit-genotyp-loinc: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
 ERROR: ValueSet/mii-vs-mikrobio-empfindlichkeit-genotyp-loinc: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The value provided ('de') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
@@ -4172,7 +4172,7 @@ ERROR: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.publisher.exte
 WARNING: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
 INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-keimzahl-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: 408642e7-b2e8-4607-8542-288ffd1581d3
+Information: X-Request-Id: 13a58297-e50c-496c-be41-35bf988faeb9
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-keimzahl-loinc.json ==
 ERROR: ValueSet/mii-vs-mikrobio-keimzahl-loinc: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
 ERROR: ValueSet/mii-vs-mikrobio-keimzahl-loinc: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The value provided ('de') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
@@ -4188,7 +4188,7 @@ ERROR: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSe
 WARNING: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
 INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: dd6c1df8-d138-4454-a63c-ba80b703ee62
+Information: X-Request-Id: 0a8e77a9-1524-4109-819c-49e086ce065e
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed.json ==
 ERROR: ValueSet/mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
 ERROR: ValueSet/mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The value provided ('de') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
@@ -4199,7 +4199,7 @@ ERROR: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.p
 WARNING: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
 INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: 18fe4a93-9e26-46d1-9738-30738c0c603a
+Information: X-Request-Id: 641b8a7f-c9cf-410f-9976-f715ff973791
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-molekulare-pathogenlast-methode-snomed.json ==
 ERROR: ValueSet/mii-vs-mikrobio-molekulare-pathogenlast-methode-snomed: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
 ERROR: ValueSet/mii-vs-mikrobio-molekulare-pathogenlast-methode-snomed: ValueSet.publisher.extension[0].extension[0].value.ofType(code): The value provided ('de') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')

@@ -42,7 +42,7 @@ Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren
   "title" : "MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T14:20:26+00:00",
+  "date" : "2026-11-30T14:34:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -95,6 +95,14 @@ Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren
       {
         "code" : "53465007",
         "display" : "Microbial identification, automated and semiautomated methods (procedure)"
+      },
+      {
+        "code" : "264788002",
+        "display" : "Biotyping (qualifier value)"
+      },
+      {
+        "code" : "258075003",
+        "display" : "Serotyping (qualifier value)"
       }]
     }]
   }
