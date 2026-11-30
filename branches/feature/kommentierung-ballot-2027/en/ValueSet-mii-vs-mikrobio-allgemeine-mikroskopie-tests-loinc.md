@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-mikroskopie-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Mikrobio_Allgemeine_Mikroskopie_Tests_LOINC |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Allgemeine_Mikroskopie_Tests_LOINC |
 
  
 Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikroskopischen Beobachtung, deren Ergebnis die gesehene Morphologie ist. Empfohlen ist 105059-0, weil er methodenneutral ist. Codes mit einer Färbung im Namen (Gram, säurefest, Rhodamin-Auramin, Methylenblau nach Löffler) sind ebenfalls zulässig; die Färbung wird dann trotzdem in extension[faerbung] angegeben. 
@@ -42,7 +42,7 @@ Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikrosk
   "title" : "MII VS Mikrobio Allgemeine Mikroskopie Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:44:11+00:00",
+  "date" : "2026-11-30T13:43:58+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

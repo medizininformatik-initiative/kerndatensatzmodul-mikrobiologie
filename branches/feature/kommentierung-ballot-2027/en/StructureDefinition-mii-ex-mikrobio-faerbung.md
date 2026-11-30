@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_EX_Mikrobio_Faerbung |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Mikrobio_Faerbung |
 
 Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination.
 
@@ -46,7 +46,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-f
   "title" : "MII EX Mikrobio Färbung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:44:11+00:00",
+  "date" : "2026-11-30T13:43:58+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

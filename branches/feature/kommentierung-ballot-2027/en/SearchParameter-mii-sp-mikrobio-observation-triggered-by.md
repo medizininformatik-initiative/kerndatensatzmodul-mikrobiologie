@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_SP_Mikrobio_Observation_TriggeredBy |
+| Active as of 2026-11-30 | *Computable Name*:MII_SP_Mikrobio_Observation_TriggeredBy |
 
  
 Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat. 
@@ -27,7 +27,7 @@ Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat
   "name" : "MII_SP_Mikrobio_Observation_TriggeredBy",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:44:11+00:00",
+  "date" : "2026-11-30T13:43:58+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

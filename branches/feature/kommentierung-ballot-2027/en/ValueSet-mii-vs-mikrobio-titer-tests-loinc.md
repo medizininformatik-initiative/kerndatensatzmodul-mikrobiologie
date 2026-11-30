@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-titer-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Mikrobio_Titer_Tests_LOINC |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Titer_Tests_LOINC |
 
  
 Tests-ValueSet für die Titerbestimmung: LOINC-Codes für semiquantitative Messungen aus Verdünnungsreihen. 
@@ -42,7 +42,7 @@ Tests-ValueSet für die Titerbestimmung: LOINC-Codes für semiquantitative Messu
   "title" : "MII VS Mikrobio Titer Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:44:11+00:00",
+  "date" : "2026-11-30T13:43:58+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

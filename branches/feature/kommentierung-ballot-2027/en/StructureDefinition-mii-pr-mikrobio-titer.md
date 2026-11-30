@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_Mikrobio_Titer |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_Mikrobio_Titer |
 
  
 Titer beschreibt eine semiquantitative Messung aus seriellen Verdünnungsreihen, berichtet als Verhältnis (z. B. 1:160). 
@@ -198,7 +198,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-t
   "title" : "MII PR Mikrobio Titer",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:44:11+00:00",
+  "date" : "2026-11-30T13:43:58+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
