@@ -14,15 +14,17 @@ Description: "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasi
 // identification"). Ohne diesen Code waere sequenzierungsbasierte
 // Identifizierung nicht kodierbar.
 * $sct#1304162005 "Nucleic acid sequencing technique (qualifier value)"
-// Automatisierte biochemische Identifizierung (VITEK, Phoenix, MicroScan).
+// Automatisierte biochemische Identifizierung (z. B. VITEK, Phoenix).
 // Unter den Techniken (Qualifier Values), aus denen dieses ValueSet sonst
 // kodiert, gibt es keinen Code; die HL7 EU Lab Semantic Workgroup hat einen
 // angefordert (s. unten). Bis dahin die Prozedur unter 386053000 |Evaluation
 // procedure|, die das FHIR-Kern-ValueSet observation-methods einschliesst; das
 // EU-IG verwendet denselben Code. NICHT 264788002 |Biotyping|
 // (Ballotvorschlag): liegt unter |Typings| und meint die Typisierung unterhalb
-// der Art. Kandidat fuer manuelle Kits (API), sobald ein Labor sie belegt:
-// 108264004 |Microbial identification kit method|.
+// der Art. 53465007 ist ein Kind von 108264004 |Microbial identification kit
+// method|; darunter stehen auch Codes einzelner Systeme und manueller Kits
+// (z. B. 46144006 Microscan, 49411005 API 20E), aufzunehmen, sobald ein Labor
+// sie belegt.
 * $sct#53465007 "Microbial identification, automated and semiautomated methods (procedure)"
 
 // FEHLT IN SNOMED, im Datenmodell angefordert: "Targeted rapid biochemical
