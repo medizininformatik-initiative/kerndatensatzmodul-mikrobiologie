@@ -48,6 +48,7 @@ abstract class Untersuchung {
   Untersuchungszeitpunkt: Zeitpunkt[1]
   Quelle Untersuchungszeitpunkt: Coding[0..1]
   Dokumentationszeitpunkt: Zeitpunkt[0..1]
+  Untersuchungsmethode: CodeableConcept[0..1]
   Interpretationsbeeinflussende Eigenschaft: Coding[0..*]
   Hinweis: Text[0..*]
 }
