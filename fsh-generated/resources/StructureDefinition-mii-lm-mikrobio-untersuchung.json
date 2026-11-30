@@ -137,6 +137,19 @@
         ]
       },
       {
+        "id": "mii-lm-mikrobio-untersuchung.Untersuchungsmethode",
+        "path": "mii-lm-mikrobio-untersuchung.Untersuchungsmethode",
+        "short": "Untersuchungsmethode",
+        "definition": "Eingesetztes Untersuchungsverfahren. Bindet das Profil einer Untersuchungsart ein eigenes ValueSet, ist die Methode dort näher beschrieben.",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ]
+      },
+      {
         "id": "mii-lm-mikrobio-untersuchung.InterpretationsbeeinflussendeEigenschaft",
         "path": "mii-lm-mikrobio-untersuchung.InterpretationsbeeinflussendeEigenschaft",
         "short": "Interpretationsbeeinflussende Eigenschaft",
