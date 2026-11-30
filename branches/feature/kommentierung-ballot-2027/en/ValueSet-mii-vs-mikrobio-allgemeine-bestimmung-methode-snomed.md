@@ -42,7 +42,7 @@ Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren
   "title" : "MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T13:43:58+00:00",
+  "date" : "2026-11-30T14:20:26+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -42,7 +42,7 @@ Tests-ValueSet für den Ct-Wert: LOINC-Codes mit der Eigenschaft Zyklusschwellen
   "title" : "MII VS Mikrobio CT Wert [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T13:43:58+00:00",
+  "date" : "2026-11-30T14:20:26+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
