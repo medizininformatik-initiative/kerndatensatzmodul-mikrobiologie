@@ -36,7 +36,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Mikrobio MRGN Ergebnis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T14:34:18+00:00",
+  "date" : "2026-11-30T16:49:40+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -42,7 +42,7 @@ Untersuchungscodes fuer die Bewertung eines nachgewiesenen Erregers hinsichtlich
   "title" : "MII VS Mikrobio Resistenzkategorie Status",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T14:34:18+00:00",
+  "date" : "2026-11-30T16:49:40+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

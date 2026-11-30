@@ -42,7 +42,7 @@ Methoden für den Nachweis von Resistenzmechanismen und Determinanten: molekular
   "title" : "MII VS Mikrobio Resistenzmechanismen Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T14:34:18+00:00",
+  "date" : "2026-11-30T16:49:40+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

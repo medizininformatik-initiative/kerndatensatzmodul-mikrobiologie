@@ -42,7 +42,7 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
   "title" : "MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T14:34:18+00:00",
+  "date" : "2026-11-30T16:49:40+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -167,6 +167,35 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
         "property" : "METHOD_TYP",
         "op" : "=",
         "value" : "LP6393-5"
+      },
+      {
+        "property" : "STATUS",
+        "op" : "=",
+        "value" : "ACTIVE"
+      }]
+    },
+    {
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "filter" : [{
+        "property" : "CLASS",
+        "op" : "=",
+        "value" : "LP7819-8"
+      },
+      {
+        "property" : "PROPERTY",
+        "op" : "=",
+        "value" : "LP217195-9"
+      },
+      {
+        "property" : "SCALE_TYP",
+        "op" : "=",
+        "value" : "LP7751-3"
+      },
+      {
+        "property" : "METHOD_TYP",
+        "op" : "=",
+        "value" : "LP6398-4"
       },
       {
         "property" : "STATUS",
