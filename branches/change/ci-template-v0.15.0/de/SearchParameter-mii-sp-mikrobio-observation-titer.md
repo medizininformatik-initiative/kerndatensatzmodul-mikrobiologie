@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-titer | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_SP_Mikrobio_Observation_Titer |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_SP_Mikrobio_Observation_Titer |
 
  
 Suche nach der Verduennungsstufe eines Titers. Indiziert den Nenner des Ratio-Werts von MII_PR_Mikrobio_Titer; der Zaehler ist dort fest 1. Ein groesserer Nenner bedeutet einen hoeheren Titer, z. B. findet ?titer=gt160 alle Titer oberhalb von 1:160. 
@@ -27,7 +27,7 @@ Suche nach der Verduennungsstufe eines Titers. Indiziert den Nenner des Ratio-We
   "name" : "MII_SP_Mikrobio_Observation_Titer",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:14:21+00:00",
+  "date" : "2026-12-10T10:46:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

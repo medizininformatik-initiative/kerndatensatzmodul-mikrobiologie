@@ -24,8 +24,6 @@ Ergebnis-ValueSet für den Bartlett-Score: Punktkategorien von +3 bis -1, die da
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Beschreibung der obigen Tabelle(n)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 

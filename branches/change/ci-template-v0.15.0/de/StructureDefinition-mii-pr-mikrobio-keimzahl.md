@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Mikrobio_Keimzahl |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Mikrobio_Keimzahl |
 
  
 Keimzahl beschreibt die quantitative Bestimmung lebensfähiger Mikroorganismen in einer Probe als koloniebildende Einheiten je Volumen, je Masse oder als Anzahl je Probe. 
@@ -219,7 +219,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
   "title" : "MII PR Mikrobio Keimzahl",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:14:21+00:00",
+  "date" : "2026-12-10T10:46:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

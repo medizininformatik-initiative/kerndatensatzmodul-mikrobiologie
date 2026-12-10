@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-antigen-antikoerper-quantitativ | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Mikrobio_Antigen_Antikoerper_Quantitativ |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Mikrobio_Antigen_Antikoerper_Quantitativ |
 
  
 Quantitative Antigen-/Antikörperantwort beschreibt die quantitative Messung erregerspezifischer Antigene oder Antikörper in einer Probe, bestimmt mittels immunologischer Verfahren. 
@@ -219,7 +219,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
   "title" : "MII PR Mikrobio Antigen Antikoerper Quantitativ",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:14:21+00:00",
+  "date" : "2026-12-10T10:46:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

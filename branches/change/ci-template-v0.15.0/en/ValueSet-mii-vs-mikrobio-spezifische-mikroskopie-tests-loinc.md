@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-spezifische-mikroskopie-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Mikrobio_Spezifische_Mikroskopie_Tests_LOINC |
+| Active as of 2026-12-10 | *Computable Name*:MII_VS_Mikrobio_Spezifische_Mikroskopie_Tests_LOINC |
 
  
 Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen das gesuchte Objekt und die Färbetechnik im Code benannt sind; das Ergebnis ist der Nachweis, die Menge steht in der Mengenkomponente. 
@@ -23,8 +23,6 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
  
 
 ### Expansion
-
-No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -44,7 +42,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:14:21+00:00",
+  "date" : "2026-12-10T10:46:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

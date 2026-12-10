@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-27 | *Computable Name*:MII_LM_Mikrobio_Untersuchung |
+| Active as of 2026-12-10 | *Computable Name*:MII_LM_Mikrobio_Untersuchung |
 
  
 Gemeinsame Angaben aller mikrobiologischen Untersuchungen [DE] 
@@ -47,7 +47,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
   "title" : "MII LM Mikrobio Untersuchung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:14:21+00:00",
+  "date" : "2026-12-10T10:46:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-labor-laborergebnis-semiquantitativ | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_VS_Labor_Laborergebnis_Semiquantitativ |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_Labor_Laborergebnis_Semiquantitativ |
 
  
 Kodierung für semi-quantitative Laborergebnisse 
@@ -42,7 +42,7 @@ Kodierung für semi-quantitative Laborergebnisse
   "title" : "MII VS Labor Laborergebnis Semiquantitativ",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:14:21+00:00",
+  "date" : "2026-12-10T10:46:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

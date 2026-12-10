@@ -24,8 +24,6 @@ Tests-ValueSet für die voraussichtliche Empfindlichkeit: LOINC-Codes für die a
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Beschreibung der obigen Tabelle(n)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 

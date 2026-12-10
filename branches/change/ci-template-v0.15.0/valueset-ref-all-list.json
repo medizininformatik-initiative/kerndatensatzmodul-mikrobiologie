@@ -92,7 +92,6 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "ValueSet-mii-vs-mikrobio-data-absent-reason.html" : "MII VS Mikrobio Data Absent Reason",
     "StructureDefinition-mii-pr-mikrobio-keimzahl.html" : "MII PR Mikrobio Keimzahl",
     "StructureDefinition-mii-pr-mikrobio-mikroskopie.html" : "MII PR Mikrobio Allgemeine Mikroskopie",
     "StructureDefinition-mii-pr-mikrobio-mrgn-klasse.html" : "MII PR Mikrobio MRGN Klasse",
@@ -100,6 +99,7 @@
     "StructureDefinition-mii-pr-mikrobio-ct-wert.html" : "MII PR Mikrobio CT Wert",
     "StructureDefinition-mii-pr-mikrobio-nugent-score.html" : "MII PR Mikrobio Nugent Score",
     "StructureDefinition-mii-pr-mikrobio-titer.html" : "MII PR Mikrobio Titer",
+    "ValueSet-mii-vs-mikrobio-data-absent-reason.html" : "MII VS Mikrobio Data Absent Reason",
     "StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.html" : "MII PR Mikrobio Antigen Antikoerper Quantitativ",
     "StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html" : "MII PR Mikrobio Spezifische Bestimmung",
     "StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html" : "MII PR Mikrobio Spezifische Mikroskopie",
@@ -837,6 +837,18 @@
     "StructureDefinition-mii-pr-mikrobio-probe.html" : "MII PR Mikrobio Probe"
   },
   {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-icdo3-topographie",
+    "version" : "2026.0.3",
+    "status" : "active",
+    "name" : "MII_VS_Onko_ICDO3_Topographie",
+    "title" : "MII VS Onkologie ICD-O-3 Topographie",
+    "description" : "Codes für Topographie einer neoplastischen Veränderung",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/icd-o-3"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-mikrobio-probe.html" : "MII PR Mikrobio Probe"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-labor-laborergebnis-semiquantitativ",
     "version" : "2027.0.0-ballot2",
     "status" : "active",
@@ -1059,9 +1071,9 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "ValueSet-mii-vs-mikrobio-spezifische-bestimmung-ergebnis-snomed.html" : "MII VS Mikrobio Spezifische Bestimmung Ergebnis [SNOMED]",
     "StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html" : "MII PR Mikrobio Spezifische Mikroskopie",
     "StructureDefinition-mii-pr-mikrobio-virulenzfaktor.html" : "MII PR Mikrobio Virulenzfaktor",
+    "ValueSet-mii-vs-mikrobio-spezifische-bestimmung-ergebnis-snomed.html" : "MII VS Mikrobio Spezifische Bestimmung Ergebnis [SNOMED]",
     "StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.html" : "MII PR Mikrobio Resistenzmechanismen Determinanten"
   },
   {
