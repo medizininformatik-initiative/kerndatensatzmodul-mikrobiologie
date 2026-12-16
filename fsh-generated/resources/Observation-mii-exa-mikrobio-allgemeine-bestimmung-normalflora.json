@@ -1,0 +1,106 @@
+{
+  "resourceType": "Observation",
+  "id": "mii-exa-mikrobio-allgemeine-bestimmung-normalflora",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
+    ]
+  },
+  "identifier": [
+    {
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "OBI"
+          }
+        ]
+      },
+      "system": "https://example.org/fhir/sid/test-lab-results",
+      "value": "allg-best-normalflora-1",
+      "assigner": {
+        "reference": "Organization/mii-exa-mikrobio-labor"
+      }
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        },
+        {
+          "code": "26436-6",
+          "system": "http://loinc.org",
+          "version": "2.83",
+          "display": "Laboratory studies (set)"
+        }
+      ]
+    },
+    {
+      "coding": [
+        {
+          "code": "MB",
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+        }
+      ]
+    }
+  ],
+  "performer": [
+    {
+      "reference": "Organization/mii-exa-mikrobio-labor"
+    }
+  ],
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "code": "23506009",
+          "system": "http://snomed.info/sct",
+          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "display": "Normal flora"
+        }
+      ]
+    }
+  ],
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "code": "41852-5",
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "display": "Microorganism or agent identified in Specimen"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/mii-exa-mikrobio-patient"
+  },
+  "effectiveDateTime": "2026-04-03T10:00:00+01:00",
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "code": "31021000087105",
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "display": "Normal urogenital microbiota"
+      }
+    ]
+  },
+  "method": {
+    "coding": [
+      {
+        "code": "258083009",
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "display": "Visual estimation (qualifier value)"
+      }
+    ]
+  },
+  "specimen": {
+    "reference": "Specimen/mii-exa-mikrobio-probe-urin"
+  }
+}

@@ -140,6 +140,7 @@
   "title": "MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -233,7 +234,7 @@
         "id": "Observation.value[x]:valueCodeableConcept",
         "path": "Observation.value[x]",
         "sliceName": "valueCodeableConcept",
-        "short": "Identifizierter Mikroorganismus oder 'Not detected', wenn die Identifizierung keinen Erreger ergab. Waechst in der Kultur nichts, ist das 'No growth' in der Allgemeinen Kultur. Unbestimmbar: dataAbsentReason.",
+        "short": "Identifizierter Mikroorganismus; 23506009 'Normal flora' oder ein spezifischeres Kind, wenn nur Normalflora gewachsen ist; oder 'Not detected', wenn die Identifizierung keinen Erreger ergab. Waechst in der Kultur nichts, ist das 'No growth' in der Allgemeinen Kultur. Unbestimmbar: dataAbsentReason.",
         "type": [
           {
             "code": "CodeableConcept"
@@ -251,6 +252,11 @@
           "strength": "extensible",
           "valueSet": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-data-absent-reason"
         }
+      },
+      {
+        "id": "Observation.interpretation",
+        "path": "Observation.interpretation",
+        "short": "Als Normalflora bewertet: 23506009 'Normal flora' — bei reiner Normalflora zusaetzlich zum Wert, bei einem benannten Erreger als dessen Bewertung."
       },
       {
         "id": "Observation.method",

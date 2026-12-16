@@ -18,6 +18,7 @@ Description: "Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichte
 * valueCodeableConcept
 * valueCodeableConcept from MII_VS_Mikrobio_Kultur_Ergebnis_SNOMED (required)
 * method from MII_VS_Mikrobio_Allgemeine_Kultur_Methode_SNOMED (extensible)
+* interpretation ^comment = "Die Kultur braucht keine Interpretation: Wachstum oder kein Wachstum ist selbst das Ergebnis. Normalflora meldet die folgende Allgemeine Bestimmung (Issue #135)."
 * extension contains MII_EX_Mikrobio_Bebruetung named bebruetung 0..1
 * extension[bebruetung] ^short = "Bebruetungsdauer und -temperatur dieser Kultur. Bei 'No growth' die Dauer, nach der kein Wachstum festgestellt wurde."
 

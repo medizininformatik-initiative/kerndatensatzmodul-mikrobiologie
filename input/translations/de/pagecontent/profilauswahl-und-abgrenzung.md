@@ -462,3 +462,24 @@ Beispielkette, Urinkultur mit *Escherichia coli*:
 3. [Keimzahl](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html)
 4. Empfindlichkeit: [Piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html), [Cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html), [Ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html), [Meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html)
 5. [MRGN-Klasse](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html)
+
+### Normalflora
+
+<a id="normal-flora"></a>
+
+Normalflora meldet die Identifizierung, nicht die Kultur, wie im Modell der HL7 EU
+Lab Semantic Workgroup. Der Wert ist `23506009 |Normal flora|` oder ein
+spezifischeres Kind, z. B. `1003772006 |Normal flora of pharynx|`;
+`interpretation` trägt immer `23506009`. An der Kultur steht keine
+`interpretation`.
+
+| Befund | Allgemeine Kultur | Allgemeine Bestimmung |
+|---|---|---|
+| nur Normalflora, z. B. Urethralflora im Urin | `365698005 \|Organism growth\|` | `value` `31021000087105 \|Normal urogenital microbiota\|`, `interpretation` `23506009` |
+| *S. aureus*, daneben Normalflora | `365698005 \|Organism growth\|` | je Bestandteil eine: *S. aureus*; Normalflora wie oben |
+| Erreger, als Normalflora bewertet, z. B. *S. epidermidis* im Wundabstrich | `365698005 \|Organism growth\|` | `value` der Erreger, `interpretation` `23506009` |
+
+`23506009` liegt nicht in der Organismus-Hierarchie; eine Abfrage auf
+`interpretation` `23506009` findet alles, was als Normalflora bewertet ist.
+
+Beispiel: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)

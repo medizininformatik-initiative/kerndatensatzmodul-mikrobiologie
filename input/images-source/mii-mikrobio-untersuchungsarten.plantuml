@@ -98,7 +98,8 @@ package "Bestimmung" {
   class "Allgemeine Bestimmung" as AllgemeineBestimmung {
     Code: Allgemeine_Bestimmung_Tests_LOINC, bevorzugt 41852-5
     Ergebnis: CodeableConcept — Allgemeine_Bestimmung_Ergebnis_SNOMED,
-              Organismen oder Not detected
+              Organismen, Normalflora oder Not detected
+    Interpretation: 23506009 Normal flora, wenn als Normalflora bewertet
     Menge: wie Allgemeine Mikroskopie, nur bei mikroskopischer Identifizierung
     Methode: Allgemeine_Bestimmung_Methode_SNOMED
     Keimzahl: zugehörige Keimzahl des Erregers (hasMember)

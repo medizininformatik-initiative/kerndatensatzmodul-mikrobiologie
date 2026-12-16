@@ -7,6 +7,7 @@
 [MII_EX_Mikrobio_Empfindlichkeit_Norm]: StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.html
 [MII_EX_Mikrobio_Faerbung]: StructureDefinition-mii-ex-mikrobio-faerbung.html
 [mii-exa-mikrobio-allgemeine-bestimmung]: Observation-mii-exa-mikrobio-allgemeine-bestimmung.html
+[mii-exa-mikrobio-allgemeine-bestimmung-normalflora]: Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html
 [mii-exa-mikrobio-allgemeine-kultur]: Observation-mii-exa-mikrobio-allgemeine-kultur.html
 [mii-exa-mikrobio-allgemeine-kultur-methodenneutral]: Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html
 [mii-exa-mikrobio-mikroskopie]: Observation-mii-exa-mikrobio-mikroskopie.html

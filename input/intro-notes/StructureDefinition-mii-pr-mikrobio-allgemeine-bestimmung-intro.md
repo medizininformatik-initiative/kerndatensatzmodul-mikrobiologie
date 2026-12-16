@@ -35,3 +35,7 @@ chain as a whole.
 Example (minimal):
 
 [mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.html)
+
+Only normal flora grown, without naming an organism ([Normal flora](profilauswahl-und-abgrenzung.html#normal-flora)):
+
+[mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)

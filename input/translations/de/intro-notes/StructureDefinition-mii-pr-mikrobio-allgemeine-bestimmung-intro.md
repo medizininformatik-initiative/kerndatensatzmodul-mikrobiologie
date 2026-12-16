@@ -38,3 +38,6 @@ Beispiel (minimal):
 
 [mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.html)
 
+Nur Normalflora gewachsen, ohne Erregernamen ([Normalflora](profilauswahl-und-abgrenzung.html#normal-flora)):
+
+[mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)

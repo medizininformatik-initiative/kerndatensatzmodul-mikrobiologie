@@ -456,3 +456,23 @@ Example chain, urine culture with *Escherichia coli*:
 3. [Colony count](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html)
 4. Susceptibility: [piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html), [cefotaxime](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html), [ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html), [meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html)
 5. [MRGN class](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html)
+
+### Normal flora
+
+<a id="normal-flora"></a>
+
+Normal flora is reported by the identification, not by the culture, as in the
+model of the HL7 EU Lab Semantic Workgroup. The value is `23506009 |Normal flora|`
+or a more specific child, e.g. `1003772006 |Normal flora of pharynx|`;
+`interpretation` always carries `23506009`. The culture has no `interpretation`.
+
+| Finding | General culture | General determination |
+|---|---|---|
+| only normal flora, e.g. urethral flora in urine | `365698005 \|Organism growth\|` | `value` `31021000087105 \|Normal urogenital microbiota\|`, `interpretation` `23506009` |
+| *S. aureus*, besides normal flora | `365698005 \|Organism growth\|` | one per component: *S. aureus*; normal flora as above |
+| organism assessed as normal flora, e.g. *S. epidermidis* in a wound swab | `365698005 \|Organism growth\|` | `value` the organism, `interpretation` `23506009` |
+
+`23506009` is not in the organism hierarchy; a query on `interpretation`
+`23506009` finds everything assessed as normal flora.
+
+Example: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)

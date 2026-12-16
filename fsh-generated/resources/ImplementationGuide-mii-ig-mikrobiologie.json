@@ -336,6 +336,14 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-mikrobio-allgemeine-bestimmung-normalflora"
+        },
+        "name": "MII EXA Mikrobio Allgemeine Bestimmung Normalflora",
+        "description": "Nur Normalflora gewachsen: Urogenitalflora im Mittelstrahlurin, ohne Erregernamen.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-mikrobio-allgemeine-kultur"
         },
         "name": "MII EXA Mikrobio Allgemeine Kultur",
@@ -931,7 +939,7 @@
           "reference": "ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed"
         },
         "name": "MII VS Mikrobio Allgemeine Bestimmung Ergebnis [SNOMED]",
-        "description": "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus oder das negative Ergebnis, wenn kein Erreger identifiziert wurde.",
+        "description": "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus, die Normalflora, wenn nur sie gewachsen ist, oder das negative Ergebnis, wenn kein Erreger identifiziert wurde.",
         "exampleBoolean": false
       },
       {
