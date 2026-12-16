@@ -6,6 +6,8 @@ InstanceOf: MII_PR_Mikrobio_Probe
 Usage: #example
 Title: "MII EXA Mikrobio Probe Urin"
 Description: "Mittelstrahlurin, Probe der Workflow-Kette allgemeine Kultur."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe)
 * identifier[0].system = "https://example.org/fhir/sid/test-specimen"
 * identifier[0].value = "probe-urin-1"
 * status = #available

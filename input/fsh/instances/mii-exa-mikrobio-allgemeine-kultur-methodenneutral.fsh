@@ -12,6 +12,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Kultur
 Usage: #example
 Title: "MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code"
 Description: "Ungerichtete kulturelle Anzucht ohne Wachstum nach 48 Stunden bei 35–37 °C, mit dem methodenneutralen Untersuchungscode 41852-5: Erst die Methode weist die Untersuchung als Kultur aus."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "allg-kultur-2"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

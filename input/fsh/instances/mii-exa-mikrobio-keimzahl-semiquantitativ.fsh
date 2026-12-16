@@ -6,6 +6,8 @@ InstanceOf: MII_PR_Mikrobio_Keimzahl
 Usage: #example
 Title: "MII EXA Mikrobio Keimzahl semiquantitativ"
 Description: "Semiquantitative Keimzahl ohne Zählung: ++ beim Ausstrich."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "keimzahl-semiquant-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

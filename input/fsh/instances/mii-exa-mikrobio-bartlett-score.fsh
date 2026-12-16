@@ -3,6 +3,8 @@ InstanceOf: MII_PR_Mikrobio_Bartlett_Score
 Usage: #example
 Title: "MII EXA Mikrobio Bartlett Score"
 Description: "Bartlett-Score einer Sputumprobe zur Beurteilung, ob sie für die Kultur geeignet ist."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-bartlett-score)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "bartlett-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

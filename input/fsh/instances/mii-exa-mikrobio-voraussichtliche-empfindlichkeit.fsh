@@ -3,6 +3,8 @@ InstanceOf: MII_PR_Mikrobio_Voraussichtliche_Empfindlichkeit
 Usage: #example
 Title: "MII EXA Mikrobio Voraussichtliche Empfindlichkeit"
 Description: "Aus dem Genotyp abgeleitete erwartete Empfindlichkeit gegenüber Rifampicin."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "v-empf-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

@@ -8,6 +8,8 @@ InstanceOf: MII_PR_Mikrobio_Spezifische_Mikroskopie
 Usage: #example
 Title: "MII EXA Mikrobio Spezifische Mikroskopie Kinyoun zwei plus"
 Description: "Kinyounfärbung mit Nachweis säurefester Stäbchen, semiquantitativ ++ von +++ als Mengenkomponente — entsprechend 1–10 pro Gesichtsfeld."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "spez-mikroskopie-kinyoun-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

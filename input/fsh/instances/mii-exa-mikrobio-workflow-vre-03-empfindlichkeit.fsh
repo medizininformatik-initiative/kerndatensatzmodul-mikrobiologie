@@ -8,6 +8,8 @@ InstanceOf: MII_PR_Mikrobio_Empfindlichkeit
 Usage: #example
 Title: "MII EXA Mikrobio Workflow VRE 3 Empfindlichkeit"
 Description: "Workflow-Kette VRE, Schritt 3: Vancomycin-Empfindlichkeitstestung des identifizierten Isolats mit dem Ergebnis resistent."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "wf-vre-3"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

@@ -12,6 +12,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Bestimmung
 Usage: #example
 Title: "MII EXA Mikrobio Workflow Urin 2 Identifikation"
 Description: "Workflow Urin, Schritt 2: Escherichia coli per MALDI-TOF; führt die Keimzahl über hasMember."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "wf-urin-2"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

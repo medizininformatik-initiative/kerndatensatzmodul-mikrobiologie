@@ -6,6 +6,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Kultur
 Usage: #example
 Title: "MII EXA Mikrobio Workflow Urin 1 Kultur"
 Description: "Workflow Urin, Schritt 1: aerobe Urinkultur mit Wachstum."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "wf-urin-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

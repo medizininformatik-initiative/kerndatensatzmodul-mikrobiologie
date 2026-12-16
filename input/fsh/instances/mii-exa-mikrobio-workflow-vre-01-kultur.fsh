@@ -22,6 +22,8 @@ InstanceOf: MII_PR_Mikrobio_Spezifische_Bestimmung
 Usage: #example
 Title: "MII EXA Mikrobio Workflow VRE 1 zielgerichtete Kultur"
 Description: "Workflow VRE, Schritt 1: zielgerichtete VRE-Kultur; Detected steht nach Schritt 2 und 3 fest."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "wf-vre-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

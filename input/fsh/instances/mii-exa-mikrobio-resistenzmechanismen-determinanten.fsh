@@ -3,6 +3,8 @@ InstanceOf: MII_PR_Mikrobio_Resistenzmechanismen_Determinanten
 Usage: #example
 Title: "MII EXA Mikrobio Resistenzmechanismen Determinanten"
 Description: "Molekularer Nachweis einer Resistenzdeterminante mittels PCR."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "res-mech-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

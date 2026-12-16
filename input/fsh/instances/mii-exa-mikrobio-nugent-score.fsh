@@ -3,6 +3,8 @@ InstanceOf: MII_PR_Mikrobio_Nugent_Score
 Usage: #example
 Title: "MII EXA Mikrobio Nugent Score"
 Description: "Nugent-Score einer Vaginalprobe zur Beurteilung einer bakteriellen Vaginose."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "nugent-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

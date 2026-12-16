@@ -12,6 +12,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Bestimmung
 Usage: #example
 Title: "MII EXA Mikrobio Workflow VRE 2 Identifikation"
 Description: "Workflow VRE, Schritt 2: Identifizierung des gewachsenen Isolats als Enterococcus faecium."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "wf-vre-2"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

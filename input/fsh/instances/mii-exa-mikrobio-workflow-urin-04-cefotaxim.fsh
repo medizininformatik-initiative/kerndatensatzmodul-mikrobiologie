@@ -5,6 +5,8 @@ InstanceOf: MII_PR_Mikrobio_Empfindlichkeit
 Usage: #example
 Title: "MII EXA Mikrobio Workflow Urin 4 Cefotaxim"
 Description: "Workflow Urin, Schritt 4: Cefotaxim-Empfindlichkeit des Escherichia coli, MHK 32 mg/L, R nach EUCAST."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "wf-urin-4-ctx"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

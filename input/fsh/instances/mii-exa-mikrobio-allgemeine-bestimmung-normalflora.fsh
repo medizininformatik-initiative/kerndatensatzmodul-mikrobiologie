@@ -8,6 +8,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Bestimmung
 Usage: #example
 Title: "MII EXA Mikrobio Allgemeine Bestimmung Normalflora"
 Description: "Nur Normalflora gewachsen: Urogenitalflora im Mittelstrahlurin, ohne Erregernamen."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "allg-best-normalflora-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)
