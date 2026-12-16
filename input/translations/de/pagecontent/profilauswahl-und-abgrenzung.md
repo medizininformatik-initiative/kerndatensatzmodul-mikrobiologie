@@ -219,6 +219,8 @@ Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in
 | Giardia, gezielt mikroskopisch gesucht | Spezifische Mikroskopie | `104404-9` (Zysten), `104405-6` (Trophozoiten) | `260373001 \|Detected\|` | optional |
 | Giardia, offene Untersuchung | Allgemeine Bestimmung | `41852-5` | `78181009 \|Giardia duodenalis\|`, Methode Mikroskopie | – |
 | *P. falciparum* im Blutausstrich, ++ | Allgemeine Bestimmung | `41852-5` | `30020004 \|Plasmodium falciparum\|`, Methode Mikroskopie | `441517005 \|Present two plus out of three plus\|` |
+| keine Bakterien | Allgemeine Bestimmung | `23667-9` | `260415000 \|Not detected\|`, Methode Mikroskopie | – |
+| keine Hefen, Gramfärbung | Spezifische Mikroskopie | `74759-2` | `260415000 \|Not detected\|` | – |
 
 ### Abgrenzung der drei Aussagetypen
 

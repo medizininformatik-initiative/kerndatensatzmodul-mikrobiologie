@@ -216,6 +216,8 @@ in `component[menge]`.
 | Giardia, sought specifically under the microscope | Specific microscopy | `104404-9` (cysts), `104405-6` (trophozoites) | `260373001 \|Detected\|` | optional |
 | Giardia, open investigation | General determination | `41852-5` | `78181009 \|Giardia duodenalis\|`, method microscopy | – |
 | *P. falciparum* in a blood smear, ++ | General determination | `41852-5` | `30020004 \|Plasmodium falciparum\|`, method microscopy | `441517005 \|Present two plus out of three plus\|` |
+| no bacteria | General determination | `23667-9` | `260415000 \|Not detected\|`, method microscopy | – |
+| no yeasts, Gram stain | Specific microscopy | `74759-2` | `260415000 \|Not detected\|` | – |
 
 ### Delimitation of the three statement types
 
