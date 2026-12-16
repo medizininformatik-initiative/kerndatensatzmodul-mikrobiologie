@@ -4,11 +4,14 @@
 // allgemeine-kultur-method-with-neutral-code. Das Labor unterscheidet aerobe und
 // anaerobe Bebruetung nicht und verwendet daher den oberbegrifflichen
 // Methodencode 702658000.
+//
+// Die Bebruetung steht an der Observation (extension[bebruetung]): Bei einem
+// negativen Ergebnis sagt erst die Dauer, wie lange ohne Wachstum bebruetet wurde.
 Instance: mii-exa-mikrobio-allgemeine-kultur-methodenneutral
 InstanceOf: MII_PR_Mikrobio_Allgemeine_Kultur
 Usage: #example
 Title: "MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code"
-Description: "Ungerichtete kulturelle Anzucht ohne Wachstum mit dem methodenneutralen Untersuchungscode 41852-5: Erst die Methode weist die Untersuchung als Kultur aus."
+Description: "Ungerichtete kulturelle Anzucht ohne Wachstum nach 48 Stunden bei 35–37 °C, mit dem methodenneutralen Untersuchungscode 41852-5: Erst die Methode weist die Untersuchung als Kultur aus."
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "allg-kultur-2"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)
@@ -21,4 +24,7 @@ Description: "Ungerichtete kulturelle Anzucht ohne Wachstum mit dem methodenneut
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
 * valueCodeableConcept = $sct#264868006 "No growth (qualifier value)"
 * method = $sct#702658000 "Microbial culture technique"
+* extension[bebruetung].extension[dauer].valueDuration = 48 'h' "hour"
+* extension[bebruetung].extension[temperatur].valueRange.low = 35 'Cel' "°C"
+* extension[bebruetung].extension[temperatur].valueRange.high = 37 'Cel' "°C"
 * specimen = Reference(mii-exa-mikrobio-probe)

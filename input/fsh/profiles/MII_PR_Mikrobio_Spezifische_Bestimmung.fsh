@@ -1,6 +1,7 @@
-// TODO (2026-09-10): BEBRUeTUNGSDAUER UND -TEMPERATUR — betrifft die kulturell
-// durchgefuehrten Nachweise dieses Profils gleichermassen. Hypothese und
-// Begruendung stehen bei MII_PR_Mikrobio_Allgemeine_Kultur.
+// BEBRUETUNG (Issue #136, entschieden 2026-12-16): Bei einem kulturell
+// durchgefuehrten Nachweis stehen Dauer und Temperatur optional in
+// extension[bebruetung], wie bei der Allgemeinen Kultur. Begruendung bei
+// MII_EX_Mikrobio_Bebruetung.
 
 // WARUM DER ZIELGERICHTETE NACHWEIS IN EINEM PROFIL LIEGT, unabhaengig vom
 // Verfahren. Die Regel des Moduls ist jedes Mal dieselbe: Ein Profil folgt der
@@ -39,6 +40,7 @@ Id: mii-pr-mikrobio-spezifische-bestimmung
 Title: "MII PR Mikrobio Spezifische Bestimmung"
 Description: "Spezifische Bestimmung beschreibt den qualitativen Nachweis eines vordefinierten mikrobiellen Ziels in einer Probe durch direkte molekulare, immunologische oder biochemische Nachweismethoden sowie durch methodenneutral kodierte Nachweistests. Der kulturbasierte zielgerichtete Nachweis liegt ebenfalls hier; das Verfahren steht im Untersuchungscode und in Observation.method."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-16"
 * ^purpose = "Dieses Profil beschreibt den zielgerichteten Nachweis, unabhaengig davon, ob er molekular, immunologisch, biochemisch oder kulturell erfolgt. Es bildet auch das negative Ergebnis eines zielgerichteten Erregernachweises ab, z. B. einen negativen VRE-Nachweis über 105904-7 mit dem Wert 'Not detected'."
 * code from MII_VS_Mikrobio_Spezifische_Bestimmung_Tests_LOINC (extensible)
 * code ^short = "Es werden bevorzugt LOINC-Codes ohne präkoordinierte Specimentype-Angabe verwendet (System = XXX); der Specimentype wird separat über Specimen.type kodiert. AUSNAHME fuer die serologische Anwendung dieses Profils — qualitativer Antigen- oder Antikoerpernachweis: Dort ist ein praekoordiniertes Specimen zulaessig, weil in der Serologie nur wenige Materialien vorkommen, ueberwiegend Serum."
@@ -47,6 +49,8 @@ Description: "Spezifische Bestimmung beschreibt den qualitativen Nachweis eines 
 * valueCodeableConcept from MII_VS_Mikrobio_Spezifische_Bestimmung_Ergebnis_SNOMED (extensible)
 * valueCodeableConcept ^short = "Nachweis oder Ausschluss des im Code benannten Ziels — auch dann, wenn er kulturell erfolgte: Eine zielgerichtete Kultur berichtet 'Detected' oder 'Not detected' und nicht 'Organism growth', weil die Kultur schon im Untersuchungscode steht. 'Schwach positiv' ist ein Nachweis mit geringer Menge: Wert 'Detected', die Menge in component[menge]; 'Weakly positive' ist abgekündigt. Ein nicht eindeutiger Befund wird als 'Equivocal result' berichtet. Ein unbestimmbares Ergebnis, bei dem die Untersuchung gar keine verwertbare Aussage liefert (z. B. inhibierte PCR), wird dagegen über dataAbsentReason abgebildet."
 * method from MII_VS_Mikrobio_Spezifische_Bestimmung_Methode_SNOMED (extensible)
+* extension contains MII_EX_Mikrobio_Bebruetung named bebruetung 0..1
+* extension[bebruetung] ^short = "Nur bei kulturellem Nachweis: Bebruetungsdauer und -temperatur. Bei 'Not detected' die Dauer, nach der das Ziel nicht nachgewiesen war."
 // MENGE (Ballotkommentierung, Issue #61, 2026-11-26/27): "Schwach positiv" ist
 // ein gewerteter Nachweis mit geringer Last ohne echte Quantifizierung, kein
 // Graubereich und keine Bewertung. Deshalb Detected im Wert und die Menge in

@@ -39,6 +39,7 @@ package "Kultur" {
     Code: Allgemeine_Kultur_Tests_LOINC, bevorzugt 11475-1
     Ergebnis: CodeableConcept — Kultur_Ergebnis_SNOMED
     Methode: Allgemeine_Kultur_Methode_SNOMED
+    Bebrütung: Dauer (Duration), Temperatur (Range, °C)
   }
   class "Allgemeine Mikroskopie" as AllgemeineMikroskopie {
     Code: Allgemeine_Mikroskopie_Tests_LOINC, bevorzugt 105059-0
@@ -108,6 +109,7 @@ package "Bestimmung" {
     Menge: semiquantitativer Wert — Nachweis_Menge_SNOMED,
            gering / mäßig / hoch
     Methode: Spezifische_Bestimmung_Methode_SNOMED
+    Bebrütung: nur bei Kultur — Dauer, Temperatur
   }
   class "Ct-Wert" as CtWert {
     Code: CT_Wert_LOINC

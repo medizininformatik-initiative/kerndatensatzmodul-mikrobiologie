@@ -304,6 +304,14 @@
       },
       {
         "reference": {
+          "reference": "StructureDefinition/mii-ex-mikrobio-bebruetung"
+        },
+        "name": "MII EX Mikrobio Bebrütung",
+        "description": "Incubation of a culture: how long and at which temperature it was incubated. Given on the culture Observation, because one specimen is often cultured several times under different conditions.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm"
         },
         "name": "MII EX Mikrobio Empfindlichkeit Norm",
@@ -339,7 +347,7 @@
           "reference": "Observation/mii-exa-mikrobio-allgemeine-kultur-methodenneutral"
         },
         "name": "MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code",
-        "description": "Ungerichtete kulturelle Anzucht ohne Wachstum mit dem methodenneutralen Untersuchungscode 41852-5: Erst die Methode weist die Untersuchung als Kultur aus.",
+        "description": "Ungerichtete kulturelle Anzucht ohne Wachstum nach 48 Stunden bei 35–37 °C, mit dem methodenneutralen Untersuchungscode 41852-5: Erst die Methode weist die Untersuchung als Kultur aus.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur"
       },
       {

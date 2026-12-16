@@ -51,6 +51,7 @@
   "title": "MII PR Mikrobio Probe",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -90,7 +91,7 @@
       {
         "id": "Specimen.processing",
         "path": "Specimen.processing",
-        "comment": "Bis 2027.0.0-ballot.rc2 verlangte der Parent hier verpflichtend die Extension 'temperaturbedingungen', eine Pflicht aus der Lagerung von Bioproben ohne Aussage fuer die mikrobiologische Aufarbeitung. Seit 2027.0.0-ballot ist sie 0..1 und auf den Lagerprozess-Slice begrenzt. Die Faerbetechnik wird trotzdem nicht hier, sondern in Observation.extension[faerbung] angegeben: Eine Probe wird oft mehrfach gefaerbt, ohne dass das Labor Unterproben anlegt, und nur an der Observation bleibt erkennbar, welche Faerbung zu welchem Befund gehoert."
+        "comment": "Bis 2027.0.0-ballot.rc2 verlangte der Parent hier verpflichtend die Extension 'temperaturbedingungen', eine Pflicht aus der Lagerung von Bioproben ohne Aussage fuer die mikrobiologische Aufarbeitung. Seit 2027.0.0-ballot ist sie 0..1 und auf den Lagerprozess-Slice begrenzt. Faerbetechnik und Bebruetung werden trotzdem nicht hier angegeben, sondern in Observation.extension[faerbung] und Observation.extension[bebruetung]: Aus einer Probe entstehen oft mehrere Praeparate und Kulturen, ohne dass das Labor Unterproben anlegt, und nur an der Observation bleibt erkennbar, was zu welchem Befund gehoert."
       },
       {
         "id": "Specimen.container.type",

@@ -47,29 +47,23 @@ the link to the organism unambiguous even without references; the
 [urine example](profilauswahl-und-abgrenzung.html#chain-general-culture)
 shows it.
 
-### `Specimen.processing`: staining
+### Staining and incubation: on the Observation
 
-The staining technique is **not** given under
-`Specimen.processing.procedure`, as the HL7 EU Lab Semantic Workgroup proposes,
-but in an extension on the Observation,
-[`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.html), with
-the same codes — see
-[Microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining):
-one specimen is often stained several times without the laboratory creating
-sub-specimens, and only on the Observation does it remain clear which stain
-belongs to which finding.
+Neither goes into `Specimen.processing`. From one specimen the laboratory often
+prepares several slides and sets up several cultures (aerobic, anaerobic,
+fungal) without creating sub-specimens; only on the Observation does it remain
+clear which stain or which incubation belongs to which finding.
 
-### Incubation duration and temperature
-
-Both are optional. Where a site supplies them, they go into `Specimen.processing`:
-
-- **Duration** — `Specimen.processing.time[x]` as a `Period`. `Specimen.processing`
-  has no `Duration` element of its own (`Specimen.collection.duration` refers to
-  collection), so start and end are the FHIR-native form. That is precisely what
-  the European data model asks for when it notes that its candidate LOINC code
-  `80581-2` "mandates for start/enddate" — with a `Period` the requirement is met
-  and no new LOINC code is needed.
-- **Temperature** — the extension `MII_EX_Biobank_Temperaturbedingungen`, whose
-  context is `Specimen.processing` and whose value is a `Range`. The right element
-  and the right datatype for "35-37 degrees C", and optional since the base
-  profile's `2027.0.0-ballot`.
+- **Staining** —
+  [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.html),
+  with the codes the HL7 EU Lab Semantic Workgroup uses under
+  `Specimen.processing.procedure`; see
+  [Microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining).
+- **Incubation** —
+  [`extension[bebruetung]`](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
+  on the [General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)
+  and, for a targeted culture, on the
+  [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html):
+  the duration as a `Duration`, the temperature as a `Range` in °C, both
+  optional. With a negative result the duration is the time after which nothing
+  grew. The HL7 EU Lab Semantic Workgroup does not code the incubation.

@@ -105,6 +105,32 @@
         ]
       },
       {
+        "id": "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+        "path": "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+        "short": "Bebrütungsdauer",
+        "definition": "Wie lange die Kultur bebrütet wurde (UCUM); bei kein Wachstum die Dauer, nach der nichts gewachsen ist.",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Quantity"
+          }
+        ]
+      },
+      {
+        "id": "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+        "path": "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+        "short": "Bebrütungstemperatur",
+        "definition": "Bei welcher Temperatur die Kultur bebrütet wurde, in Grad Celsius (UCUM).",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Range"
+          }
+        ]
+      },
+      {
         "id": "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie",
         "path": "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie",
         "short": "Allgemeine Mikroskopie",
@@ -700,6 +726,32 @@
         "type": [
           {
             "code": "CodeableConcept"
+          }
+        ]
+      },
+      {
+        "id": "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+        "path": "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+        "short": "Bebrütungsdauer",
+        "definition": "Nur bei kulturellem Nachweis: wie lange bebrütet wurde (UCUM).",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Quantity"
+          }
+        ]
+      },
+      {
+        "id": "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+        "path": "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+        "short": "Bebrütungstemperatur",
+        "definition": "Nur bei kulturellem Nachweis: bei welcher Temperatur bebrütet wurde, in Grad Celsius (UCUM).",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Range"
           }
         ]
       },

@@ -53,29 +53,23 @@ Zuordnung zum Erreger auch ohne Verweise eindeutig; das
 [Urin-Beispiel](profilauswahl-und-abgrenzung.html#chain-general-culture)
 zeigt es.
 
-### `Specimen.processing`: Färbung
+### Färbung und Bebrütung: an der Observation
 
-Die Färbetechnik wird **nicht** unter
-`Specimen.processing.procedure` angegeben, wie die HL7 EU Lab Semantic Workgroup
-es vorschlägt, sondern in einer Extension an der Observation,
-[`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.html), mit
-denselben Codes — siehe
-[Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining):
-Eine Probe wird oft mehrfach gefärbt, ohne dass das Labor Unterproben anlegt,
-und nur an der Observation bleibt erkennbar, welche Färbung zu welchem Befund
-gehört.
+Beide stehen nicht in `Specimen.processing`. Aus einer Probe legt das Labor oft
+mehrere Präparate und mehrere Kulturen an (aerob, anaerob, Pilze), ohne
+Unterproben zu führen; nur an der Observation bleibt erkennbar, welche Färbung
+oder welche Bebrütung zu welchem Befund gehört.
 
-### Bebrütungsdauer und -temperatur
-
-Beide sind optional. Liefert ein Standort sie, stehen sie in `Specimen.processing`:
-
-- **Dauer** — `Specimen.processing.time[x]` als `Period`. `Specimen.processing`
-  hat kein eigenes `Duration`-Element (`Specimen.collection.duration` meint die
-  Entnahme), Start und Ende sind also die FHIR-eigene Form. Genau das verlangt
-  das europäische Datenmodell, wenn es zu seinem Kandidaten-Code `80581-2`
-  vermerkt „mandates for start/enddate" — mit einem `Period` ist die Anforderung
-  erfüllt und kein neuer LOINC-Code nötig.
-- **Temperatur** — die Extension `MII_EX_Biobank_Temperaturbedingungen`, deren
-  Context `Specimen.processing` ist und deren Wert ein `Range` ist. Das richtige
-  Element und der richtige Datentyp für „35–37 °C", und seit dem
-  `2027.0.0-ballot` des Basisprofils optional.
+- **Färbung** —
+  [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.html),
+  mit den Codes, die die HL7 EU Lab Semantic Workgroup unter
+  `Specimen.processing.procedure` verwendet; siehe
+  [Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining).
+- **Bebrütung** —
+  [`extension[bebruetung]`](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
+  an der [Allgemeinen Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)
+  und, bei einer gezielten Kultur, an der
+  [Spezifischen Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html):
+  die Dauer als `Duration`, die Temperatur als `Range` in °C, beide optional.
+  Bei einem negativen Ergebnis ist die Dauer die Zeit, nach der nichts
+  gewachsen ist. Die HL7 EU Lab Semantic Workgroup codiert die Bebrütung nicht.

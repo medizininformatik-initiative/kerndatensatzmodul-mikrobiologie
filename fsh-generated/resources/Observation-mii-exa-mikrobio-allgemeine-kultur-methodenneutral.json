@@ -53,6 +53,39 @@
       "reference": "Organization/mii-exa-mikrobio-labor"
     }
   ],
+  "extension": [
+    {
+      "extension": [
+        {
+          "url": "dauer",
+          "valueDuration": {
+            "value": 48,
+            "code": "h",
+            "system": "http://unitsofmeasure.org",
+            "unit": "hour"
+          }
+        },
+        {
+          "valueRange": {
+            "low": {
+              "value": 35,
+              "code": "Cel",
+              "system": "http://unitsofmeasure.org",
+              "unit": "°C"
+            },
+            "high": {
+              "value": 37,
+              "code": "Cel",
+              "system": "http://unitsofmeasure.org",
+              "unit": "°C"
+            }
+          },
+          "url": "temperatur"
+        }
+      ],
+      "url": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung"
+    }
+  ],
   "status": "final",
   "code": {
     "coding": [

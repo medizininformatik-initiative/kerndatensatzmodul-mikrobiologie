@@ -3,6 +3,7 @@
 [MII_CS_Mikrobio_MRGN_Ergebnis]: CodeSystem-mii-cs-mikrobio-mrgn-ergebnis.html
 [MII_CS_Mikrobio_Resistenzkategorie]: CodeSystem-mii-cs-mikrobio-resistenzkategorie.html
 [MII_CS_Mikrobio_Susceptibility_NORM]: CodeSystem-mii-cs-mikrobio-susceptibility-norm.html
+[MII_EX_Mikrobio_Bebruetung]: StructureDefinition-mii-ex-mikrobio-bebruetung.html
 [MII_EX_Mikrobio_Empfindlichkeit_Norm]: StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.html
 [MII_EX_Mikrobio_Faerbung]: StructureDefinition-mii-ex-mikrobio-faerbung.html
 [mii-exa-mikrobio-allgemeine-bestimmung]: Observation-mii-exa-mikrobio-allgemeine-bestimmung.html
