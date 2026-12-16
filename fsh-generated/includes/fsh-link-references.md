@@ -131,7 +131,6 @@
 [MII_VS_Mikrobio_Virulenz_LOINC]: ValueSet-mii-vs-mikrobio-virulenz-loinc.html
 [MII_VS_Mikrobio_Voraussichtliche_Empfindlichkeit]: ValueSet-mii-vs-mikrobio-voraussichtliche-empfindlichkeit.html
 [mii-sp-mikrobio-interpretation]: SearchParameter-mii-sp-mikrobio-interpretation.html
-[mii-sp-mikrobio-observation-titer]: SearchParameter-mii-sp-mikrobio-observation-titer.html
 [mii-sp-mikrobio-observation-triggered-by]: SearchParameter-mii-sp-mikrobio-observation-triggered-by.html
 [ObservationInterpretation]: SearchParameter-ObservationInterpretation.html
 [ExtensionObservation_TriggeredBy]: StructureDefinition-ext-R5-Observation.triggeredBy.html
