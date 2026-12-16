@@ -16,7 +16,8 @@ The following elements are particularly relevant for the microbiological use cas
     form and independently of the Observation code.
 
 -   **`Specimen.container.type`**\
-    Populated where the bottle or medium is known, e.g. `767385003 |Aerobic blood culture bottle|`.
+    Populated where the container says something about the investigation, above all for blood
+    culture bottles, e.g. `767385003 |Aerobic blood culture bottle|`; for swabs it stays empty.
     `Specimen.type` may be pre-coordinated, such as `866033003 |Blood specimen in aerobic blood
     culture bottle|`, but must then agree with `container.type`.
 
@@ -27,6 +28,16 @@ The following elements are particularly relevant for the microbiological use cas
 -   **`Specimen.parent`**\
     Represents the relationship to the specimen from which another specimen was derived or taken,
     e.g. for further-processed materials or materials obtained from primary specimens.
+
+### Searching
+
+Each question has one element:
+
+| Question | Element | Example |
+|---|---|---|
+| Material (blood, pleural fluid, wound swab) | `Specimen.type`, with subsumption | everything below `119297000 \|Blood specimen\|`, which includes pre-coordinated codes such as `866033003` |
+| Container (blood culture bottle) | `Specimen.container.type` | everything below `878860002 \|Blood culture bottle\|` |
+| Aerobic / anaerobic | `Observation.method` of the culture | `703750006 \|Aerobic culture technique\|`, `703751005 \|Anaerobic culture technique\|` |
 
 ### Isolate as a specimen of its own
 

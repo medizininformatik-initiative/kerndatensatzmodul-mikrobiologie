@@ -20,8 +20,9 @@ folgende Elemente relevant:
     Observation-Code verfügbar zu machen.
 
 -   **`Specimen.container.type`**\
-    Wird befüllt, wenn Flasche oder Medium bekannt sind, z. B. `767385003 |Aerobic blood
-    culture bottle|`. `Specimen.type` darf präkoordiniert sein, etwa `866033003 |Blood specimen
+    Wird befüllt, wenn das Gefäß etwas zur Untersuchung aussagt, vor allem bei
+    Blutkulturflaschen, z. B. `767385003 |Aerobic blood culture bottle|`; bei Abstrichen
+    bleibt es leer. `Specimen.type` darf präkoordiniert sein, etwa `866033003 |Blood specimen
     in aerobic blood culture bottle|`, muss dann aber zu `container.type` passen.
 
 -   **`Specimen.collection.collected[x]`**\
@@ -33,6 +34,16 @@ folgende Elemente relevant:
     Bildet die Beziehung zu dem Specimen ab, aus dem ein anderes
     Specimen abgeleitet oder entnommen wurde, z. B. bei
     weiterverarbeiteten oder aus Primärproben gewonnenen Materialien.
+
+### Suche
+
+Jede Frage hat ein Element:
+
+| Frage | Element | Beispiel |
+|---|---|---|
+| Material (Blut, Pleurapunktat, Wundabstrich) | `Specimen.type`, mit Subsumption | alles unter `119297000 \|Blood specimen\|`; das schließt präkoordinierte Codes wie `866033003` ein |
+| Gefäß (Blutkulturflasche) | `Specimen.container.type` | alles unter `878860002 \|Blood culture bottle\|` |
+| Aerob / anaerob | `Observation.method` der Kultur | `703750006 \|Aerobic culture technique\|`, `703751005 \|Anaerobic culture technique\|` |
 
 ### Isolat als eigene Probe
 
