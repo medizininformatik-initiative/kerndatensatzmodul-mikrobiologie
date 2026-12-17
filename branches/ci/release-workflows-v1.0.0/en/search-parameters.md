@@ -6,7 +6,6 @@ The **Microbiology** module defines the following search parameters beyond the F
 
 | | |
 | :--- | :--- |
-|  | Suche nach der Interpretation einer mikrobiologischen Observation. |
 |  | Suchparameter für die Normkategorie der Empfindlichkeitsextension |
 |  | Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat. |
 

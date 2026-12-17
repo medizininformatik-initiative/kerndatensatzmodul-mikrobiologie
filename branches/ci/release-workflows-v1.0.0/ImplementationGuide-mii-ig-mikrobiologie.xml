@@ -385,23 +385,7 @@
         <valueCode value="special-url"/>
       </extension>
       <extension url="value">
-        <valueString value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueCode value="special-url"/>
-      </extension>
-      <extension url="value">
         <valueString value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/CapabilityStatement/metadata"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueCode value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-interpretation"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -2127,17 +2111,6 @@
       </reference>
       <name value="mii-sp-mikrobio-observation-triggered-by"/>
       <description value="Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="SearchParameter"/>
-      </extension>
-      <reference>
-        <reference value="SearchParameter/ObservationInterpretation"/>
-      </reference>
-      <name value="ObservationInterpretation"/>
-      <description value="Suche nach der Interpretation einer mikrobiologischen Observation."/>
       <exampleBoolean value="false"/>
     </resource>
     <page>

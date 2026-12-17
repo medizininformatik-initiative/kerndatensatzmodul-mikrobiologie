@@ -8,7 +8,6 @@ Das Modul **Mikrobiologie** definiert die folgenden Suchparameter über die FHIR
 
 | | |
 | :--- | :--- |
-|  | Suche nach der Interpretation einer mikrobiologischen Observation. |
 |  | Suchparameter für die Normkategorie der Empfindlichkeitsextension |
 |  | Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat. |
 
