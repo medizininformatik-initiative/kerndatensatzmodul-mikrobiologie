@@ -5,7 +5,7 @@
      where nobody reads it.
      NOTE on "Datasets and Descriptions": it targets logical-models.html, the same
      page as Artifacts → Logical Models. Neither Artifacts-Summary anchor is usable
-     as a link target — see docs/page-structure.md in this repository. That is a
+     as a link target — see mii-kds-module-template/docs/page-structure.md. That is a
      build detail and belongs here, not in the rendered text.
      German mirror: input/translations/de/pagecontent/guidance.md — keep both in step. -->
 

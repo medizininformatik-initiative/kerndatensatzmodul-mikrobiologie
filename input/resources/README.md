@@ -77,7 +77,7 @@ Three places in `sushi-config.yaml` reference this file — all three are active
    (The one file in this repository whose *name* does carry a placeholder is the
    IG-level translation catalogue
    `input/translations/de/ImplementationGuide-mii-ig-{{MODULE_SLUG}}.po`, which
-   **must** be renamed — see `docs/recipes/add-translation.md` §5.)
+   **must** be renamed — see `docs/recipes/add-translation.md` §5 in mii-kds-module-template.)
 2. Check the SNOMED CT pin against the wiki table for your CalVer line.
 3. Add a `system-version` entry per further code system you bind.
 

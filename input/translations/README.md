@@ -42,8 +42,8 @@ input/
    (Poedit, any text editor, or machine translation with human review), and
    rebuild. Only some resource types and fields actually render — see the
    renders/does-not-render table in
-   [`docs/recipes/add-translation.md`](../../docs/recipes/add-translation.md)
-   §4 before you invest in a supplement.
+   [`docs/recipes/add-translation.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/recipes/add-translation.md)
+   of mii-kds-module-template, §4 before you invest in a supplement.
 3. **Pages:** create the German page under
    `input/translations/de/pagecontent/<same-filename>.md`; the publisher
    matches it to the English source by file name.
@@ -57,7 +57,8 @@ input/
    and silently leaves those labels in English. Each `msgid` is the exact page
    `title` from `sushi-config.yaml`, plus the generated root page
    `"Table of Contents"`. See
-   [`docs/recipes/add-translation.md`](../../docs/recipes/add-translation.md) §5.
+   [`docs/recipes/add-translation.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/recipes/add-translation.md) of
+   mii-kds-module-template, §5.
 
 Translations placed under `input/translations/de/` are preserved across
 rebuilds; everything under the repo-root `translations/` directory is
