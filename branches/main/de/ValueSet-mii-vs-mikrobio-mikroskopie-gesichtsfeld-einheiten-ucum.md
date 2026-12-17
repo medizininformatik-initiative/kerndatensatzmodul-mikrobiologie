@@ -34,7 +34,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T14:28:53+00:00",
+  "date" : "2026-12-17T15:21:14+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
