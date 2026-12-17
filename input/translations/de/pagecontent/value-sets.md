@@ -24,7 +24,7 @@ KDS-spezifischen ValueSets möglicherweise unvollständig).
      Die Descriptions sind DEUTSCH (bewusste Entscheidung 2026-09-02, Konsistenz
      mit den uebrigen Ressourcen) und lassen sich nicht uebersetzen: package.db
      kennt keine Sprachspalte, und ein ValueSet-`.po` wird vom Publisher
-     ignoriert (docs/recipes/add-translation.md). Sie stehen daher in beiden
+     ignoriert (mii-kds-module-template/docs/recipes/add-translation.md). Sie stehen daher in beiden
      Sprachfassungen gleich. -->
 
 | ValueSet | Zweck |
