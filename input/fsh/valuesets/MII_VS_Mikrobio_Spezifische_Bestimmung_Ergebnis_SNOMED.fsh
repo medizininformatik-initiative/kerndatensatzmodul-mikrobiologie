@@ -13,13 +13,15 @@ Description: "Ergebnis-ValueSet fuer die spezifische Bestimmung: Nachweis, Aussc
 // liegt nicht unter Detected, eine Abfrage auf Detected verloere den Befund.
 // Seit 2026-11-27 deshalb Detected + component[menge] (siehe Profil). Der Code
 // bleibt fuer bestehende Sender zulaessig, ist aber als abgekuendigt markiert
-// (valueset-deprecated, R4 Core, Kontext ValueSet.compose.include.concept).
+// (structuredefinition-standards-status = deprecated, Kontext
+// ValueSet.compose.include.concept; Nachfolger der abgekuendigten Extension
+// valueset-deprecated laut hl7.fhir.uv.extensions.r4 5.4.1).
 //
 // Die Regel "unbestimmbar -> dataAbsentReason" bleibt unberuehrt:
 //   unbestimmbar     Die Untersuchung liefert keine verwertbare Aussage (PCR
 //                    inhibiert, Material unzureichend).     -> dataAbsentReason
 //   nicht eindeutig  Die Aussage lautet "grenzwertig".      -> value[x], Equivocal
 * $sct#260408008 "Weakly positive"
-* $sct#260408008 ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/valueset-deprecated"
-* $sct#260408008 ^extension[0].valueBoolean = true
+* $sct#260408008 ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status"
+* $sct#260408008 ^extension[0].valueCode = #deprecated
 // "Equivocal result" kommt seit 2026-11-26 ueber das inkludierte ValueSet.

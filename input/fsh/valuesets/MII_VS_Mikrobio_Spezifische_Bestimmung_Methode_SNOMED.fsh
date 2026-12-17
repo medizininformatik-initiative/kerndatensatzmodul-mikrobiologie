@@ -21,14 +21,14 @@ Description: "Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbas
 // Kulturell: am 2026-09-11 hierher zurueckgeholt, siehe den Kommentar im
 // Tests-ValueSet (ehemals Ballotfrage 6, entschieden 2026-11-27).
 * $sct#703752003 "Organism specific culture"
-* $sct#702675006 "Probe with target amplification technique (qualifier value)"
-* $sct#258066000 "Polymerase chain reaction technique (qualifier value)"
-* $sct#1303992007 "Digital polymerase chain reaction technique (qualifier value)"
-* $sct#70601000052104 "Real-time polymerase chain reaction technique (qualifier value)"
-* $sct#1303998006 "Multiplex polymerase chain reaction technique (qualifier value)"
-* $sct#1304048000 "Transcription mediated amplification technique (qualifier value)"
-* $sct#708104000 "Agglutination technique (qualifier value)"
-* $sct#726449005 "Immunoassay technique (qualifier value)"
+* $sct#702675006 "Probe with target amplification"
+* $sct#258066000 "Polymerase chain reaction technique"
+* $sct#1303992007 "Digital polymerase chain reaction technique"
+* $sct#70601000052104 "Real-time polymerase chain reaction technique"
+* $sct#1303998006 "Multiplex polymerase chain reaction technique"
+* $sct#1304048000 "Transcription mediated amplification technique"
+* $sct#708104000 "Agglutination technique"
+* $sct#726449005 "Immunoassay technique"
 * $sct#703444002 "Fluorescent immunoassay (qualifier value)"
 // 703752003 (mikroorganismusspezifische Kulturtechnik) steht oben in diesem
 // ValueSet. Die HL7 EU Lab Semantic Workgroup stellt zu diesem Code selbst die
@@ -39,8 +39,8 @@ Description: "Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbas
 
 // Aus dem Methodenblock des Blattes "Molecular techniques", der fuer den
 // gezielten wie den allgemeinen Nachweis gilt.
-* $sct#1259932009 "Loop-mediated isothermal amplification technique (qualifier value)"
-* $sct#1304162005 "Nucleic acid sequencing technique (qualifier value)"
+* $sct#1259932009 "Loop-mediated isothermal amplification technique"
+* $sct#1304162005 "Nucleic acid sequencing technique"
 
 // Die SNOMED-Anforderung "Targeted rapid biochemical microbial detection
 // technique" (VITEK) stand hier; in der Datenmodell-Fassung vom 2026-09-10 ist

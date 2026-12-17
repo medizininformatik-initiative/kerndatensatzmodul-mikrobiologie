@@ -7,7 +7,7 @@ Description: "Ergebnis-ValueSet fuer die allgemeine und die spezifische Kultur: 
 * ^date = "2026-12-17"
 * ^status = #active
 * $sct#365698005 "Organism growth"
-* $sct#264868006 "No growth (qualifier value)"
+* $sct#264868006 "No growth"
 // Graubereich zwischen Wachstum und keinem Wachstum, ergänzt auf Vorschlag der
 // europäischen Arbeitsgruppe. "Equivocal result" ist achsenneutral (Elternkonzept
 // 281296001 |Result comments|) und passt deshalb sowohl hier als auch bei der

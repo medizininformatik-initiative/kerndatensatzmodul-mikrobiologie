@@ -18,8 +18,18 @@
 # Extension-Referenzen bleiben unversioniert wie im ganzen KDS; die Version legt pin-canonicals bei der Publikation fest. Wortgleich im Basismodul Labor.
 %multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/extension-quantity-translation'%
 
+# Dieselbe Entscheidung; quantity-precision liegt zusaetzlich in hl7.fhir.r4.core, die Mehrdeutigkeit ist dort strukturell. Wortgleich im Basismodul Labor.
+%multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/quantity-precision'%
+
+# Dieselbe Entscheidung fuer iso21090-PQ-translation, das SpecimenCore des Basismoduls im Probe-Profil vererbt.
+%multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/iso21090-PQ-translation'%
+
+# Die v2-Bindungen erbt das Probe-Profil von SpecimenCore; THO liegt in mehreren Versionen im Abhaengigkeitsbaum, der Publisher nimmt 3.0.0 aus dem gepinnten THO 7.5.0.
+%multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0%
+
 # OIDs fuer ValueSets und CodeSystems sind eine Empfehlung fuer OID-basierte Systeme (CDA); auto-oid-root braucht einen zugewiesenen MII-Wurzel-OID, der nicht vorliegt. Das Basismodul Labor haelt es genauso.
 %should have an OID assigned%
+%could usefully have an OID assigned%
 
 # Der Diskriminator stammt aus dem Elternprofil und betrifft eine kuenftige R5-Migration; dieses Modul ist R4 und kann ihn nicht handeln.
 %The discriminator type 'pattern' is deprecated%
@@ -45,6 +55,9 @@ No definition could be found for URL value 'https://www.medizininformatik-initia
 # Verweis auf ein FREMDES experimentelles CodeSystem: der NCI Thesaurus aus artifact-topic. Bewusst je System gefiltert, damit ein eigenes experimentelles CodeSystem sichtbar bliebe.
 %Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl%
 
+# Verweis auf ein FREMDES experimentelles CodeSystem: UCUM; die experimental-Kennzeichnung stammt nicht aus den Ressourcen dieses Moduls.
+%Reference to experimental CodeSystem http://unitsofmeasure.org%
+
 # Verweis auf ein FREMDES experimentelles CodeSystem: observation-triggeredbytype aus der mitgefuehrten R5-Extension.
 %Reference to experimental CodeSystem http://hl7.org/fhir/observation-triggeredbytype%
 
@@ -55,6 +68,7 @@ No definition could be found for URL value 'https://www.medizininformatik-initia
 %A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found%
 %A definition for CodeSystem 'null' version 'null' could not be found%
 %Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org'%
+%Unknown Code '1/mL' in the CodeSystem 'http://unitsofmeasure.org'%
 
 # LOINC fuehrt 101433-1 als Ord, gibt aber {score} als Beispieleinheit an; der Nugent-Score ist eine Zahl von 0 bis 10 und wird als Quantity berichtet.
 %The LOINC code 101433-1 (%
