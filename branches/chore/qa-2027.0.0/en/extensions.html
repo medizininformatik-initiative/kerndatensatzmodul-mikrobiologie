@@ -405,16 +405,11 @@ use it, the latter for a targeted culture.</p>
 
 <h3 id="r5-triggering-observations">R5: Triggering observation(s)</h3>
 
-<p><a href="StructureDefinition-ext-R5-Observation.triggeredBy.html">ext-R5-Observation.triggeredBy</a>
-is <strong>not</strong> an MII extension. It is a copy of the HL7 cross-version extension
-<code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy</code>,
-which backports the R5 element <code class="language-plaintext highlighter-rouge">Observation.triggeredBy</code> to R4, kept under its
-original canonical, publisher and work group.</p>
-
-<p>It is vendored because Simplifier did not support the <code class="language-plaintext highlighter-rouge">xver</code> packages, which broke
-snapshot generation. Once the module can depend on the package again, this copy is
-removed and the dependency restored — the canonical does not change, so consumers
-are unaffected.</p>
+<p><a href="https://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Observation.triggeredBy.html">ext-R5-Observation.triggeredBy</a>
+is <strong>not</strong> an MII extension. It is the HL7 cross-version extension
+<code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy</code>
+from the package <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.xver-r5.r4</code> 0.1.0, which backports the R5 element
+<code class="language-plaintext highlighter-rouge">Observation.triggeredBy</code> to R4.</p>
 
 <p>The module uses it to model the reflex chain: an investigation records the
 investigation that triggered it, with <code class="language-plaintext highlighter-rouge">type = reflex</code>. See
@@ -452,7 +447,7 @@ makes the chain searchable.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 10:58:00 +0000">
+  <span title="2026-12-17 11:15:00 +0000">
     2026-12-17
   </span>
 

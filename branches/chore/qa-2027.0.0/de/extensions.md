@@ -22,9 +22,7 @@ Ihr Kontext ist `Observation.interpretation`, nicht die Observation, und genau d
 
 ### R5: Triggering observation(s)
 
-[ext-R5-Observation.triggeredBy](StructureDefinition-ext-R5-Observation.triggeredBy.md) ist **keine** MII-Extension. Sie ist eine Kopie der HL7-Cross-Version-Extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy`, die das R5-Element `Observation.triggeredBy` nach R4 zurückportiert, mitgeführt unter ihrer ursprünglichen Canonical, ihrem Publisher und ihrer Work Group.
-
-Sie wird mitgeführt, weil Simplifier die `xver`-Pakete nicht unterstützte, was die Snapshot-Generierung brach. Sobald das Modul wieder von dem Paket abhängen kann, entfällt diese Kopie und die Abhängigkeit kommt zurück — die Canonical ändert sich dabei nicht, Konsumenten sind also nicht betroffen.
+[ext-R5-Observation.triggeredBy](https://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Observation.triggeredBy.html) ist **keine** MII-Extension. Sie ist die HL7-Cross-Version-Extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy` aus dem Paket `hl7.fhir.uv.xver-r5.r4` 0.1.0, die das R5-Element `Observation.triggeredBy` nach R4 zurückportiert.
 
 Das Modul bildet damit die Reflexkette ab: Eine Untersuchung hält fest, welche Untersuchung sie ausgelöst hat, mit `type = reflex`. Die Modellierung steht unter [FHIR-Profile - Modellierungshinweise](fhir-profile.md), die daraus entstehende Kette unter [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.md). Der Suchparameter [mii-sp-mikrobio-observation-triggered-by](SearchParameter-mii-sp-mikrobio-observation-triggered-by.md) macht die Kette suchbar.
 

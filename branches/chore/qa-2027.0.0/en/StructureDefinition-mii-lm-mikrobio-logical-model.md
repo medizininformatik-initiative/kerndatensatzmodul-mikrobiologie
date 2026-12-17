@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-l
   "title" : "MII LM Mikrobio Befund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T10:58:54+00:00",
+  "date" : "2026-12-17T11:15:20+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
