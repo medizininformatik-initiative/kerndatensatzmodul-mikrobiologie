@@ -316,7 +316,7 @@ dependencies:
   # ---- added by the migration: TEMPLATE MACHINERY, not source identity ----
   # Required by the CRMI profiles this IG now claims under meta.profile above.
   # Without it the three crmi-*implementationguide claims cannot resolve.
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # ---- added by the migration: MEASURED, each with the number that decided it ----
   # R5 cross-version extensions. The SOURCE dropped this pin with the note
   # "re-add once Simplifier supports it - it causes problems in snapshot
@@ -344,8 +344,8 @@ dependencies:
   # 5.2.0 und 5.3.0, THO 6.2.0 und 7.3.0), was der Publisher als "multiple
   # different potential matches" meldete und wobei er selbst entschied, welche
   # Version gilt.
-  hl7.fhir.uv.extensions.r4: 5.2.0
-  hl7.terminology.r4: 7.1.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
+  hl7.terminology.r4: 7.5.0
   # 2026-09-10 neu: Traeger von MII_PR_Biobank_Specimen_Bioprobe_Core, dem Parent
   # von MII_PR_Mikrobio_Probe. Die Seite probe.md verwies schon vorher auf dieses
   # Profil, ohne dass das Modul es aufloesen konnte. Version rc2 statt der
