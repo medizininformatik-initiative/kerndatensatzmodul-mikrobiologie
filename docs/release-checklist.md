@@ -14,70 +14,6 @@ entry names the condition, how to check it, and what to do if it has changed.
 
 ## Open items
 
-### Biobank `temperaturbedingungen` cardinality — RESOLVED 2026-09-14
-
-- **Condition we relied on:** `MII_EX_Biobank_Temperaturbedingungen` was `1..1` on
-  `Specimen.processing` in `de.medizininformatikinitiative.kerndatensatz.biobank`
-  `2027.0.0-ballot.rc2`. Because a derived profile can only narrow, the mandatory
-  extension was inherited by `MII_PR_Mikrobio_Probe` and made
-  `Specimen.processing` unusable for microbiological processing.
-- **What happened:** the biobank module relaxed it in `2027.0.0-ballot`. Measured
-  against the registry tarballs of both versions on 2026-09-14:
-
-  | Element | rc2 | ballot |
-  |---|---|---|
-  | `Specimen.processing.extension` | `1..*` | unconstrained |
-  | `Specimen.processing.extension:temperaturbedingungen` | `1..1` | `0..1` |
-  | `Specimen.processing:lagerprozess.extension` | unconstrained | `1..*` |
-  | `…lagerprozess.extension:temperaturbedingungen` | `1..1` | `0..1` |
-
-- **What was done:** the pin moved to `2027.0.0-ballot`; the ballot question was
-  removed from `probe.md` and from the `mii-pr-mikrobio-probe` intro in both
-  languages, its entry dropped from `index.md`, and the remaining questions
-  renumbered so the list runs 1 to 6 without a gap. The temperature sentences
-  were removed from the `processing` `^comment` and the TODO block in
-  `MII_PR_Mikrobio_Probe.fsh` and from the rationale in
-  `MII_EX_Mikrobio_Faerbung.fsh`. The one genuine error in the build — "the slice
-  definition for `Specimen.processing:lagerprozess.extension` has a minimum of 0
-  but the slices add up to a minimum of 1" — disappeared with the bump.
-- **What is now open instead:** the `Specimen.processing` route for the staining
-  technique and for incubation is blocked only by ballot question 1, whether a
-  Specimen resource exists at all. If the ballot answers that it does, both
-  decisions should be revisited: the stain could move to
-  `Specimen.processing.procedure` without recoding, since
-  `MII_EX_Mikrobio_Faerbung` already binds the coordination's own value set, and
-  incubation could be represented per ballot question 3.
-
-### Ballot question 1 — availability of a Specimen resource
-
-- **Condition:** `MIKRO_OBSERVATION_COMMON` sets `specimen 1..`, which presupposes
-  that sites produce a Specimen resource.
-- **How to check:** the ballot comments.
-- **If sites cannot supply one:** relax `specimen` to `0..1` in the RuleSet and
-  state on `probe.md` that pre-coordinated LOINC codes then carry the material.
-  This affects all investigation profiles at once.
-
-### Ballot question 6 — the result of a targeted culture
-
-- **Condition we rely on:** a targeted culture reports `Detected` / `Not detected`
-  like any other targeted detection, and the growth codes `365698005` /
-  `264868006` stay bound on general culture only. One profile covers targeted
-  detection whatever the technique.
-- **Why it matters:** the HL7 EU Lab Semantic Workgroup keeps targeted culture
-  separate and binds growth codes there, so this is a deliberate deviation, stated
-  as ballot question 6 rather than resolved silently. If sites need the growth
-  vocabulary, the binding has to come back — and with it, possibly, a second
-  profile.
-- **Why it was decided this way:** the culture is already stated by the test code,
-  whose method axis carries `Organism specific culture`, so repeating it in the
-  value duplicates the code. And the sites implement the un-split state; the split
-  was new in 2027.0.0 and had appeared in no release, so keeping it would have
-  imposed rework without gaining a statement.
-- **How to check:** before publication, look at whether the ballot answered. If
-  sites need `Organism growth` / `No growth`, widen
-  `mii-vs-mikrobio-spezifische-bestimmung-ergebnis-snomed` and reconsider the
-  single profile.
-
 ### Interim code for the semiquantitative microscopy component
 
 - **Condition we relied on:** LOINC has no code for "semiquantitative value for
@@ -99,34 +35,18 @@ entry names the condition, how to check it, and what to do if it has changed.
 
 ### Terminology-server certificate in CI
 
-- **Condition we relied on:** the workflows read the client certificate from the
-  organisation secrets `CDS_DEV_CLIENT_CERT`, `CDS_DEV_CLIENT_KEY` and
-  `CDS_DEV_CLIENT_CERT_PASSWORD`. The scaffold expects `SU_TERMSERV_*`, which the
-  MII organisation does not use — measured on 2026-09-10 from a CI log, where the
-  variables arrived empty and every build silently fell back to the public HL7
-  server.
-- **Why it matters:** without the certificate the build validates against
-  whatever SNOMED and LOINC versions tx.fhir.org happens to serve, not against
-  the versions this module pins. The build still succeeds, so the only signal is
-  a `::warning` in the log.
-- **How to check:** open the newest `ig-publisher.yml` run and look at the step
-  summary. It says either "Terminology: SU-TermServ via client-certificate proxy"
-  or "Terminology: public HL7 fallback". The step summary is not in the run log —
-  the log holds only the script that writes it, with both branches in it. Read the
-  log instead for what actually happened: the environment dump of the selection
-  step shows `SU_TERMSERV_CLIENT_CERT: ***` when the secret arrived and an empty
-  value when it did not, the step "Stop terminology proxy" exists only where the
-  proxy was started, and the SNOMED edition the publisher validated against
-  appears as `.../version/<yyyymmdd>`.
-- **RESOLVED on 2026-09-10**, run 34480399801 on `v2027.0.0-ballot.rc1`: all three
-  secrets arrive populated, the proxy step ran, 758 log lines address
-  `127.0.0.1:8090`, and the edition used is
-  `http://snomed.info/sct/900000000000207008/version/20260701` — the pinned one,
-  not the public server's 20250201. Errors 208, Warnings 63, Info 152, Broken
-  Links 0, unchanged against the local build, so the switch added no noise. The
-  same run on `main` still falls back, and will until this branch is merged.
-- **If the fallback line appears:** the secret names have drifted again. Compare
-  against the labor module, which carries the same mapping.
+- **Condition:** the workflows read the client certificate from the organisation
+  secrets `SU_TERMSERV_CLIENT_CERT`, `SU_TERMSERV_CLIENT_KEY` and
+  `SU_TERMSERV_CLIENT_PASSWORD`.
+- **Why it matters:** without the certificate the build falls back to the public
+  HL7 server and validates against whatever SNOMED CT and LOINC versions it
+  serves, not the pinned ones. The build still succeeds.
+- **How to check:** the step summary of the newest `ig-publisher.yml` run says
+  either "Terminology: SU-TermServ (…) via client-certificate proxy" or
+  "Terminology: public HL7 fallback". In the log, the environment of the
+  selection step shows `SU_TERMSERV_CLIENT_CERT: ***` when the secret arrived.
+- **If the fallback line appears:** compare the secret names with the laboratory
+  module.
 
 ### Artifact topics inherited from the Laboratory module
 
@@ -140,7 +60,7 @@ entry names the condition, how to check it, and what to do if it has changed.
   entries exist and appends beyond them. Measured on 2026-09-11: one insert
   against that parent leaves the parent's second topic in place, three inserts
   append a third. So if the Laboratory module ever declares a **third** topic, it
-  appears silently as a third entry in all 22 profiles of this module — no error,
+  appears silently as a third entry in every profile derived from it — no error,
   no warning.
 - **How to check:** after every bump of the `laborbefund` dependency, run
   `python3 -c "import json;d=json.load(open('fsh-generated/resources/StructureDefinition-mii-pr-mikrobio-keimzahl.json'));print([e['valueCodeableConcept']['coding'][0]['code'] for e in d['extension'] if e['url'].endswith('artifact-topic')])"`

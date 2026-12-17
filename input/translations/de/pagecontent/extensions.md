@@ -3,9 +3,8 @@
      der früheren Kombi-Seite profiles-and-extensions.md). -->
 
 Das Modul definiert **drei** eigene Extensions nach der MII-Namenskonvention
-`MII_EX_<Modul>_<Name>` und führt **eine** HL7-Cross-Version-Extension mit, die
-es bisher nicht aus einem Paket beziehen kann. Die Profile, die sie verwenden,
-stehen auf der Seite [Profile](profiles.html).
+`MII_EX_<Modul>_<Name>` und verwendet **eine** HL7-Cross-Version-Extension. Die
+Profile, die sie verwenden, stehen auf der Seite [Profile](profiles.html).
 
 ### MII EX Mikrobio Empfindlichkeit Norm
 

@@ -4,9 +4,8 @@
      German mirror: input/translations/de/pagecontent/extensions.md. -->
 
 The module defines **three** extensions of its own, following the MII naming
-convention `MII_EX_<Module>_<Name>`, and vendors **one** HL7 cross-version
-extension it cannot yet obtain from a package. The profiles that use them are on
-the [Profiles](profiles.html) page.
+convention `MII_EX_<Module>_<Name>`, and uses **one** HL7 cross-version
+extension. The profiles that use them are on the [Profiles](profiles.html) page.
 
 ### MII EX Mikrobio Empfindlichkeit Norm
 

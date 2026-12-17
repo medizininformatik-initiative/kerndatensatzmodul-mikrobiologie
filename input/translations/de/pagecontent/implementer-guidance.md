@@ -109,8 +109,7 @@ MII-Terminologieserver verwendet:
 
 Der Zugang ist über Clientzertifikate geschützt und wird an Einrichtungen in
 Deutschland vergeben. Die Versionen, auf die dieser Leitfaden gepinnt ist, stehen
-in seinen [Expansionsparametern](Parameters-mii-param-mikrobio-manifest.html) —
-derzeit SNOMED CT `20260701` und LOINC `2.82`. Eine Expansion gegen eine andere
+in seinen [Expansionsparametern](Parameters-mii-param-mikrobio-manifest.html). Eine Expansion gegen eine andere
 Version kann eine andere Codemenge ergeben; die ValueSets dieses Moduls werden
 über LOINC-Achsenfilter gebildet, ein Versionswechsel verschiebt also die
 Mitgliedschaft und nicht nur die Anzeige.

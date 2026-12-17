@@ -7,4 +7,4 @@ Description: "Gruende fuer ein fehlendes Untersuchungsergebnis. Ergaenzt die FHI
 * ^date = "2026-12-17"
 * ^status = #active
 * include codes from valueset http://hl7.org/fhir/ValueSet/data-absent-reason
-* $sct#82334004 "Indeterminate (qualifier value)"
+* $sct#82334004 "Indeterminate"

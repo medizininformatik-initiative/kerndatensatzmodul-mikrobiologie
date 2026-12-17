@@ -13,7 +13,7 @@ Description: "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizier
 // von 264887000 (Not isolated), das ebenfalls kulturbezogen formuliert ist. Die allgemeine
 // Bestimmung ist nicht kulturbasiert, daher der methodenneutrale Code.
 // Ein unbestimmbares Ergebnis wird nicht hierueber, sondern ueber dataAbsentReason abgebildet.
-* $sct#260415000 "Not detected (qualifier value)"
+* $sct#260415000 "Not detected"
 // NORMALFLORA (Issue #135, 2026-12-16; wie HL7 EU Lab Semantic Workgroup,
 // hl7-eu/laboratory#188): Ist nur Normalflora gewachsen, meldet die
 // Identifizierung 23506009 oder ein spezifischeres Kind (Rachen-, Haut-,

@@ -25,7 +25,7 @@ Description: "Zielgerichteter molekularer Erregernachweis mit positivem Ergebnis
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#260373001 "Detected (qualifier value)"
+* valueCodeableConcept = $sct#260373001 "Detected"
 * method = $sct#70601000052104 "Real-time polymerase chain reaction technique"
 * derivedFrom = Reference(mii-exa-mikrobio-ct-wert)
 * specimen = Reference(mii-exa-mikrobio-probe)

@@ -6,5 +6,5 @@ Description: "Ergebnis-ValueSet für zielgerichtete qualitative Nachweise: nachg
 * insert Publisher
 * ^date = "2026-12-17"
 * ^status = #active
-* $sct#260373001 "Detected (qualifier value)"
-* $sct#260415000 "Not detected (qualifier value)"
+* $sct#260373001 "Detected"
+* $sct#260415000 "Not detected"

@@ -22,5 +22,5 @@ Description: "Auraminfärbung ohne Nachweis säurefester Stäbchen: der negative
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#260415000 "Not detected (qualifier value)"
+* valueCodeableConcept = $sct#260415000 "Not detected"
 * specimen = Reference(mii-exa-mikrobio-probe)

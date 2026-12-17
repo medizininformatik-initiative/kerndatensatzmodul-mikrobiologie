@@ -20,7 +20,7 @@ Description: "Kinyounfärbung mit Nachweis säurefester Stäbchen, semiquantitat
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#260373001 "Detected (qualifier value)"
+* valueCodeableConcept = $sct#260373001 "Detected"
 * component[menge].code = $sct#103392008 "Semi-quantitative value"
 * component[menge].valueCodeableConcept = $sct#441517005 "Present two plus out of three plus"
 * extension[faerbung].valueCodeableConcept = $sct#36878004 "Acid fast Kinyoun's cold carbolfuchsin stain method"

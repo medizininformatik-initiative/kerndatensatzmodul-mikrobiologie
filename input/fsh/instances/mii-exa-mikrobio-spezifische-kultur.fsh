@@ -15,6 +15,6 @@ Description: "Zielgerichteter Nachweis eines vordefinierten Erregers, kulturell 
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#260373001 "Detected (qualifier value)"
+* valueCodeableConcept = $sct#260373001 "Detected"
 * method = $sct#703752003 "Organism specific culture"
 * specimen = Reference(mii-exa-mikrobio-probe)
