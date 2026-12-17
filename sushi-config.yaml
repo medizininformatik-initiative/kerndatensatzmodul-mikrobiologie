@@ -323,9 +323,9 @@ dependencies:
   # R5 cross-version extensions. The SOURCE dropped this pin with the note
   # "re-add once Simplifier supports it - it causes problems in snapshot
   # generation". That constraint was SIMPLIFIER's; on the IG Publisher the pin
-  # works. The module mirrors the R5 extension locally
-  # (StructureDefinition-ext-R5-Observation.triggeredBy), whose bindings point
-  # into this package. Measured 2026-08-25: without it 21 errors
+  # works. Since 2026-12-17 the extension Observation.triggeredBy comes from this
+  # package alone; the module's copy of it is gone (same canonical, same
+  # content). Measured 2026-08-25: without the package 21 errors
   # "A definition could not be found for Canonical URL
   # http://hl7.org/fhir/uv/xver/ValueSet/R5-observation-..."; with it, 0.
   hl7.fhir.uv.xver-r5.r4: 0.1.0
@@ -367,10 +367,8 @@ dependencies:
   # de.medizininformatikinitiative.kerndatensatz.meta: 2026.0.0
   # hl7.fhir.uv.xver-r5.r4: 0.1.0                 # the source DELIBERATELY dropped this: its
   #                                               # sushi-config carried the note "re-add once Simplifier
-  #                                               # supports it — it breaks snapshot generation". The module
-  #                                               # mirrors the R5 extension locally instead
-  #                                               # (StructureDefinition-ext-R5-Observation.triggeredBy).
-  #                                               # Re-adding it is a MODELLING decision, out of migration scope.
+  #                                               # supports it — it breaks snapshot generation". Re-added
+  #                                               # above; it alone provides the extension since 2026-12-17.
   # hl7.terminology.r4 und hl7.fhir.uv.extensions.r4 standen hier als
   # Gate-A-Empfehlung (7.3.0 / 5.3.0). Am 2026-09-09 entschieden und oben
   # gesetzt — allerdings auf 7.1.0 / 5.2.0, den Versionen des Basismoduls Labor,

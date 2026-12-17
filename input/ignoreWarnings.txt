@@ -15,9 +15,6 @@
 # Quittung fuer pin-canonicals: pin-all in sushi-config.yaml — der Publisher meldet jede Referenz, die er auf eine Version festlegt.
 %Pinned the version of%
 
-# Die xver-Extension wird als eigene Kopie mitgefuehrt, weil Simplifier die xver-Pakete nicht unterstuetzt, und ist zugleich als Abhaengigkeit gesetzt; beide Definitionen derselben Canonical kollidieren zwangslaeufig. Begruendung in input/fsh/extensions/ExtensionObservation_TriggeredBy.fsh.
-%potential matches for the url 'http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy'%
-
 # Extension-Referenzen bleiben unversioniert wie im ganzen KDS; die Version legt pin-canonicals bei der Publikation fest. Wortgleich im Basismodul Labor.
 %multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/extension-quantity-translation'%
 
@@ -35,9 +32,6 @@
 
 # Das CodeSystem spdx-license gehoert der FHIR-Kernspezifikation und wird dort als draft gefuehrt. Wortgleich im Basismodul Labor.
 %Reference to draft CodeSystem http://hl7.org/fhir/spdx-license%
-
-# ext-R5-Observation.triggeredBy ist eine zeichengleiche Kopie der HL7-Extension aus xver 0.1.0; die Meldung verlangt eine neuere HL7-Hausregel, die das Originalpaket selbst nicht erfuellt.
-%The nominated WG 'fhir' means that%
 
 # Die Resource-Id folgt der MII-Namenskonvention (mii-ig-mikrobiologie) und nicht der packageId; das Basismodul Labor haelt es genauso.
 The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.mikrobiologie
