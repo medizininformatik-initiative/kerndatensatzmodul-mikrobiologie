@@ -10,8 +10,8 @@ references it.
 
 The following elements are particularly relevant for the microbiological use cases:
 
--   **`Specimen.type[sct]`**\
-    Should be populated with the specimen type. This applies even where the material is already
+-   **`Specimen.type.coding:sct`**\
+    Mandatory (inherited). Give the specimen type even where the material is already
     pre-coordinated in the LOINC code used, so that the specimen type is available in a structured
     form and independently of the Observation code.
 
@@ -22,8 +22,10 @@ The following elements are particularly relevant for the microbiological use cas
     culture bottle|`, but must then agree with `container.type`.
 
 -   **`Specimen.collection.collected[x]`**\
-    Gives the time of specimen collection. If that is not known, the time of specimen receipt may
-    be documented instead.
+    Gives the time of specimen collection; mandatory (inherited `1..1`). If it is not known,
+    `collectedDateTime` carries the DataAbsentReason extension with `unknown`, as the
+    [Conformance rules of the Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten) require for mandatory elements,
+    and the time of receipt goes into `Specimen.receivedTime`.
 
 -   **`Specimen.parent`**\
     Represents the relationship to the specimen from which another specimen was derived or taken,

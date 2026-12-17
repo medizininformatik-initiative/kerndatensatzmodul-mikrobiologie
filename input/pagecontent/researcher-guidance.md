@@ -69,11 +69,8 @@ Four subjects decide whether microbiological data is read correctly:
   assessed, and the norm the assessment rests on. S, I and R are only comparable
   between sites when the underlying rule set is known, which is why it travels
   with the result.
-* [FHIR Profiles – Modelling Notes](fhir-profile.html) — how the steps of a
-  diagnostic workflow are linked. Any query that follows an isolate from culture
-  to susceptibility depends on these relations, and the three of them mean
-  different things: `triggeredBy` a triggered follow-up investigation,
-  `derivedFrom` a derived result, `hasMember` a panel.
+* [FHIR Profiles – Modelling Notes](fhir-profile.html) — why a triggered
+  follow-up investigation is linked with `triggeredBy` and not with `derivedFrom`.
 * [Specimen](probe.html) — what was measured from, and which module owns that
   description.
 

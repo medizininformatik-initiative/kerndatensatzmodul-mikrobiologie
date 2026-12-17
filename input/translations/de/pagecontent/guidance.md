@@ -24,7 +24,7 @@ eigener DiagnosticReport fasst die Ergebnisse zusammen, die zu einem
 mikrobiologischen Befund gehören.
 
 Für alle Untersuchungen, die dieses Informationsmodell nicht abdeckt, kann das
-[KDS-Modul Labor](https://simplifier.net/medizininformatikinitiative-modullabor "KDS-Modul Labor")
+[KDS-Modul Labor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/ "KDS-Modul Labor")
 verwendet werden.
 
 Die ausführlich behandelten Themen haben eigene Seiten:

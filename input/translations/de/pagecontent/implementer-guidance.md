@@ -43,17 +43,18 @@ Meta-Modul gepflegt, nicht hier wiederholt:
 
 ### Technische Artefakte
 
-* [Profile](profiles.html) — die 22 Profile mit ihren Einschränkungen, je eines
+* [Profile](profiles.html) — die Profile mit ihren Einschränkungen, je eines
   pro Untersuchungsart sowie Befund und Probe
-* [Extensions](extensions.html) — die Norm hinter einer Empfindlichkeitsbewertung
-  und der R5-Backport, der die auslösende Untersuchung trägt
-* [ValueSets](value-sets.html) — die 48 ValueSets, die das Modul definiert
-* [CodeSysteme](code-systems.html) — die vier, die das Modul selbst definiert,
+* [Extensions](extensions.html) — die Extensions des Moduls (Empfindlichkeitsnorm,
+  Färbung, Bebrütung) und die HL7-Cross-Version-Extension für die auslösende
+  Untersuchung
+* [ValueSets](value-sets.html) — die ValueSets, die das Modul definiert
+* [CodeSysteme](code-systems.html) — die CodeSysteme, die das Modul selbst definiert,
   darunter die Interimscodes für Fälle, in denen noch kein LOINC- oder
   SNOMED-Code existiert
 * [Capability Statements](capability-statements.html) — die REST-Anforderungen
   einschließlich Interaktionen und Suchparametern
-* [Suchparameter](search-parameters.html) — die vier, die das Modul definiert,
+* [Suchparameter](search-parameters.html) — die Suchparameter, die das Modul definiert,
   darunter der für die auslösende Untersuchung
 * [Beispiele](examples.html) — Musterressourcen
 * [ImplementationGuide-Ressource](ImplementationGuide-mii-ig-mikrobiologie.html) —
@@ -71,7 +72,6 @@ Vier Themen sind für die Umsetzung gesondert beschrieben:
 * [Interpretation](interpretation.html) — die Empfindlichkeitskategorien, die
   Norm, auf der sie beruhen, und das Verhältnis von Messwert und Bewertung
 * [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.html) — die
-  Konventionen hinter den Profilen: Postkoordination, die Methodenachse und die
   Abbildung diagnostischer Ketten
 * [Probe](probe.html) — die Abbildung des Probenmaterials über das Basismodul
 
@@ -82,7 +82,7 @@ Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://medizininformat
 
 Auch die genetischen Untersuchungen sind spezifisch für den mikrobiologischen Bereich und unterscheiden sich daher vom [KDS-Modul Molekulargenetischer Befundbericht](https://simplifier.net/medizininformatikinitiative-modulomics "KDS-Modul Molekulargenetischer Befundbericht").
 
-Für die Beschreibung des Präparats verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles und der Organisation wird auf das [KDS-Modul Fall](https://simplifier.net/medizininformatikinitiative-modulfall "KDS-Modul Fall") bzw. [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten  "KDS-Modul Strukturdaten")  verwiesen.
+Für die Beschreibung des Präparats verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles wird auf [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) des KDS-Basismoduls, für die Organisation auf das [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten  "KDS-Modul Strukturdaten")  verwiesen.
 
 ### Referenzen
 

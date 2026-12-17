@@ -441,6 +441,7 @@ Die Änderungen in diesem Release basieren auf:
 | `mii-pr-mikrobio-resistenzgene` | entfernt/ersetzt | aktiv bis Vorgängerversion | in zusammengeführtes 2027-Profil für Resistenzmechanismen/Determinanten aufgegangen | Profil wird im 2027-Modell nicht mehr veröffentlicht | Frühere Component-Angaben zum Gennamen (`component[NamedesGens*]`) auf präkoordinierte `Observation.code`-Codierung im Zielprofil mappen; Nachweis weiterhin über `valueCodeableConcept` |
 | `mii-pr-mikrobio-resistenzmutation` | entfernt/ersetzt | aktiv bis Vorgängerversion | in zusammengeführtes 2027-Profil für Resistenzmechanismen/Determinanten aufgegangen | Profil wird im 2027-Modell nicht mehr veröffentlicht | Frühere Component-Angaben zur Resistenzmutation (`component[MicroorganismResistanceMutation]`) auf präkoordinierte `Observation.code`-Codierung im Zielprofil mappen; Nachweis weiterhin über `valueCodeableConcept` |
 | `mii-pr-mikrobio-serologie-immunologie` | entfernt/ersetzt | aktiv bis Vorgängerversion | in das 2027-Profil Spezifische Bestimmung überführt, Komponenten wurden in eigene Profile überführt | Profil wird im 2027-Modell nicht mehr veröffentlicht | Mapping in die 2027-Profile überführen |
+
 ##### Terminologien (ValueSets)
 
 ###### Neue/umbenannte ValueSet-URLs (Canonicals)

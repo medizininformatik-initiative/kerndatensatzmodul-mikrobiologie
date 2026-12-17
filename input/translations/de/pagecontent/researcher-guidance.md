@@ -68,12 +68,9 @@ werden:
   bewertet wird und auf welcher Norm die Bewertung beruht. S, I und R sind
   zwischen Standorten nur vergleichbar, wenn das zugrunde liegende Regelwerk
   bekannt ist; deshalb wird es am Ergebnis mitgeführt.
-* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.html) — wie die
-  Schritte eines diagnostischen Ablaufs verknüpft sind. Jede Abfrage, die ein
-  Isolat von der Kultur bis zur Empfindlichkeit verfolgt, hängt an diesen
-  Beziehungen, und die drei bedeuten Verschiedenes: `triggeredBy` eine
-  ausgelöste Folgeuntersuchung, `derivedFrom` ein abgeleitetes Ergebnis,
-  `hasMember` ein Panel.
+* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.html) — warum eine
+  ausgelöste Folgeuntersuchung mit `triggeredBy` und nicht mit `derivedFrom`
+  verknüpft wird.
 * [Probe](probe.html) — woraus gemessen wurde und welches Modul diese
   Beschreibung führt.
 

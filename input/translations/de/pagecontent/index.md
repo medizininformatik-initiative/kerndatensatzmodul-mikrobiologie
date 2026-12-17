@@ -9,10 +9,6 @@ FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen
 Form. Der MII-Kerndatensatz dient der standardisierten Nutzung klinischer
 Routinedaten für die medizinische Forschung.
 
-<!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Index.page.md  -->
-Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz Moduls 'Mikrobiologie' der Medizininformatik-Initiative.
-Im Folgenden werden die Use-Case des Moduls sowie die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
-
 Das Modul beschreibt die Untersuchungen, die in Laboratorien zum Nachweis, zur
 Identifizierung und zur Charakterisierung von Mikroorganismen und deren
 Eigenschaften durchgeführt werden. Es ist von entscheidender Bedeutung, da es die
@@ -60,8 +56,8 @@ eigenständige Observationen. Die wichtigsten Domänen sind:
 
 - Kultur (allgemein, Mikroskopie inkl. Bartlett-/Nugent-Score, Keimzahl, Empfindlichkeit)
 - Bestimmung (allgemein/spezifisch, Ct-Wert)
-- Quantitative tests (Antigen/Antikoerper, Titer, molekulare Pathogenlast)
-- Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet)
+- Quantitative Tests (Antigen/Antikörper, Titer, molekulare Pathogenlast)
+- Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität)
 
 Komponenten aus Observationen wurden in dieser Version fachlich in separate
 Profile überführt.
@@ -97,10 +93,10 @@ Abhängigkeiten sind unter
 beschrieben.
 
 Dieses Modul baut auf dem
-[KDS-Modul Laborbefund](https://simplifier.net/medizininformatikinitiative-modullabor)
+[KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/)
 auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund`
-in `sushi-config.yaml`. Die Bezüge zu den Modulen Molekulargenetischer
-Befundbericht, Biobank, Fall und Strukturdaten beschreibt die Seite
+in `sushi-config.yaml`. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer
+Befundbericht, Basis und Strukturdaten beschreibt die Seite
 [Anleitung für Implementierende](implementer-guidance.html).
 
 ### Impressum
