@@ -4,6 +4,7 @@ Id: mii-pr-mikrobio-empfindlichkeit
 Title: "MII PR Mikrobio Empfindlichkeit"
 Description: "Empfindlichkeit beschreibt das Ergebnis der phänotypischen Resistenztestung eines Erregers gegenüber antimikrobiellen Substanzen unter Bezug auf ein Normsystem."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil beschreibt die phänotypische Empfindlichkeitstestung. Die Resistenz eines bereits identifizierten Erregers gegen eine einzelne Substanz wird hier abgebildet, z. B. ein linezolidresistenter Enterococcus über 29258-1 |Linezolid [Susceptibility]| mit interpretation R; der Negativfall ist interpretation S. Der zielgerichtete Nachweis eines resistenten Erregers als solchen gehört dagegen nach MII_PR_Mikrobio_Spezifische_Bestimmung."
 // Terminologische Luecke, nachverfolgt in Issue #92: Fuer den direkten zielgerichteten
 // LRE-Nachweis aus einer Probe fehlt ein geeigneter LOINC-Code; LOINC kennt zu Linezolid

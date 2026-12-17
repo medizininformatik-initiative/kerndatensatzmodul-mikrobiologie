@@ -19,13 +19,14 @@ when a downstream project re-validates data against the published package.
 
 MII policy — meta wiki, [*Terminology Version
 Policy*](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
-each MII CalVer release is bound to one SNOMED CT International release.
+each MII CalVer release is bound to one SNOMED CT release: up to `v2026` the
+International Edition, from `v2027` the German Edition.
 
-| MII release (CalVer) | SNOMED CT International release | Version string |
+| MII release (CalVer) | SNOMED CT release | Version string |
 |---|---|---|
-| `v2025.*` | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
-| `v2026.*` | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
-| `v2027.*` | 2026-07-01 | `http://snomed.info/sct/900000000000207008/version/20260701` |
+| `v2025.*` | International 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
+| `v2026.*` | International 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
+| `v2027.*` | German 2026-11-15 | `http://snomed.info/sct/11000274103/version/20261115` |
 
 The shipped file carries the **`v2027.*` pin**, matching this module's version.
 When the module moves to a later CalVer line, look the release up in that wiki
@@ -38,20 +39,19 @@ The full set of pins, all matching the Labor base module:
 | Pin | Why |
 |---|---|
 | `force-system-version` LOINC `2.83` | `force-` also overrides resources that name another LOINC version |
-| `system-version` SNOMED CT `…/20260701` | the release bound to the `v2027.*` line |
+| `system-version` SNOMED CT `…/11000274103/version/20261115` | the German Edition bound to the `v2027.*` line |
 | `system-version` LOINC `2.83` | |
-| `system-version` `v3-ObservationInterpretation|4.0.0` | the code system arrives in THREE versions — 6.2.0 via IPS→IPA, 7.1.0 from our own pin, 7.2.0 via meta→CRMI. Without this entry the publisher picks one itself |
+| `system-version` `v3-ObservationInterpretation|4.0.0` | the code system arrives in THREE versions — 6.2.0 via IPS→IPA, 7.5.0 from our own pin, 7.2.0 via meta→CRMI. Without this entry the publisher picks one itself |
 | `system-version` `artifact-version-policy-codes|3.0.0` | the code system behind the CRMI version-policy extension `input/fsh/rulesets/crmi.fsh` puts on every artifact |
 
-### The SNOMED pin makes the public terminology server unusable
+### Terminology server
 
-Measured 2026-09-09: SU-TermServ holds `…/version/20260701`, **tx.fhir.org does
-not** — and the two servers share no version of the SNOMED CT International
-edition at all. A build against `https://tx.fhir.org` therefore reports ~100
-validation errors, where before the pin it merely expanded some value sets
-incompletely. The public server is documented as the fallback in
-`.github/workflows/ig-publisher.yml` when no SU-TermServ client certificate is
-configured; that path now yields a faulty guide, not a degraded one.
+The German Edition is on SU-TermServ (`ontoserver.mii-termserv.de`). According
+to the meta wiki, tx.fhir.org resolves it through its terminology server
+registry to the HL7 Germany server (`tx.fhir.de`); not measured for this module.
+Until 2026-12-17 the module pinned the International Edition of 2026-07-01,
+which tx.fhir.org did not hold: a build against it then reported about 100
+validation errors (measured 2026-09-09).
 
 The policy governs **ValueSet expansion**. MII profiles do not currently require
 `Coding.version` for SNOMED CT in instance data (they do for ICD-10-GM, OPS and

@@ -75,15 +75,15 @@ Four subjects are described separately for implementation:
   the profiles: post-coordination, the method axis, and the representation of
   diagnostic chains
 * [Specimen](probe.html) — the representation of specimen material via the
-  Biobank module
+  base module
 
 ### Context within the overall project - relations to other modules
 
-This KDS module is closely related to the [KDS module Laboratory report](https://simplifier.net/medizininformatikinitiative-modullabor "KDS module Laboratory report"), although all Observations and DiagnosticReports are specific to microbiology.
+This KDS module is closely related to the [KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/ "KDS module Laboratory report"), although all Observations and DiagnosticReports are specific to microbiology.
 
 The genetic investigations are likewise specific to the microbiological domain and therefore differ from the [KDS module Molecular genetic report](https://simplifier.net/medizininformatikinitiative-modulomics "KDS module Molecular genetic report").
 
-For the description of the specimen we refer to the [KDS module Biobank - biosample data](https://simplifier.net/medizininformatikinitiative-modulbiobank). For the description of the encounter and the organisation, see the [KDS module Case](https://simplifier.net/medizininformatikinitiative-modulfall "KDS module Case") and the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten "KDS module Structural data").
+For the description of the specimen we refer to [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) of the [KDS base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/). For the description of the encounter and the organisation, see the [KDS module Case](https://simplifier.net/medizininformatikinitiative-modulfall "KDS module Case") and the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten "KDS module Structural data").
 
 ### References
 

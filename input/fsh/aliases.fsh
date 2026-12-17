@@ -1,11 +1,11 @@
 Alias: $v3-ObservationInterpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation
 // Versionsbehaftete Variante fuer ValueSet-Kompositionen, nach dem Muster des
 // Basismoduls Labor. hl7.terminology.r4 kommt in zwei Staenden herein (6.2.0
-// transitiv ueber IPS -> IPA, 7.1.0 als direkter Pin), dazu 2.1.0 aus dem
+// transitiv ueber IPS -> IPA, 7.5.0 als direkter Pin), dazu 2.1.0 aus dem
 // xver-Paket; ohne Versionsangabe meldet der Publisher eine mehrdeutige
 // Aufloesung und entscheidet selbst.
 //
-// 4.0.0 ist die CODESYSTEM-Version, nicht die Paketversion: THO 7.1.0 liefert
+// 4.0.0 ist die CODESYSTEM-Version, nicht die Paketversion: THO 7.5.0 liefert
 // v3-ObservationInterpretation in 4.0.0. Wird der THO-Pin in sushi-config.yaml
 // gehoben, muss dieser Alias mitwandern.
 //
@@ -37,7 +37,7 @@ Alias: $loinc = http://loinc.org|2.83
 Alias: $loinc-no-ver = http://loinc.org
 Alias: $ucum = http://unitsofmeasure.org
 Alias: $observation-category = http://terminology.hl7.org/CodeSystem/observation-category
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $refgene = https://www.ncbi.nlm.nih.gov/pathogens/refgene/
 Alias: $microbigge = https://www.ncbi.nlm.nih.gov/pathogens/microbigge/
 Alias: $observation-triggeredBy-r5 = http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy
@@ -54,14 +54,15 @@ Alias: $v2-0074 = http://terminology.hl7.org/CodeSystem/v2-0074
 // $sct traegt die SNOMED-CT-Release dieser MII-CalVer-Linie (oben definiert);
 // $sct-no-ver ist die blanke System-URI fuer Patterns und fixed values.
 //
-// The MII binds each CalVer release to ONE SNOMED CT International release so
-// that ValueSet expansions are reproducible — MII meta wiki, "Terminology
-// Version Policy" (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
+// The MII binds each CalVer release to ONE SNOMED CT release so that ValueSet
+// expansions are reproducible — up to v2026 the International Edition, from
+// v2027 the German Edition — MII meta wiki, "Terminology Version Policy"
+// (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
 //
-//   MII release (CalVer) | SNOMED CT International release | version string
-//   v2025.*              | 2024-07-01 | http://snomed.info/sct/900000000000207008/version/20240701
-//   v2026.*              | 2025-07-01 | http://snomed.info/sct/900000000000207008/version/20250701
-//   v2027.*              | 2026-07-01 | http://snomed.info/sct/900000000000207008/version/20260701
+//   MII release (CalVer) | SNOMED CT release | version string
+//   v2025.*              | International 2024-07-01 | http://snomed.info/sct/900000000000207008/version/20240701
+//   v2026.*              | International 2025-07-01 | http://snomed.info/sct/900000000000207008/version/20250701
+//   v2027.*              | German 2026-11-15        | http://snomed.info/sct/11000274103/version/20261115
 //
 // Dieses Modul steht auf der v2027-Linie; der Wert steht oben bei $sct. Bei
 // einem CalVer-Wechsel BEIDE Orte aktualisieren: diesen Alias und
@@ -73,6 +74,10 @@ Alias: $v2-0074 = http://terminology.hl7.org/CodeSystem/v2-0074
 // Must Support: Das Elternprofil MII_PR_Labor_Laboruntersuchung setzt
 // Coding.version auf Observation.code und auf value[x]:valueCodeableConcept
 // mustSupport (rc4 nachgemessen), weshalb die Beispiele sie zeigen.
+//
+// Ausnahme Specimen.type in den Probenbeispielen: SpecimenCore setzt
+// Coding.version dort nicht Must Support, die Beispiele nehmen deshalb wie im
+// Labormodul $sct-no-ver.
 Alias: $sct-no-ver = http://snomed.info/sct
 
 // ── Further code systems used across MII modules ─────────────────────────────

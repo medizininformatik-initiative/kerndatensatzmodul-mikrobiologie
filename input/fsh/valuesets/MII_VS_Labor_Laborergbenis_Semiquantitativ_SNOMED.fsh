@@ -4,6 +4,7 @@ Title: "MII VS Labor Laborergebnis Semiquantitativ"
 Description: "Kodierung für semi-quantitative Laborergebnisse"
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 * $sct#260347006 "Present + out of ++++ (qualifier value)"
 * $sct#260348001 "Present ++ out of ++++ (qualifier value)"

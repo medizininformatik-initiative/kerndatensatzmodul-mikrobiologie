@@ -19,6 +19,15 @@
       "value": "probe-urin-1-isolat-1"
     }
   ],
+  "type": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "119303007",
+        "display": "Microbial isolate"
+      }
+    ]
+  },
   "parent": [
     {
       "reference": "Specimen/mii-exa-mikrobio-probe-urin"
@@ -26,16 +35,6 @@
   ],
   "collection": {
     "collectedDateTime": "2026-05-04T08:00:00+01:00"
-  },
-  "type": {
-    "coding": [
-      {
-        "system": "http://snomed.info/sct",
-        "code": "119303007",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-        "display": "Microbial isolate"
-      }
-    ]
   },
   "status": "available",
   "subject": {

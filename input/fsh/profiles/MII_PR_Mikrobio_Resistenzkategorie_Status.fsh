@@ -10,6 +10,7 @@ Description: "Bewertung eines nachgewiesenen Erregers hinsichtlich einer definie
 // sind, und war semantisch breiter als "MRE": Einzelsubstanzresistenzen wie
 // 838510005 "Linezolid resistant Enterococcus" bedeuten nicht automatisch Multiresistenz.
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil bildet die aus den zugrunde liegenden mikrobiologischen Untersuchungen abgeleitete Bewertung eines Erregers hinsichtlich einer definierten Resistenzkategorie ab. Es ersetzt keinen zielgerichteten Erregernachweis: Ob ein Erreger überhaupt vorhanden ist, wird über MII_PR_Mikrobio_Spezifische_Bestimmung bzw. MII_PR_Mikrobio_Spezifische_Kultur abgebildet."
 * code 1..1 MS
 * code from MII_VS_Mikrobio_Resistenzkategorie_Status (required)

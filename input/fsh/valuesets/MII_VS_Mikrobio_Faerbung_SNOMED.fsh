@@ -17,5 +17,6 @@ Title: "MII VS Mikrobio Färbung [SNOMED]"
 Description: "Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung oder Kinyounfärbung."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 * include codes from system $sct where concept descendent-of #37926009

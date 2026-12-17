@@ -18,6 +18,7 @@ Title: "MII VS Mikrobio Morphologie Ergebnis [SNOMED]"
 Description: "Ergebnis-ValueSet für die Mikroskopie: die mikroskopisch beobachtete morphologische Gruppe, etwa grampositive Kokken in Haufen oder gramnegative Stäbchen. Eine Speziesidentifizierung gehört nicht hierher, auch wenn sie mikroskopisch gestellt wurde."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 // ZWEI SNOMED-ACHSEN, und das ist unvermeidlich. Am 2026-09-10 nachgemessen:
 // SNOMED hat (finding)-Codes NUR fuer die angeordneten Formen — in chains, in

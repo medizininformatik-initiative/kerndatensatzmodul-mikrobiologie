@@ -11,7 +11,7 @@ Description: "Mittelstrahlurin, Probe der Workflow-Kette allgemeine Kultur."
 * identifier[0].system = "https://example.org/fhir/sid/test-specimen"
 * identifier[0].value = "probe-urin-1"
 * status = #available
-* type = $sct#258574006 "Mid-stream urine specimen"
+* type.coding[sct] = $sct-no-ver#258574006 "Mid-stream urine specimen"
 * subject = Reference(mii-exa-mikrobio-patient)
 * receivedTime = "2026-05-04T08:30:00+01:00"
 * collection.collectedDateTime = "2026-05-04T08:00:00+01:00"

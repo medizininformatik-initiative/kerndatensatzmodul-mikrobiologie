@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Resistenzmechanismen Methode [SNOMED]"
 Description: "Methoden für den Nachweis von Resistenzmechanismen und Determinanten: molekulare, immunologische und funktionale Verfahren."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 // Die Liste folgt der Definition des Profils, die drei Nachweiswege nennt:
 // "Resistenzgene, Resistenzmutationen, Proteine oder funktionale Tests

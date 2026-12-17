@@ -3,9 +3,8 @@
 
 Proben werden über [Probe](StructureDefinition-mii-pr-mikrobio-probe.html)
 abgebildet, das von
-[MII_PR_Biobank_Specimen_Bioprobe_Core](https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core)
-aus dem [MII Modul
-Biobank](https://simplifier.net/medizininformatikinitiative-modulbiobank)
+[MII_PR_Biobank_Specimen_Bioprobe_Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html)
+aus dem [MII-Basismodul](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/)
 ableitet — einem Basisprofil, das genau dafür geschrieben ist, dass Module davon
 ableiten statt es direkt zu implementieren. `Observation.specimen` jedes
 Untersuchungsprofils verweist darauf.

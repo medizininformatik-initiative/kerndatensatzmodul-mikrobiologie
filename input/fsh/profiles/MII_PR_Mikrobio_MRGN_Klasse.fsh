@@ -4,6 +4,7 @@ Id: mii-pr-mikrobio-mrgn-klasse
 Title: "MII PR Mikrobio MRGN Klasse"
 Description: "MRGN-Klasse beschreibt die Einstufung multiresistenter gramnegativer Erreger entsprechend der RKI-Kategorisierung."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil beschreibt die MRGN-Klasse." 
 * code = $loinc-no-ver#99780-9
 * value[x] only CodeableConcept

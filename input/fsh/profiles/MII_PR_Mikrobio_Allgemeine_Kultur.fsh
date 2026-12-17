@@ -9,7 +9,7 @@ Id: mii-pr-mikrobio-allgemeine-kultur
 Title: "MII PR Mikrobio Allgemeine Kultur"
 Description: "Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichteten mikrobiologischen Kultur, die prüft, ob in der Probe irgendein Mikroorganismus wächst, ohne die Analyse auf einen vordefinierten Erreger zu beschränken."
 * insert MIKRO_OBSERVATION_COMMON
-* ^date = "2026-12-16"
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil beschreibt die allgemeine Kulturdiagnostik ohne vordefiniertes Ziel." 
 * obeys allgemeine-kultur-method-with-neutral-code
 * code from MII_VS_Mikrobio_Allgemeine_Kultur_Tests_LOINC (extensible)

@@ -4,7 +4,7 @@ Id: mii-pr-mikrobio-allgemeine-bestimmung
 Title: "MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)"
 Description: "Allgemeine Bestimmung beschreibt die Identifikation eines Mikroorganismus oder infektiösen Agens in einer Probe, ohne Einschränkung auf ein vordefiniertes Ziel."
 * insert MIKRO_OBSERVATION_COMMON
-* ^date = "2026-12-16"
+* ^date = "2026-12-17"
 * code from MII_VS_Mikrobio_Allgemeine_Bestimmung_Tests_LOINC (extensible)
 * code ^short = "Bevorzugt 41852-5 'Microorganism or agent identified in Specimen'. Benennt das Labor die Erregergruppe (Bakterien, Pilze, Viren) oder das Sequenzierziel (16S, 18S rRNA) im Code, sind die entsprechenden Codes gleichwertig zulaessig. Es werden bevorzugt LOINC-Codes ohne praekoordinierte Specimentype-Angabe verwendet (System = XXX); der Specimentype wird separat ueber Specimen.type kodiert."
 * value[x] only CodeableConcept
