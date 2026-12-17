@@ -6,6 +6,6 @@ Description: "Methoden-ValueSet für quantitative Antigen- und Antikörpertests 
 * insert Publisher
 * ^date = "2026-12-17"
 * ^status = #active
-* $sct#708104000 "Agglutination technique (qualifier value)"
-* $sct#726449005 "Immunoassay technique (qualifier value)"
-* $sct#703444002 "Fluorescent immunoassay (qualifier value)"
+* $sct#708104000 "Agglutination technique"
+* $sct#726449005 "Immunoassay technique"
+* $sct#703444002 "Immunofluorescence technique"

@@ -6,8 +6,8 @@ Description: "Methoden-ValueSet für die allgemeine Kultur: Kulturverfahren ohne
 * insert Publisher
 * ^date = "2026-12-17"
 * ^status = #active
-* $sct#703750006 "Aerobic culture technique (qualifier value)"
-* $sct#703751005 "Anaerobic culture technique (qualifier value)"
+* $sct#703750006 "Aerobic culture"
+* $sct#703751005 "Anaerobic culture"
 // Der oberbegriffliche Code fuer Labore, die aerob und anaerob nicht
 // unterscheiden. Notwendig geworden mit 41852-5: Der methodenneutrale Code
 // verlangt eine Methode (Invariant allgemeine-kultur-method-with-neutral-code),
@@ -17,4 +17,4 @@ Description: "Methoden-ValueSet für die allgemeine Kultur: Kulturverfahren ohne
 // Kommentar "Not necessary as repeates the meaning of the code." Der stammt aus
 // der Zeit, als 11475-1 "Preferred" war und der Code "by Culture" sagte; mit der
 // Umkehr auf 41852-5 ist er stehengeblieben. An die Gruppe zurueckzumelden.
-* $sct#702658000 "Microbial culture technique (qualifier value)"
+* $sct#702658000 "Microbial culture"

@@ -14,8 +14,8 @@ Description: "Methoden-ValueSet für die phänotypische Empfindlichkeitstestung:
 // FRAGE angewandt werden (liegt ein ESBL vor?) als hier (wie empfindlich ist
 // das Isolat gegen X?). Dasselbe Verfahren, zwei Fragen, zwei Profile — dafuer
 // ist Observation.method postkoordiniert.
-* $sct#263696007 "Broth dilution (qualifier value)"
-* $sct#1303975003 "Disk diffusion technique (qualifier value)"
-* $sct#703442003 "Gradient strip susceptibility test technique (qualifier value)"
-* $sct#260111000146108 "Manual minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
-* $sct#260101000146106 "Automated minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+* $sct#263696007 "Broth dilution"
+* $sct#1303975003 "Disk diffusion technique"
+* $sct#703442003 "Gradient strip susceptibility test"
+* $sct#260111000146108 "Manual MIC (minimum inhibitory concentration) using microdilution technique"
+* $sct#260101000146106 "Automated MIC (minimum inhibitory concentration) using microdilution technique"

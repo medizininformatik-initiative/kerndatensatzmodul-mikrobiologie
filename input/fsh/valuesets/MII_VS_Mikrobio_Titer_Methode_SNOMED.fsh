@@ -6,6 +6,6 @@ Description: "Methoden-ValueSet für die Titerbestimmung: Verfahren serieller Ve
 * insert Publisher
 * ^date = "2026-12-17"
 * ^status = #active
-* $sct#708104000 "Agglutination technique (qualifier value)"
-* $sct#726449005 "Immunoassay technique (qualifier value)"
-* $sct#703458000 "Neutralization method (qualifier value)"
+* $sct#708104000 "Agglutination technique"
+* $sct#726449005 "Immunoassay technique"
+* $sct#703458000 "Neutralization method"

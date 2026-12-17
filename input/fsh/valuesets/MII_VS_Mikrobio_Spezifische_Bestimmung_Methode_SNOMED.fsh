@@ -29,7 +29,7 @@ Description: "Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbas
 * $sct#1304048000 "Transcription mediated amplification technique"
 * $sct#708104000 "Agglutination technique"
 * $sct#726449005 "Immunoassay technique"
-* $sct#703444002 "Fluorescent immunoassay (qualifier value)"
+* $sct#703444002 "Immunofluorescence technique"
 // 703752003 (mikroorganismusspezifische Kulturtechnik) steht oben in diesem
 // ValueSet. Die HL7 EU Lab Semantic Workgroup stellt zu diesem Code selbst die
 // Frage, ob er hier erlaubt sein soll oder ein eigenes Kulturprofil verlangt.

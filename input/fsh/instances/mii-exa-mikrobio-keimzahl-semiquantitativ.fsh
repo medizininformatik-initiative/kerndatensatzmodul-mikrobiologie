@@ -18,5 +18,5 @@ Description: "Semiquantitative Keimzahl ohne Zählung: ++ beim Ausstrich."
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#260348001 "Present ++ out of ++++ (qualifier value)"
+* valueCodeableConcept = $sct#260348001 "++"
 * specimen = Reference(mii-exa-mikrobio-probe)

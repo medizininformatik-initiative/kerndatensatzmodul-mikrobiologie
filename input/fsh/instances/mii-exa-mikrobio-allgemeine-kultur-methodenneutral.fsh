@@ -24,8 +24,8 @@ Description: "Ungerichtete kulturelle Anzucht ohne Wachstum nach 48 Stunden bei 
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#264868006 "No growth (qualifier value)"
-* method = $sct#702658000 "Microbial culture technique"
+* valueCodeableConcept = $sct#264868006 "No growth"
+* method = $sct#702658000 "Microbial culture"
 * extension[bebruetung].extension[dauer].valueDuration = 48 'h' "hour"
 * extension[bebruetung].extension[temperatur].valueRange.low = 35 'Cel' "°C"
 * extension[bebruetung].extension[temperatur].valueRange.high = 37 'Cel' "°C"
