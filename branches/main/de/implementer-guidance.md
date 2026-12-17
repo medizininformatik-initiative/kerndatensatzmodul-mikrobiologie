@@ -34,12 +34,12 @@ Die Konformitätsregeln gelten für den gesamten Kerndatensatz und werden vom Me
 
 ### Technische Artefakte
 
-* [Profile](profiles.md) — die 22 Profile mit ihren Einschränkungen, je eines pro Untersuchungsart sowie Befund und Probe
-* [Extensions](extensions.md) — die Norm hinter einer Empfindlichkeitsbewertung und der R5-Backport, der die auslösende Untersuchung trägt
-* [ValueSets](value-sets.md) — die 48 ValueSets, die das Modul definiert
-* [CodeSysteme](code-systems.md) — die vier, die das Modul selbst definiert, darunter die Interimscodes für Fälle, in denen noch kein LOINC- oder SNOMED-Code existiert
+* [Profile](profiles.md) — die Profile mit ihren Einschränkungen, je eines pro Untersuchungsart sowie Befund und Probe
+* [Extensions](extensions.md) — die Extensions des Moduls (Empfindlichkeitsnorm, Färbung, Bebrütung) und die HL7-Cross-Version-Extension für die auslösende Untersuchung
+* [ValueSets](value-sets.md) — die ValueSets, die das Modul definiert
+* [CodeSysteme](code-systems.md) — die CodeSysteme, die das Modul selbst definiert, darunter die Interimscodes für Fälle, in denen noch kein LOINC- oder SNOMED-Code existiert
 * [Capability Statements](capability-statements.md) — die REST-Anforderungen einschließlich Interaktionen und Suchparametern
-* [Suchparameter](search-parameters.md) — die vier, die das Modul definiert, darunter der für die auslösende Untersuchung
+* [Suchparameter](search-parameters.md) — die Suchparameter, die das Modul definiert, darunter der für die auslösende Untersuchung
 * [Beispiele](examples.md) — Musterressourcen
 * [ImplementationGuide-Ressource](ImplementationGuide-mii-ig-mikrobiologie.md) — die Paketversionen, auf die dieser Leitfaden tatsächlich auflöst, die globalen Profile und die Expansionsparameter
 
@@ -49,7 +49,7 @@ Vier Themen sind für die Umsetzung gesondert beschrieben:
 
 * [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.md) — welches Profil welche Aussage trägt, wie die vier Arten negativer Ergebnisse unterschieden werden und wie die Schritte eines diagnostischen Ablaufs verknüpft sind
 * [Interpretation](interpretation.md) — die Empfindlichkeitskategorien, die Norm, auf der sie beruhen, und das Verhältnis von Messwert und Bewertung
-* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.md) — die Konventionen hinter den Profilen: Postkoordination, die Methodenachse und die Abbildung diagnostischer Ketten
+* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.md) — die Abbildung diagnostischer Ketten
 * [Probe](probe.md) — die Abbildung des Probenmaterials über das Basismodul
 
 ### Kontext im Gesamtprojekt – Bezüge zu anderen Modulen
@@ -58,7 +58,7 @@ Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://medizininformat
 
 Auch die genetischen Untersuchungen sind spezifisch für den mikrobiologischen Bereich und unterscheiden sich daher vom [KDS-Modul Molekulargenetischer Befundbericht](https://simplifier.net/medizininformatikinitiative-modulomics).
 
-Für die Beschreibung des Präparats verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles und der Organisation wird auf das [KDS-Modul Fall](https://simplifier.net/medizininformatikinitiative-modulfall) bzw. [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) verwiesen.
+Für die Beschreibung des Präparats verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles wird auf [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) des KDS-Basismoduls, für die Organisation auf das [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) verwiesen.
 
 ### Referenzen
 

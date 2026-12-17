@@ -343,15 +343,15 @@ benennt das Normsystem, auf dessen Grenzwerten eine Empfindlichkeitskategorie
 beruht — <code class="language-plaintext highlighter-rouge">EUCAST</code>, <code class="language-plaintext highlighter-rouge">CLSI</code> oder <code class="language-plaintext highlighter-rouge">Andere</code>, aus
 <a href="ValueSet-mii-vs-mikrobio-susceptibility-norm.html">MII VS Mikrobio Susceptibility Norm</a>.</p>
 
-<p>Ihr Kontext ist <code class="language-plaintext highlighter-rouge">Observation.interpretation</code>, nicht die Observation, und genau
+<p>Ihr Kontext ist <code class="language-plaintext highlighter-rouge">Observation.interpretation</code> und, wenn nur die Kategorie
+berichtet wird, <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, nie die Observation selbst, und genau
 darauf kommt es an: Eine Kategorie ist ohne die zugrunde liegenden Grenzwerte
 bedeutungslos, und dieselbe MHK ist unter der einen Norm sensibel und unter der
 anderen resistent. An der Bewertung hängend kann eine einzige gemessene MHK eine
 EUCAST- und eine CLSI-Kategorie nebeneinander tragen, jede mit ihrer eigenen
 Norm. <a href="StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html">Empfindlichkeit</a>
 verlangt sie je Bewertung genau einmal (<code class="language-plaintext highlighter-rouge">1..1 MS</code>). Die Begründung steht unter
-<a href="interpretation.html">Interpretation</a>, einschließlich des offenen Punktes, dass
-die <em>Version</em> der Norm bisher nicht ausdrückbar ist.</p>
+<a href="interpretation.html">Interpretation</a>.</p>
 
 <h3 id="mii-ex-mikrobio-färbung">MII EX Mikrobio Färbung</h3>
 
@@ -422,7 +422,7 @@ macht die Kette suchbar.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

@@ -10,7 +10,7 @@ Das Modul definiert **drei** eigene Extensions nach der MII-Namenskonvention `MI
 
 [mii-ex-mikrobio-empfindlichkeit-norm](StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.md) benennt das Normsystem, auf dessen Grenzwerten eine Empfindlichkeitskategorie beruht — `EUCAST`, `CLSI` oder `Andere`, aus [MII VS Mikrobio Susceptibility Norm](ValueSet-mii-vs-mikrobio-susceptibility-norm.md).
 
-Ihr Kontext ist `Observation.interpretation`, nicht die Observation, und genau darauf kommt es an: Eine Kategorie ist ohne die zugrunde liegenden Grenzwerte bedeutungslos, und dieselbe MHK ist unter der einen Norm sensibel und unter der anderen resistent. An der Bewertung hängend kann eine einzige gemessene MHK eine EUCAST- und eine CLSI-Kategorie nebeneinander tragen, jede mit ihrer eigenen Norm. [Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md) verlangt sie je Bewertung genau einmal (`1..1 MS`). Die Begründung steht unter [Interpretation](interpretation.md), einschließlich des offenen Punktes, dass die **Version** der Norm bisher nicht ausdrückbar ist.
+Ihr Kontext ist `Observation.interpretation` und, wenn nur die Kategorie berichtet wird, `Observation.value[x]`, nie die Observation selbst, und genau darauf kommt es an: Eine Kategorie ist ohne die zugrunde liegenden Grenzwerte bedeutungslos, und dieselbe MHK ist unter der einen Norm sensibel und unter der anderen resistent. An der Bewertung hängend kann eine einzige gemessene MHK eine EUCAST- und eine CLSI-Kategorie nebeneinander tragen, jede mit ihrer eigenen Norm. [Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md) verlangt sie je Bewertung genau einmal (`1..1 MS`). Die Begründung steht unter [Interpretation](interpretation.md).
 
 ### MII EX Mikrobio Färbung
 

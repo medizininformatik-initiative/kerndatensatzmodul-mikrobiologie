@@ -6,7 +6,7 @@ Spezifische Bestimmung beschreibt den gezielten qualitativen Nachweis eines vord
 
 Das Ergebnis ist die Aussage über den Nachweis des im Code benannten Ziels (`Detected`, `Not detected` oder `Equivocal result`); ein unbestimmbares Ergebnis wird nicht über `value`, sondern über `dataAbsentReason` angegeben. Damit bildet dieses Profil auch das negative Ergebnis eines zielgerichteten Erregernachweises ab, etwa einen negativen VRE-Nachweis. Ein schwach positives Ergebnis ist `Detected` mit der Menge in `component[menge]`, auf der Skala gering, mäßig, hoch: `441614007` (+ von +++).
 
-Die verwendete Methode soll grundsätzlich über `Observation.method` angegeben werden, sofern sie bekannt ist. Enthält der verwendete LOINC-Code bereits eine präkoordinierte Methode, kann `Observation.method` ergänzend befüllt werden. **Enthält der LOINC-Code keine Methodenangabe, MUSS `Observation.method` befüllt werden.**
+Die verwendete Methode soll grundsätzlich über `Observation.method` angegeben werden, sofern sie bekannt ist. Enthält der verwendete LOINC-Code bereits eine präkoordinierte Methode, kann `Observation.method` ergänzend befüllt werden. **Enthält der LOINC-Code keine Methodenangabe, SOLL `Observation.method` befüllt werden.**
 
 Zur Abgrenzung gegenüber Empfindlichkeitstestung und Klassifikation sowie zur Codeauswahl siehe [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.md).
 

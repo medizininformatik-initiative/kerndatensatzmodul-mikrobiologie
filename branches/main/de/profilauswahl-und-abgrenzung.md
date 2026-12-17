@@ -6,7 +6,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Nachweis, Empfindlichkeitstestung und Klassifikation sind unterschiedliche diagnostische Aussagen und werden in diesem Modul über unterschiedliche Profile abgebildet. Diese Seite beschreibt die Abgrenzung, die Darstellung negativer Ergebnisse und die Verknüpfung der Untersuchungen zu einer diagnostischen Kette.
 
-> **Kernsatz:** Ein negatives Ergebnis eines zielgerichteten Erregernachweises wird unabhängig vom Verfahren über Spezifische Bestimmung bzw. Spezifische Kultur abgebildet. MRGN-Klassifikation und Resistenzkategorie-Status setzen dagegen einen bereits nachgewiesenen Erreger voraus und ersetzen keinen Nachweistest.
+> **Kernsatz:** Ein negatives Ergebnis eines zielgerichteten Erregernachweises wird unabhängig vom Verfahren über die Spezifische Bestimmung abgebildet. MRGN-Klassifikation und Resistenzkategorie-Status setzen dagegen einen bereits nachgewiesenen Erreger voraus und ersetzen keinen Nachweistest.
 
 ### Welche Profile gehören zu meinem Laborbereich?
 

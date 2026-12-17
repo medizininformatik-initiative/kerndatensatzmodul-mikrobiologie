@@ -6,7 +6,7 @@ The **Microbiology** module covers the detection, characterisation and descripti
 
 Susceptibility results can be reported against the definitions of the European Committee on Antimicrobial Susceptibility Testing ([EUCAST](https://www.eucast.org/)) as well as those of the Clinical & Laboratory Standards Institute ([CLSI](https://clsi.org/)). A dedicated DiagnosticReport gathers the results that belong to one microbiological report.
 
-Investigations this information model does not cover belong in the [MII Laboratory module](https://simplifier.net/medizininformatikinitiative-modullabor).
+Investigations this information model does not cover belong in the [MII Laboratory module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/).
 
 The subjects treated in detail have their own pages:
 

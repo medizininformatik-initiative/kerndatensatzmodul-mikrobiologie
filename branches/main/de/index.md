@@ -8,8 +8,6 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Diese Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-(KDS-)Moduls **Mikrobiologie** der Medizininformatik-Initiative (MII). Sie beschreibt die Anwendungsfälle des Moduls sowie die zugehörigen FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen Form. Der MII-Kerndatensatz dient der standardisierten Nutzung klinischer Routinedaten für die medizinische Forschung.
 
-Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz Moduls 'Mikrobiologie' der Medizininformatik-Initiative. Im Folgenden werden die Use-Case des Moduls sowie die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
-
 Das Modul beschreibt die Untersuchungen, die in Laboratorien zum Nachweis, zur Identifizierung und zur Charakterisierung von Mikroorganismen und deren Eigenschaften durchgeführt werden. Es ist von entscheidender Bedeutung, da es die Grundlage für eine gemeinsame Untersuchung von Infektionskrankheiten und Antibiotikaresistenzen bildet, die zu globalen Gesundheitsnotfällen führen und zu den Hauptprioritäten der [WHO](http://www.who.int) gehören.
 
 **Hinweis zum Stand des zugrunde liegenden Modells.** Im Rahmen eines Harmonisierungsprozesses zwischen dem RKI, MIO42 und der MII wurde das Mikrobiologie-Datenmodell grundlegend überarbeitet; die Abstimmungen wurden auf den europäischen Kontext (EHDS) ausgeweitet.
@@ -40,8 +38,8 @@ Das Erweiterungsmodul Mikrobiologie 2027 modelliert mikrobiologische Befunde als
 
 * Kultur (allgemein, Mikroskopie inkl. Bartlett-/Nugent-Score, Keimzahl, Empfindlichkeit)
 * Bestimmung (allgemein/spezifisch, Ct-Wert)
-* Quantitative tests (Antigen/Antikoerper, Titer, molekulare Pathogenlast)
-* Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet)
+* Quantitative Tests (Antigen/Antikörper, Titer, molekulare Pathogenlast)
+* Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität)
 
 Komponenten aus Observationen wurden in dieser Version fachlich in separate Profile überführt.
 
@@ -64,7 +62,7 @@ Komponenten aus Observationen wurden in dieser Version fachlich in separate Prof
 
 Dieses Modul ist Teil des MII-Kerndatensatzes; die weiteren KDS-Module und ihre Abhängigkeiten sind unter [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/) beschrieben.
 
-Dieses Modul baut auf dem [KDS-Modul Laborbefund](https://simplifier.net/medizininformatikinitiative-modullabor) auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. Die Bezüge zu den Modulen Molekulargenetischer Befundbericht, Biobank, Fall und Strukturdaten beschreibt die Seite [Anleitung für Implementierende](implementer-guidance.md).
+Dieses Modul baut auf dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/) auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer Befundbericht, Basis und Strukturdaten beschreibt die Seite [Anleitung für Implementierende](implementer-guidance.md).
 
 ### Impressum
 

@@ -368,8 +368,8 @@ references it.</p>
 
 <ul>
   <li>
-    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.type[sct]</code></strong><br />
-Should be populated with the specimen type. This applies even where the material is already
+    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.type.coding:sct</code></strong><br />
+Mandatory (inherited). Give the specimen type even where the material is already
 pre-coordinated in the LOINC code used, so that the specimen type is available in a structured
 form and independently of the Observation code.</p>
   </li>
@@ -382,8 +382,10 @@ culture bottle|</code>, but must then agree with <code class="language-plaintext
   </li>
   <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.collection.collected[x]</code></strong><br />
-Gives the time of specimen collection. If that is not known, the time of specimen receipt may
-be documented instead.</p>
+Gives the time of specimen collection; mandatory (inherited <code class="language-plaintext highlighter-rouge">1..1</code>). If it is not known,
+<code class="language-plaintext highlighter-rouge">collectedDateTime</code> carries the DataAbsentReason extension with <code class="language-plaintext highlighter-rouge">unknown</code>, as the
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Conformance rules of the Meta module</a> require for mandatory elements,
+and the time of receipt goes into <code class="language-plaintext highlighter-rouge">Specimen.receivedTime</code>.</p>
   </li>
   <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.parent</code></strong><br />
@@ -495,7 +497,7 @@ grew. The HL7 EU Lab Semantic Workgroup does not code the incubation.</li>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

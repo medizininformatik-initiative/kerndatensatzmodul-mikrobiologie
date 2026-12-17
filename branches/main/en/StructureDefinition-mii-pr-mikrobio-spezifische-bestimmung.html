@@ -472,7 +472,7 @@ MII PR Mikrobio Spezifische Bestimmung
 
 <p>The result is the statement about detection of the target named in the code (<code class="language-plaintext highlighter-rouge">Detected</code>, <code class="language-plaintext highlighter-rouge">Not detected</code> or <code class="language-plaintext highlighter-rouge">Equivocal result</code>); an indeterminate result is given not via <code class="language-plaintext highlighter-rouge">value</code> but via <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>. This profile therefore also represents the negative result of a targeted pathogen detection, for example a negative VRE test. A weakly positive result is <code class="language-plaintext highlighter-rouge">Detected</code> with the amount in <code class="language-plaintext highlighter-rouge">component[menge]</code>, on the scale low, moderate, high: <code class="language-plaintext highlighter-rouge">441614007</code> (+ of +++).</p>
 
-<p>The method used should generally be given via <code class="language-plaintext highlighter-rouge">Observation.method</code> where it is known. If the LOINC code used already carries a pre-coordinated method, <code class="language-plaintext highlighter-rouge">Observation.method</code> may be populated in addition. <strong>If the LOINC code carries no method, <code class="language-plaintext highlighter-rouge">Observation.method</code> MUST be populated.</strong></p>
+<p>The method used should generally be given via <code class="language-plaintext highlighter-rouge">Observation.method</code> where it is known. If the LOINC code used already carries a pre-coordinated method, <code class="language-plaintext highlighter-rouge">Observation.method</code> may be populated in addition. <strong>If the LOINC code carries no method, <code class="language-plaintext highlighter-rouge">Observation.method</code> SHOULD be populated.</strong></p>
 
 <p>For the delimitation against susceptibility testing and classification, and for code selection, see <a href="profilauswahl-und-abgrenzung.html">Profile selection and delimitation</a>.</p>
 
@@ -7233,7 +7233,7 @@ Summary
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

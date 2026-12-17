@@ -8,7 +8,7 @@ The module defines **three** extensions of its own, following the MII naming con
 
 [mii-ex-mikrobio-empfindlichkeit-norm](StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.md) names the normative system on whose breakpoints a susceptibility category rests — `EUCAST`, `CLSI` or `Andere`, from [MII VS Mikrobio Susceptibility Norm](ValueSet-mii-vs-mikrobio-susceptibility-norm.md).
 
-Its context is `Observation.interpretation`, not the Observation, and that is the point: a category is meaningless without the breakpoints behind it, and the same MIC is susceptible under one norm and resistant under another. Hanging on the assessment lets one measured MIC carry a EUCAST and a CLSI category side by side, each with its own norm. [Susceptibility](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md) requires it once per interpretation (`1..1 MS`). The reasoning is set out under [Interpretation](interpretation.md), including the open point that the norm's **version** is not yet expressible.
+Its context is `Observation.interpretation` and, where only the category is reported, `Observation.value[x]`, never the Observation itself, and that is the point: a category is meaningless without the breakpoints behind it, and the same MIC is susceptible under one norm and resistant under another. Hanging on the assessment lets one measured MIC carry a EUCAST and a CLSI category side by side, each with its own norm. [Susceptibility](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md) requires it once per assessment (`1..1 MS`). The reasoning is set out under [Interpretation](interpretation.md).
 
 ### MII EX Mikrobio Färbung
 

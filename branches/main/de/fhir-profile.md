@@ -10,7 +10,5 @@ Das Modell basiert auf fachlich abgestimmten Konventionen mit dem RKI, MIO42 und
 
 Die Abbildung diagnostischer Ketten erfolgt in Abstimmung mit HL7 Europe (im Kontext des EHDS) über die R5-Backport-Extension `extension-Observation.triggeredBy`. Diese Modellierung ist fachlich geeigneter als `derivedFrom`, da sie eine auslösende bzw. prozessuale Beziehung zwischen Untersuchungen beschreibt (z. B. Reflexdiagnostik nach einem vorherigen Untersuchungsergebnis). `derivedFrom` impliziert semantisch eine direkte Ableitung eines Ergebnisses aus einer anderen Observation; dies ist für viele mikrobiologische Anwendungsfälle nicht korrekt.
 
-| | |
-| :--- | :--- |
-| **!** | Für verpflichtende oder als must-support markierten Elemente sei an dieser Stelle auf die entsprechenden[Regeln der IPS](https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support)verwiesen, die auch für diesen ImplementationGuide gelten. |
+Must Support und der Umgang mit Pflichtelementen richten sich nach den KDS-weiten [Konformitätsregeln des Meta-Moduls](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms).
 

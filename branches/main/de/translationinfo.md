@@ -12,11 +12,11 @@ Dieser Leitfaden ist **englischsprachig** (Standardsprache); **Deutsch** ist die
 
 | | |
 | :--- | :--- |
-| Narrativseiten | **23 von 23**gespiegelt unter`input/translations/de/pagecontent/` |
-| IG-Seitentitel, Guide-Titel, Publisher | **26 von 26**Einheiten übersetzt in`ImplementationGuide-mii-ig-mikrobiologie.po` |
+| Narrativseiten | **alle**gespiegelt unter`input/translations/de/pagecontent/` |
+| IG-Seitentitel, Guide-Titel, Publisher | **alle**Einheiten übersetzt in`ImplementationGuide-mii-ig-mikrobiologie.po` |
 | Beschreibungen der Konformitätsressourcen | **nicht übersetzt — sie sind deutsch verfasst** |
 
-Die letzte Zeile ist die, die man kennen muss. Die MII-Namenskonventionen verlangen Deutsch in `description`, `name` und `title` einer Konformitätsressource, weshalb der Leitfaden sie in **beiden** Darstellungen auf Deutsch führt: 22 Profile, 42 ValueSets, 3 CodeSystems, 4 Suchparameter und das CapabilityStatement. Drei Artefakte weichen ab — die beiden Extensions sind englisch beschrieben, und das Logical Model `mii-lm-mikrobio-untersuchung` kennzeichnet seine deutsche Beschreibung mit `[DE]`.
+Die letzte Zeile ist die, die man kennen muss. Die MII-Namenskonventionen verlangen Deutsch in `description`, `name` und `title` einer Konformitätsressource, weshalb der Leitfaden sie in **beiden** Darstellungen auf Deutsch führt: Profile, ValueSets, CodeSystems, Suchparameter und das CapabilityStatement. Abweichend sind die Extensions englisch beschrieben, und die Logical Models kennzeichnen ihre deutsche Beschreibung mit `[DE]`.
 
-Englische Beschreibungen über den `.po`-Weg nachzureichen, geht nur teilweise: Übersetzungseinheiten greifen für `StructureDefinition`- und `CodeSystem`-Beschreibungen, werden für `ValueSet`-Texte aber **stillschweigend ignoriert**. Die 42 ValueSets liessen sich so also nicht übersetzen, selbst wenn die Texte vorlägen.
+Englische Beschreibungen über den `.po`-Weg nachzureichen, geht nur teilweise: Übersetzungseinheiten greifen für `StructureDefinition`- und `CodeSystem`-Beschreibungen, werden für `ValueSet`-Texte aber **stillschweigend ignoriert**. Die ValueSets liessen sich so also nicht übersetzen, selbst wenn die Texte vorlägen.
 

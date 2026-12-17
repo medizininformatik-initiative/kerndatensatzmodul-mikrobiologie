@@ -423,7 +423,7 @@ parts that are directly useful for publishing a KDS module.</p>
     </tr>
     <tr>
       <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html">Version manifest</a></td>
-      <td><code class="language-plaintext highlighter-rouge">package-source</code>; canonical version pinning (<code class="language-plaintext highlighter-rouge">pin-canonicals: pin-all</code>); <em>optionally</em> <code class="language-plaintext highlighter-rouge">CRMIManifestParameters</code> + <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code></td>
+      <td><code class="language-plaintext highlighter-rouge">package-source</code>; canonical version pinning (<code class="language-plaintext highlighter-rouge">pin-canonicals: pin-all</code>); <code class="language-plaintext highlighter-rouge">CRMIManifestParameters</code> + <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code></td>
       <td>Supports reproducible terminology expansion and stable canonical version resolution.</td>
     </tr>
     <tr>
@@ -526,7 +526,7 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
     <tr>
       <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-approvalDate.html">Resource Approval Date</a></td>
       <td>Artifact lifecycle; publishing; governance</td>
-      <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> — <code class="language-plaintext highlighter-rouge">2026-09-09</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> — the release date</td>
       <td>Records the date on which the publisher officially approved the content for use.</td>
     </tr>
     <tr>
@@ -544,40 +544,33 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
   </tbody>
 </table>
 
-<p>Not enabled in this scaffold, but prepared as commented blocks in
-<code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>:</p>
-
-<ul>
-  <li><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>
-— a literature citation for the module.</li>
-  <li><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-expansionParameters.html">CQF Expansion Parameters</a>
-together with a
-<a href="https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html">CRMI Manifest Parameters</a>
-resource and the <code class="language-plaintext highlighter-rouge">path-expansion-params</code> / <code class="language-plaintext highlighter-rouge">pin-manifest</code> parameters.</li>
-</ul>
+<p>Not enabled, but prepared as a commented block in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>:
+<a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>,
+a literature citation for the module.</p>
 
 <p>The CRMI <strong>profiles</strong> are claimed by the ImplementationGuide alone
 (<code class="language-plaintext highlighter-rouge">crmi-shareableimplementationguide</code>, <code class="language-plaintext highlighter-rouge">crmi-publishableimplementationguide</code>,
-<code class="language-plaintext highlighter-rouge">crmi-implementationguide</code>). The module's own profiles, value sets and code
-systems do not claim them; they carry the CRMI <strong>extensions</strong> instead, applied
-through the shared rule sets in
-<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a>:</p>
+<code class="language-plaintext highlighter-rouge">crmi-implementationguide</code>). The module's profiles do not claim them; they
+carry the CRMI <strong>extensions</strong> instead, inherited from their parent profiles in the
+laboratory and base modules, with the topics set through
+<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a>. Value sets, code systems, extensions and
+logical models carry none.</p>
 
 <table>
   <thead>
     <tr>
       <th>Extension</th>
-      <th>On how many artifacts</th>
+      <th>On</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><code class="language-plaintext highlighter-rouge">cqf-knowledgeCapability</code>, <code class="language-plaintext highlighter-rouge">artifact-topic</code>, <code class="language-plaintext highlighter-rouge">artifact-reviewer</code>, <code class="language-plaintext highlighter-rouge">artifact-endorser</code></td>
-      <td>40</td>
+      <td><code class="language-plaintext highlighter-rouge">cqf-knowledgeCapability</code>, <code class="language-plaintext highlighter-rouge">artifact-topic</code>, <code class="language-plaintext highlighter-rouge">artifact-reviewer</code>, <code class="language-plaintext highlighter-rouge">artifact-endorser</code>, <code class="language-plaintext highlighter-rouge">artifact-versionAlgorithm</code>, <code class="language-plaintext highlighter-rouge">artifact-versionPolicy</code>, <code class="language-plaintext highlighter-rouge">artifact-usage</code>, <code class="language-plaintext highlighter-rouge">artifact-author</code>, <code class="language-plaintext highlighter-rouge">artifact-editor</code></td>
+      <td>every profile</td>
     </tr>
     <tr>
-      <td><code class="language-plaintext highlighter-rouge">artifact-versionAlgorithm</code>, <code class="language-plaintext highlighter-rouge">artifact-versionPolicy</code>, <code class="language-plaintext highlighter-rouge">artifact-usage</code>, <code class="language-plaintext highlighter-rouge">artifact-author</code>, <code class="language-plaintext highlighter-rouge">artifact-editor</code>, <code class="language-plaintext highlighter-rouge">mii-ex-meta-license-codeable</code></td>
-      <td>20</td>
+      <td><code class="language-plaintext highlighter-rouge">mii-ex-meta-license-codeable</code></td>
+      <td>the profiles derived from the laboratory module</td>
     </tr>
   </tbody>
 </table>
@@ -873,7 +866,7 @@ metadata.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

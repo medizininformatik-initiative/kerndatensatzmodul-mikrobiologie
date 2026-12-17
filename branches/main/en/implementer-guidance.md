@@ -32,12 +32,12 @@ The conformance rules apply across the whole Core Dataset and are maintained by 
 
 ### Technical Artifacts
 
-* [Profiles](profiles.md) — the 22 profiles with their constraints, one per investigation type plus the report and the specimen
-* [Extensions](extensions.md) — the norm behind a susceptibility assessment, and the R5 backport that carries the triggering investigation
-* [Value Sets](value-sets.md) — the 48 value sets the module defines
-* [Code Systems](code-systems.md) — the four the module defines itself, among them the interim codes for which no LOINC or SNOMED code exists yet
+* [Profiles](profiles.md) — the profiles with their constraints, one per investigation type plus the report and the specimen
+* [Extensions](extensions.md) — the module's extensions (susceptibility norm, staining, incubation) and the HL7 cross-version extension for the triggering investigation
+* [Value Sets](value-sets.md) — the value sets the module defines
+* [Code Systems](code-systems.md) — the code systems the module defines itself, among them the interim codes for which no LOINC or SNOMED code exists yet
 * [Capability Statements](capability-statements.md) — the REST requirements, including interactions and search parameters
-* [Search Parameters](search-parameters.md) — the four the module defines, including the one for the triggering investigation
+* [Search Parameters](search-parameters.md) — the search parameters the module defines, including the one for the triggering investigation
 * [Examples](examples.md) — sample resources
 * [ImplementationGuide resource](ImplementationGuide-mii-ig-mikrobiologie.md) — the package versions this guide actually resolves to, the global profiles and the expansion parameters
 
@@ -47,7 +47,7 @@ Four subjects are described separately for implementation:
 
 * [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) — which profile carries which statement, how the four kinds of negative result are distinguished, and how the steps of a diagnostic workflow are linked
 * [Interpretation](interpretation.md) — the susceptibility categories, the norm they rest on, and how a measured value and its assessment relate
-* [FHIR Profiles – Modelling Notes](fhir-profile.md) — the conventions behind the profiles: post-coordination, the method axis, and the representation of diagnostic chains
+* [FHIR Profiles – Modelling Notes](fhir-profile.md) — the representation of diagnostic chains
 * [Specimen](probe.md) — the representation of specimen material via the base module
 
 ### Context within the overall project - relations to other modules
@@ -56,7 +56,7 @@ This KDS module is closely related to the [KDS module Laboratory report](https:/
 
 The genetic investigations are likewise specific to the microbiological domain and therefore differ from the [KDS module Molecular genetic report](https://simplifier.net/medizininformatikinitiative-modulomics).
 
-For the description of the specimen we refer to [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) of the [KDS base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/). For the description of the encounter and the organisation, see the [KDS module Case](https://simplifier.net/medizininformatikinitiative-modulfall) and the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten).
+For the description of the specimen we refer to [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) of the [KDS base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/). For the description of the encounter, see [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) of the KDS base module; for the organisation, the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten).
 
 ### References
 

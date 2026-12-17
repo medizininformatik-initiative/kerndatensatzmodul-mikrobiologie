@@ -2,7 +2,7 @@
 
 ## UML Diagrams
 
-UML overviews of the data models of the **Microbiology** module and their relationships. The editable sources are `input/images-source/*.plantuml`; the IG Publisher renders them to SVG during the build, so no rendered image is checked in.
+UML overviews of the data models of the **Microbiology** module and their relationships.
 
 As a more abstract version of the information model, and to make the relations between the domain concepts clearer, UML class diagrams were produced. They serve only to represent the data elements and their descriptions. The data types and cardinalities used are not to be regarded as binding; that is settled conclusively by the FHIR profiles.
 

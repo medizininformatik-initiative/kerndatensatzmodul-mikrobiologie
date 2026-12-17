@@ -1144,7 +1144,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm"
       },
       "name" : "MII EX Mikrobio Empfindlichkeit Norm",
-      "description" : "Normative susceptibility interpretation metadata (system, version, category).",
+      "description" : "Norm (EUCAST, CLSI, other) whose breakpoints a susceptibility category rests on.",
       "exampleBoolean" : false
     },
     {
@@ -2776,7 +2776,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-mikrobio-kultur-ergebnis-snomed"
       },
       "name" : "MII VS Mikrobio Kultur Ergebnis [SNOMED]",
-      "description" : "Ergebnis-ValueSet fuer die allgemeine und die spezifische Kultur: Wachstum, kein Wachstum oder ein nicht eindeutiges Ergebnis. Wie viel gewachsen ist, sagt nicht dieses ValueSet, sondern die Keimzahl. Ein unbestimmbares Ergebnis wird nicht ueber value[x], sondern ueber Observation.dataAbsentReason abgebildet.",
+      "description" : "Ergebnis-ValueSet fuer die allgemeine Kultur: Wachstum, kein Wachstum oder ein nicht eindeutiges Ergebnis. Wie viel gewachsen ist, sagt nicht dieses ValueSet, sondern die Keimzahl. Ein unbestimmbares Ergebnis wird nicht ueber value[x], sondern ueber Observation.dataAbsentReason abgebildet.",
       "exampleBoolean" : false
     },
     {
@@ -3032,7 +3032,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-mikrobio-spezifische-bestimmung-methode-snomed"
       },
       "name" : "MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED]",
-      "description" : "Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay oder Agglutination.",
+      "description" : "Methoden-ValueSet für die spezifische Bestimmung: Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay, Agglutination oder erregerspezifische Kultur.",
       "exampleBoolean" : false
     },
     {

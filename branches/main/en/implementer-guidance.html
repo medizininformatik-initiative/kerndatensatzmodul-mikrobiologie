@@ -410,16 +410,17 @@ the Meta module, not repeated here:</p>
 <h3 id="technical-artifacts">Technical Artifacts</h3>
 
 <ul>
-  <li><a href="profiles.html">Profiles</a> — the 22 profiles with their constraints, one per
+  <li><a href="profiles.html">Profiles</a> — the profiles with their constraints, one per
 investigation type plus the report and the specimen</li>
-  <li><a href="extensions.html">Extensions</a> — the norm behind a susceptibility assessment,
-and the R5 backport that carries the triggering investigation</li>
-  <li><a href="value-sets.html">Value Sets</a> — the 48 value sets the module defines</li>
-  <li><a href="code-systems.html">Code Systems</a> — the four the module defines itself, among
+  <li><a href="extensions.html">Extensions</a> — the module's extensions (susceptibility norm,
+staining, incubation) and the HL7 cross-version extension for the triggering
+investigation</li>
+  <li><a href="value-sets.html">Value Sets</a> — the value sets the module defines</li>
+  <li><a href="code-systems.html">Code Systems</a> — the code systems the module defines itself, among
 them the interim codes for which no LOINC or SNOMED code exists yet</li>
   <li><a href="capability-statements.html">Capability Statements</a> — the REST requirements,
 including interactions and search parameters</li>
-  <li><a href="search-parameters.html">Search Parameters</a> — the four the module defines,
+  <li><a href="search-parameters.html">Search Parameters</a> — the search parameters the module defines,
 including the one for the triggering investigation</li>
   <li><a href="examples.html">Examples</a> — sample resources</li>
   <li><a href="ImplementationGuide-mii-ig-mikrobiologie.html">ImplementationGuide resource</a> —
@@ -437,8 +438,7 @@ profile carries which statement, how the four kinds of negative result are
 distinguished, and how the steps of a diagnostic workflow are linked</li>
   <li><a href="interpretation.html">Interpretation</a> — the susceptibility categories, the norm
 they rest on, and how a measured value and its assessment relate</li>
-  <li><a href="fhir-profile.html">FHIR Profiles – Modelling Notes</a> — the conventions behind
-the profiles: post-coordination, the method axis, and the representation of
+  <li><a href="fhir-profile.html">FHIR Profiles – Modelling Notes</a> — the representation of
 diagnostic chains</li>
   <li><a href="probe.html">Specimen</a> — the representation of specimen material via the
 base module</li>
@@ -450,7 +450,7 @@ base module</li>
 
 <p>The genetic investigations are likewise specific to the microbiological domain and therefore differ from the <a href="https://simplifier.net/medizininformatikinitiative-modulomics" title="KDS module Molecular genetic report">KDS module Molecular genetic report</a>.</p>
 
-<p>For the description of the specimen we refer to <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html">SpecimenCore</a> of the <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/">KDS base module</a>. For the description of the encounter and the organisation, see the <a href="https://simplifier.net/medizininformatikinitiative-modulfall" title="KDS module Case">KDS module Case</a> and the <a href="https://simplifier.net/medizininformatikinitiative-modulstrukturdaten" title="KDS module Structural data">KDS module Structural data</a>.</p>
+<p>For the description of the specimen we refer to <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html">SpecimenCore</a> of the <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/">KDS base module</a>. For the description of the encounter, see <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html">KontaktGesundheitseinrichtung</a> of the KDS base module; for the organisation, the <a href="https://simplifier.net/medizininformatikinitiative-modulstrukturdaten" title="KDS module Structural data">KDS module Structural data</a>.</p>
 
 <h3 id="references">References</h3>
 
@@ -515,7 +515,7 @@ displays.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

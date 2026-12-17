@@ -21,7 +21,7 @@ CRMI organises artifact management into lifecycle phases and supporting concerns
 | | | |
 | :--- | :--- | :--- |
 | [Artifact lifecycle](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html) | Shareable and publishable ImplementationGuide profiles;`status`;`version`;`resource-approvalDate`;`resource-effectivePeriod`; contributor extensions | Positions the artifacts in authoring, release, publication and maintenance workflows. |
-| [Version manifest](https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html) | `package-source`; canonical version pinning (`pin-canonicals: pin-all`);**optionally**`CRMIManifestParameters`+`cqf-expansionParameters` | Supports reproducible terminology expansion and stable canonical version resolution. |
+| [Version manifest](https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html) | `package-source`; canonical version pinning (`pin-canonicals: pin-all`);`CRMIManifestParameters`+`cqf-expansionParameters` | Supports reproducible terminology expansion and stable canonical version resolution. |
 | [Artifact conventions](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-conventions.html) | Canonical URLs; alignment of package and resource version;`artifact-versionAlgorithm`;`artifact-versionPolicy` | Aligns the guide with the canonical-resource authoring and versioning conventions. |
 | [Packaging](https://hl7.org/fhir/uv/crmi/STU2/en/packaging.html) | FHIR package;`ImplementationGuide.packageId`; package version;`package-source` | Connects the artifacts to the package in which they are authored, tested, released and distributed. |
 | [Publishing](https://hl7.org/fhir/uv/crmi/STU2/en/publishing.html) | Publishable profile; contributor extensions;`resource-approvalDate`;`resource-effectivePeriod`;`artifact-purpose`;`artifact-usage`;**optionally**`artifact-relatedArtifact` | Adds trust, governance, publication context and human-readable intent. |
@@ -44,21 +44,18 @@ The following CRMI-related metadata is set in [`sushi-config.yaml`](https://gith
 | [Artifact Version Algorithm](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionAlgorithm.html) | Artifact conventions; versioning | `ImplementationGuide.extension`(`semver`) | Declares how versions are compared to determine which is more current. |
 | [Artifact Version Policy](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionPolicy.html) | Artifact lifecycle; versioning | `ImplementationGuide.extension`(`package`) | Declares that artifact versions are managed with the package version — a release can bump an artifact's version even when its content did not change. |
 | [Package Source](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-package-source.html) | Version manifest; packaging; distribution | `ImplementationGuide.extension`(packageId, version, uri) | Declares the package in which an artifact is defined, so evaluation environments resolve namespaces and dependencies in the intended scope. |
-| [Resource Approval Date](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-approvalDate.html) | Artifact lifecycle; publishing; governance | `ImplementationGuide.extension`—`2026-09-09` | Records the date on which the publisher officially approved the content for use. |
+| [Resource Approval Date](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-approvalDate.html) | Artifact lifecycle; publishing; governance | `ImplementationGuide.extension`— the release date | Records the date on which the publisher officially approved the content for use. |
 | [Resource Effective Period](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-effectivePeriod.html) | Artifact lifecycle; publishing; implementation | `ImplementationGuide.extension`(start`2027`) | Records the period during which the content is planned to be, or has been, effective. |
 | [Artifact Author](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-author.html)[Artifact Editor](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-editor.html)[Artifact Reviewer](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-reviewer.html)[Artifact Endorser](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-endorser.html) | Publishing; governance; provenance | `ImplementationGuide.extension` | Records the author, the editor responsible for internal coherence, the reviewers, and the bodies that officially endorse the release. For a KDS module the editor, reviewers and endorsers are the governance bodies of the core-dataset process. |
 
-Not enabled in this scaffold, but prepared as commented blocks in `sushi-config.yaml`:
+Not enabled, but prepared as a commented block in `sushi-config.yaml`: [Artifact Related Artifact](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html), a literature citation for the module.
 
-* [Artifact Related Artifact](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html) — a literature citation for the module.
-* [CQF Expansion Parameters](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-expansionParameters.html) together with a [CRMI Manifest Parameters](https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html) resource and the `path-expansion-params` / `pin-manifest` parameters.
-
-The CRMI **profiles** are claimed by the ImplementationGuide alone (`crmi-shareableimplementationguide`, `crmi-publishableimplementationguide`, `crmi-implementationguide`). The module's own profiles, value sets and code systems do not claim them; they carry the CRMI **extensions** instead, applied through the shared rule sets in [`input/fsh/rulesets/crmi.fsh`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/fsh/rulesets/crmi.fsh):
+The CRMI **profiles** are claimed by the ImplementationGuide alone (`crmi-shareableimplementationguide`, `crmi-publishableimplementationguide`, `crmi-implementationguide`). The module's profiles do not claim them; they carry the CRMI **extensions** instead, inherited from their parent profiles in the laboratory and base modules, with the topics set through [`input/fsh/rulesets/crmi.fsh`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/fsh/rulesets/crmi.fsh). Value sets, code systems, extensions and logical models carry none.
 
 | | |
 | :--- | :--- |
-| `cqf-knowledgeCapability`,`artifact-topic`,`artifact-reviewer`,`artifact-endorser` | 40 |
-| `artifact-versionAlgorithm`,`artifact-versionPolicy`,`artifact-usage`,`artifact-author`,`artifact-editor`,`mii-ex-meta-license-codeable` | 20 |
+| `cqf-knowledgeCapability`,`artifact-topic`,`artifact-reviewer`,`artifact-endorser`,`artifact-versionAlgorithm`,`artifact-versionPolicy`,`artifact-usage`,`artifact-author`,`artifact-editor` | every profile |
+| `mii-ex-meta-license-codeable` | the profiles derived from the laboratory module |
 
 ### CodeSystem supplements
 

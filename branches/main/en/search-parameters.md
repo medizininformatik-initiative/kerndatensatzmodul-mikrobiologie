@@ -6,6 +6,6 @@ The **Microbiology** module defines the following search parameters beyond the F
 
 | | |
 | :--- | :--- |
-|  | Suchparameter für die Normkategorie der Empfindlichkeitsextension |
-|  | Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat. |
+| [MII_SP_Mikrobio_NormKategorie](SearchParameter-mii-sp-mikrobio-interpretation.md) | Suchparameter für die Normkategorie der Empfindlichkeitsextension |
+| [MII_SP_Mikrobio_Observation_TriggeredBy](SearchParameter-mii-sp-mikrobio-observation-triggered-by.md) | Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat. |
 

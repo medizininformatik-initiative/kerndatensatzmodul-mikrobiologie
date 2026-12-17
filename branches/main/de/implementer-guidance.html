@@ -381,17 +381,18 @@ Meta-Modul gepflegt, nicht hier wiederholt:</p>
 <h3 id="technische-artefakte">Technische Artefakte</h3>
 
 <ul>
-  <li><a href="profiles.html">Profile</a> — die 22 Profile mit ihren Einschränkungen, je eines
+  <li><a href="profiles.html">Profile</a> — die Profile mit ihren Einschränkungen, je eines
 pro Untersuchungsart sowie Befund und Probe</li>
-  <li><a href="extensions.html">Extensions</a> — die Norm hinter einer Empfindlichkeitsbewertung
-und der R5-Backport, der die auslösende Untersuchung trägt</li>
-  <li><a href="value-sets.html">ValueSets</a> — die 48 ValueSets, die das Modul definiert</li>
-  <li><a href="code-systems.html">CodeSysteme</a> — die vier, die das Modul selbst definiert,
+  <li><a href="extensions.html">Extensions</a> — die Extensions des Moduls (Empfindlichkeitsnorm,
+Färbung, Bebrütung) und die HL7-Cross-Version-Extension für die auslösende
+Untersuchung</li>
+  <li><a href="value-sets.html">ValueSets</a> — die ValueSets, die das Modul definiert</li>
+  <li><a href="code-systems.html">CodeSysteme</a> — die CodeSysteme, die das Modul selbst definiert,
 darunter die Interimscodes für Fälle, in denen noch kein LOINC- oder
 SNOMED-Code existiert</li>
   <li><a href="capability-statements.html">Capability Statements</a> — die REST-Anforderungen
 einschließlich Interaktionen und Suchparametern</li>
-  <li><a href="search-parameters.html">Suchparameter</a> — die vier, die das Modul definiert,
+  <li><a href="search-parameters.html">Suchparameter</a> — die Suchparameter, die das Modul definiert,
 darunter der für die auslösende Untersuchung</li>
   <li><a href="examples.html">Beispiele</a> — Musterressourcen</li>
   <li><a href="ImplementationGuide-mii-ig-mikrobiologie.html">ImplementationGuide-Ressource</a> —
@@ -411,7 +412,6 @@ verknüpft sind</li>
   <li><a href="interpretation.html">Interpretation</a> — die Empfindlichkeitskategorien, die
 Norm, auf der sie beruhen, und das Verhältnis von Messwert und Bewertung</li>
   <li><a href="fhir-profile.html">FHIR-Profile – Hinweise zur Modellierung</a> — die
-Konventionen hinter den Profilen: Postkoordination, die Methodenachse und die
 Abbildung diagnostischer Ketten</li>
   <li><a href="probe.html">Probe</a> — die Abbildung des Probenmaterials über das Basismodul</li>
 </ul>
@@ -423,7 +423,7 @@ Abbildung diagnostischer Ketten</li>
 
 <p>Auch die genetischen Untersuchungen sind spezifisch für den mikrobiologischen Bereich und unterscheiden sich daher vom <a href="https://simplifier.net/medizininformatikinitiative-modulomics" title="KDS-Modul Molekulargenetischer Befundbericht">KDS-Modul Molekulargenetischer Befundbericht</a>.</p>
 
-<p>Für die Beschreibung des Präparats verweisen wir auf <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html">SpecimenCore</a> des <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/">KDS-Basismoduls</a>. Für die Beschreibung des Falles und der Organisation wird auf das <a href="https://simplifier.net/medizininformatikinitiative-modulfall" title="KDS-Modul Fall">KDS-Modul Fall</a> bzw. <a href="https://simplifier.net/medizininformatikinitiative-modulstrukturdaten" title="KDS-Modul Strukturdaten">KDS-Modul Strukturdaten</a>  verwiesen.</p>
+<p>Für die Beschreibung des Präparats verweisen wir auf <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html">SpecimenCore</a> des <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/">KDS-Basismoduls</a>. Für die Beschreibung des Falles wird auf <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html">KontaktGesundheitseinrichtung</a> des KDS-Basismoduls, für die Organisation auf das <a href="https://simplifier.net/medizininformatikinitiative-modulstrukturdaten" title="KDS-Modul Strukturdaten">KDS-Modul Strukturdaten</a>  verwiesen.</p>
 
 <h3 id="referenzen">Referenzen</h3>
 
@@ -490,7 +490,7 @@ Mitgliedschaft und nicht nur die Anzeige.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

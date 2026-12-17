@@ -216,12 +216,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-p
     {
       "id" : "Specimen.collection.collected[x]",
       "path" : "Specimen.collection.collected[x]",
-      "short" : "Entnahmezeitpunkt. Ist er nicht bekannt, kann stattdessen Specimen.receivedTime dokumentiert werden; der Parent verlangt collected[x] jedoch verpflichtend. Bei einem Isolat der Entnahmezeitpunkt der Probe, aus der es gewonnen wurde."
+      "short" : "Entnahmezeitpunkt, verpflichtend. Ist er nicht bekannt, traegt collectedDateTime die DataAbsentReason-Extension mit unknown, und der Probeneingang steht in Specimen.receivedTime. Bei einem Isolat der Entnahmezeitpunkt der Probe, aus der es gewonnen wurde."
     },
     {
       "id" : "Specimen.processing",
       "path" : "Specimen.processing",
-      "comment" : "Bis 2027.0.0-ballot.rc2 verlangte der Parent hier verpflichtend die Extension 'temperaturbedingungen', eine Pflicht aus der Lagerung von Bioproben ohne Aussage fuer die mikrobiologische Aufarbeitung. Seit 2027.0.0-ballot ist sie 0..1 und auf den Lagerprozess-Slice begrenzt. Faerbetechnik und Bebruetung werden trotzdem nicht hier angegeben, sondern in Observation.extension[faerbung] und Observation.extension[bebruetung]: Aus einer Probe entstehen oft mehrere Praeparate und Kulturen, ohne dass das Labor Unterproben anlegt, und nur an der Observation bleibt erkennbar, was zu welchem Befund gehoert."
+      "comment" : "Faerbetechnik und Bebruetung werden nicht hier angegeben, sondern in Observation.extension[faerbung] und Observation.extension[bebruetung]: Aus einer Probe entstehen oft mehrere Praeparate und Kulturen, ohne dass das Labor Unterproben anlegt, und nur an der Observation bleibt erkennbar, was zu welchem Befund gehoert."
     },
     {
       "id" : "Specimen.container.type",

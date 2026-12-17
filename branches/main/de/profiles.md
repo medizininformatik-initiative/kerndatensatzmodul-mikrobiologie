@@ -30,7 +30,7 @@ In diesem Abschnitt werden Bestimmungs-Beobachtungen beschrieben (allgemeine/spe
 
 ### Quantitative Tests
 
-In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikoerper, Titer, molekulare Pathogenlast).
+In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikörper, Titer, molekulare Pathogenlast).
 
 * [Antigen/Antikörper, quantitativ](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.md)
 * [Titer](StructureDefinition-mii-pr-mikrobio-titer.md)
@@ -38,7 +38,7 @@ In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikoerper, 
 
 ### Weitere Eigenschaften
 
-In diesem Abschnitt werden weitere Eigenschaften als eigenständige Observationen beschrieben (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet).
+In diesem Abschnitt werden weitere Eigenschaften als eigenständige Observationen beschrieben (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität).
 
 * [Virulenzfaktor](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.md)
 * [Resistenzmechanismen / Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md)

@@ -370,14 +370,14 @@ names the normative system on whose breakpoints a susceptibility category rests 
 <code class="language-plaintext highlighter-rouge">EUCAST</code>, <code class="language-plaintext highlighter-rouge">CLSI</code> or <code class="language-plaintext highlighter-rouge">Andere</code>, from
 <a href="ValueSet-mii-vs-mikrobio-susceptibility-norm.html">MII VS Mikrobio Susceptibility Norm</a>.</p>
 
-<p>Its context is <code class="language-plaintext highlighter-rouge">Observation.interpretation</code>, not the Observation, and that is the
+<p>Its context is <code class="language-plaintext highlighter-rouge">Observation.interpretation</code> and, where only the category is
+reported, <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, never the Observation itself, and that is the
 point: a category is meaningless without the breakpoints behind it, and the same
 MIC is susceptible under one norm and resistant under another. Hanging on the
 assessment lets one measured MIC carry a EUCAST and a CLSI category side by side,
 each with its own norm. <a href="StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html">Susceptibility</a>
-requires it once per interpretation (<code class="language-plaintext highlighter-rouge">1..1 MS</code>). The reasoning is set out under
-<a href="interpretation.html">Interpretation</a>, including the open point that the norm's
-<em>version</em> is not yet expressible.</p>
+requires it once per assessment (<code class="language-plaintext highlighter-rouge">1..1 MS</code>). The reasoning is set out under
+<a href="interpretation.html">Interpretation</a>.</p>
 
 <h3 id="mii-ex-mikrobio-färbung">MII EX Mikrobio Färbung</h3>
 
@@ -447,7 +447,7 @@ makes the chain searchable.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

@@ -10,12 +10,12 @@ Proben werden über [Probe](StructureDefinition-mii-pr-mikrobio-probe.md) abgebi
 
 Für die mikrobiologischen Anwendungsfälle sind dabei insbesondere folgende Elemente relevant:
 
-* **`Specimen.type[sct]`**
- Soll mit dem Probentyp befüllt werden. Dies gilt auch dann, wenn die Materialangabe bereits im verwendeten LOINC-Code präkoordiniert enthalten ist, um den Probentyp strukturiert und unabhängig vom Observation-Code verfügbar zu machen.
+* **`Specimen.type.coding:sct`**
+ Pflicht (geerbt). Der Probentyp ist auch dann anzugeben, wenn die Materialangabe bereits im verwendeten LOINC-Code präkoordiniert enthalten ist, um den Probentyp strukturiert und unabhängig vom Observation-Code verfügbar zu machen.
 * **`Specimen.container.type`**
  Wird befüllt, wenn das Gefäß etwas zur Untersuchung aussagt, vor allem bei Blutkulturflaschen, z. B. `767385003 |Aerobic blood culture bottle|`; bei Abstrichen bleibt es leer. `Specimen.type` darf präkoordiniert sein, etwa `866033003 |Blood specimen in aerobic blood culture bottle|`, muss dann aber zu `container.type` passen.
 * **`Specimen.collection.collected[x]`**
- Gibt den Zeitpunkt der Probenentnahme an. Ist dieser nicht bekannt, kann ersatzweise der Zeitpunkt des Probeneingangs dokumentiert werden.
+ Gibt den Zeitpunkt der Probenentnahme an; Pflicht (geerbt `1..1`). Ist er nicht bekannt, trägt `collectedDateTime` die DataAbsentReason-Extension mit `unknown`, wie es die [Konformitätsregeln des Meta-Moduls](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten) für Pflichtelemente verlangen, und der Probeneingang steht in `Specimen.receivedTime`.
 * **`Specimen.parent`**
  Bildet die Beziehung zu dem Specimen ab, aus dem ein anderes Specimen abgeleitet oder entnommen wurde, z. B. bei weiterverarbeiteten oder aus Primärproben gewonnenen Materialien.
 

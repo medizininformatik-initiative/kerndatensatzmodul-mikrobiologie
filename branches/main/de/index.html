@@ -393,10 +393,6 @@ FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen
 Form. Der MII-Kerndatensatz dient der standardisierten Nutzung klinischer
 Routinedaten für die medizinische Forschung.</p>
 
-<!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Index.page.md  -->
-<p>Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz Moduls 'Mikrobiologie' der Medizininformatik-Initiative.
-Im Folgenden werden die Use-Case des Moduls sowie die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.</p>
-
 <p>Das Modul beschreibt die Untersuchungen, die in Laboratorien zum Nachweis, zur
 Identifizierung und zur Charakterisierung von Mikroorganismen und deren
 Eigenschaften durchgeführt werden. Es ist von entscheidender Bedeutung, da es die
@@ -449,8 +445,8 @@ eigenständige Observationen. Die wichtigsten Domänen sind:</p>
 <ul>
   <li>Kultur (allgemein, Mikroskopie inkl. Bartlett-/Nugent-Score, Keimzahl, Empfindlichkeit)</li>
   <li>Bestimmung (allgemein/spezifisch, Ct-Wert)</li>
-  <li>Quantitative tests (Antigen/Antikoerper, Titer, molekulare Pathogenlast)</li>
-  <li>Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet)</li>
+  <li>Quantitative Tests (Antigen/Antikörper, Titer, molekulare Pathogenlast)</li>
+  <li>Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität)</li>
 </ul>
 
 <p>Komponenten aus Observationen wurden in dieser Version fachlich in separate
@@ -509,10 +505,10 @@ Abhängigkeiten sind unter
 beschrieben.</p>
 
 <p>Dieses Modul baut auf dem
-<a href="https://simplifier.net/medizininformatikinitiative-modullabor">KDS-Modul Laborbefund</a>
+<a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/">KDS-Modul Laborbefund</a>
 auf; die formale Abhängigkeit steht als <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.laborbefund</code>
-in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>. Die Bezüge zu den Modulen Molekulargenetischer
-Befundbericht, Biobank, Fall und Strukturdaten beschreibt die Seite
+in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer
+Befundbericht, Basis und Strukturdaten beschreibt die Seite
 <a href="implementer-guidance.html">Anleitung für Implementierende</a>.</p>
 
 <h3 id="impressum">Impressum</h3>
@@ -607,7 +603,7 @@ aus dem Inhalt dieser Spezifikation entstehen könnten.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

@@ -36,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-e
   "title" : "MII EX Mikrobio Empfindlichkeit Norm",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T16:12:18+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -58,7 +58,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-e
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Normative susceptibility interpretation metadata (system, version, category).",
+  "description" : "Norm (EUCAST, CLSI, other) whose breakpoints a susceptibility category rests on.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

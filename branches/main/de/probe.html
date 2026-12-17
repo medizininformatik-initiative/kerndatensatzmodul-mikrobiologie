@@ -344,8 +344,8 @@ folgende Elemente relevant:</p>
 
 <ul>
   <li>
-    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.type[sct]</code></strong><br />
-Soll mit dem Probentyp befüllt werden. Dies gilt auch dann, wenn die
+    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.type.coding:sct</code></strong><br />
+Pflicht (geerbt). Der Probentyp ist auch dann anzugeben, wenn die
 Materialangabe bereits im verwendeten LOINC-Code präkoordiniert
 enthalten ist, um den Probentyp strukturiert und unabhängig vom
 Observation-Code verfügbar zu machen.</p>
@@ -359,9 +359,11 @@ in aerobic blood culture bottle|</code>, muss dann aber zu <code class="language
   </li>
   <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.collection.collected[x]</code></strong><br />
-Gibt den Zeitpunkt der Probenentnahme an. Ist dieser nicht bekannt,
-kann ersatzweise der Zeitpunkt des Probeneingangs dokumentiert
-werden.</p>
+Gibt den Zeitpunkt der Probenentnahme an; Pflicht (geerbt <code class="language-plaintext highlighter-rouge">1..1</code>). Ist er
+nicht bekannt, trägt <code class="language-plaintext highlighter-rouge">collectedDateTime</code> die DataAbsentReason-Extension mit
+<code class="language-plaintext highlighter-rouge">unknown</code>, wie es die <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Konformitätsregeln des Meta-Moduls</a>
+für Pflichtelemente verlangen, und der Probeneingang steht in
+<code class="language-plaintext highlighter-rouge">Specimen.receivedTime</code>.</p>
   </li>
   <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.parent</code></strong><br />
@@ -474,7 +476,7 @@ gewachsen ist. Die HL7 EU Lab Semantic Workgroup codiert die Bebrütung nicht.</
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

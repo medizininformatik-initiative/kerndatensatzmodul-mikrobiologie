@@ -354,20 +354,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Diagnostic chains are represented, in agreement with HL7 Europe (in the EHDS context), via the R5 backport extension <code class="language-plaintext highlighter-rouge">extension-Observation.triggeredBy</code>. This modelling is more appropriate than <code class="language-plaintext highlighter-rouge">derivedFrom</code> because it describes a triggering or procedural relationship between investigations (e.g. reflex testing following a previous result). <code class="language-plaintext highlighter-rouge">derivedFrom</code> semantically implies a direct derivation of one result from another Observation; that is not correct for many microbiological use cases.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Note</th>
-      <th>Mandatory / must-support elements</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>!</strong></td>
-      <td>For elements that are mandatory or marked must-support, we refer to the corresponding <a href="https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support">rules of the IPS</a>, which apply to this implementation guide as well.</td>
-    </tr>
-  </tbody>
-</table>
+<p>Must Support and the handling of mandatory elements follow the KDS-wide <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Conformance rules of the Meta module</a>.</p>
 
 
 
@@ -397,7 +384,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 

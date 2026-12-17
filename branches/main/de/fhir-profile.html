@@ -328,20 +328,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h3 id="abbildung-diagnostischer-ketten">Abbildung diagnostischer Ketten</h3>
 <p>Die Abbildung diagnostischer Ketten erfolgt in Abstimmung mit HL7 Europe (im Kontext des EHDS) über die R5-Backport-Extension <code class="language-plaintext highlighter-rouge">extension-Observation.triggeredBy</code>. Diese Modellierung ist fachlich geeigneter als <code class="language-plaintext highlighter-rouge">derivedFrom</code>, da sie eine auslösende bzw. prozessuale Beziehung zwischen Untersuchungen beschreibt (z. B. Reflexdiagnostik nach einem vorherigen Untersuchungsergebnis). <code class="language-plaintext highlighter-rouge">derivedFrom</code> impliziert semantisch eine direkte Ableitung eines Ergebnisses aus einer anderen Observation; dies ist für viele mikrobiologische Anwendungsfälle nicht korrekt.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Hinweis</th>
-      <th>Verpflichtende / must-support Elemente</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>!</strong></td>
-      <td>Für verpflichtende oder als must-support markierten Elemente sei an dieser Stelle auf die entsprechenden <a href="https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support">Regeln der IPS</a> verwiesen, die auch für diesen ImplementationGuide gelten.</td>
-    </tr>
-  </tbody>
-</table>
+<p>Must Support und der Umgang mit Pflichtelementen richten sich nach den KDS-weiten <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Konformitätsregeln des Meta-Moduls</a>.</p>
 
 
 
@@ -371,7 +358,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:12:00 +0000">
+  <span title="2026-12-17 17:49:00 +0000">
     2026-12-17
   </span>
 
