@@ -1,5 +1,5 @@
 # Dependabot (monitoring layer A — standard ecosystems only).
-# Weekly update PRs against dev; minor/patch grouped to limit PR noise.
+# Weekly update PRs against main; minor/patch grouped to limit PR noise.
 # Dependabot does NOT understand FHIR packages, the IG Publisher jar, or the
 # IG templates (de.medizininformatikinitiative.template / fhir2.base.template)
 # — those are watched by layer B (.github/workflows/dependency-check.yml).
@@ -17,10 +17,13 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    target-branch: dev # updates land on the integration branch, never on main
+    target-branch: main # the branch pull requests go to in this module
     groups:
+      mii-kds-module-template:
+        patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
       actions:
         patterns: ["*"]
+        exclude-patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
 
   # npm — the publication scripts (scripts/*.mjs) are dependency-free today,
   # but a root package.json may land with them. Until a manifest exists,
@@ -34,7 +37,7 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    target-branch: dev
+    target-branch: main
 
   # Dev container (.devcontainer/devcontainer.json). It is image-only — no
   # Dockerfile — so the `docker` ecosystem (which reads Dockerfiles) would
@@ -48,7 +51,7 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    target-branch: dev
+    target-branch: main
 
   # bundler — enable when a Gemfile (Jekyll) is committed at the repo root.
   # - package-ecosystem: bundler
@@ -56,4 +59,4 @@ updates:
   #   schedule:
   #     interval: weekly
   #     day: monday
-  #   target-branch: dev
+  #   target-branch: main
