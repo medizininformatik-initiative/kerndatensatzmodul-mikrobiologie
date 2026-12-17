@@ -20,7 +20,7 @@ Note that the logical models aim solely at representing the data elements and th
 
 The microbiological report, derived from the profile `mii-pr-mikrobio-diagnostic-report`. It references the individual investigations it contains via *Investigation*.
 
-{% include StructureDefinition-mii-lm-mikrobio-logical-model-snapshot.xhtml %}
+The structure as a tree is on the page of the logical model: [MII LM Mikrobio Befund](StructureDefinition-mii-lm-mikrobio-logical-model.html).
 
 {% include StructureDefinition-mii-lm-mikrobio-logical-model-dict.xhtml %}
 
@@ -28,14 +28,14 @@ The microbiological report, derived from the profile `mii-pr-mikrobio-diagnostic
 
 The abstract base class of all microbiological investigations. It carries the statements that the profile `mii-pr-labor-laboruntersuchung`, together with the microbiology-specific rules, prescribes for every investigation: identification, status, patient, specimen material, timings, properties influencing interpretation, and the triggering investigation.
 
-{% include StructureDefinition-mii-lm-mikrobio-untersuchung-snapshot.xhtml %}
+The structure as a tree is on the page of the logical model: [MII LM Mikrobio Untersuchung](StructureDefinition-mii-lm-mikrobio-untersuchung.html).
 
 {% include StructureDefinition-mii-lm-mikrobio-untersuchung-dict.xhtml %}
 
 ### Investigation types
 
-The domain variants of a microbiological investigation. This model derives from *Investigation* and therefore inherits all the common statements described there; the table below lists only the attributes that the respective variant additionally specifies.
+The domain variants of a microbiological investigation. This model derives from *Investigation* and therefore inherits all the common statements described there; the descriptions below list only the attributes that the respective variant additionally specifies.
 
-{% include StructureDefinition-mii-lm-mikrobio-untersuchungsarten-snapshot.xhtml %}
+The structure as a tree is on the page of the logical model: [MII LM Mikrobio Untersuchungsarten](StructureDefinition-mii-lm-mikrobio-untersuchungsarten.html).
 
 {% include StructureDefinition-mii-lm-mikrobio-untersuchungsarten-dict.xhtml %}

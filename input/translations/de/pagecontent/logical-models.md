@@ -19,7 +19,7 @@ Es ist zu beachten, dass die Logical Models rein auf die Abbildung der Datenelem
 
 Der mikrobiologische Befund, abgeleitet aus dem Profil `mii-pr-mikrobio-diagnostic-report`. Er verweist über `Untersuchung` auf die enthaltenen Einzeluntersuchungen.
 
-{% include StructureDefinition-mii-lm-mikrobio-logical-model-snapshot.xhtml %}
+Die Struktur als Baum steht auf der Seite des Logical Models: [MII LM Mikrobio Befund](StructureDefinition-mii-lm-mikrobio-logical-model.html).
 
 {% include StructureDefinition-mii-lm-mikrobio-logical-model-dict.xhtml %}
 
@@ -27,14 +27,14 @@ Der mikrobiologische Befund, abgeleitet aus dem Profil `mii-pr-mikrobio-diagnost
 
 Die abstrakte Basisklasse aller mikrobiologischen Untersuchungen. Sie enthält die Angaben, die das Profil `mii-pr-labor-laboruntersuchung` zusammen mit den mikrobiologiespezifischen Festlegungen für jede Untersuchung vorsieht: Identifikation, Status, Patient, Probenmaterial, Zeitpunkte, interpretationsbeeinflussende Eigenschaften und die auslösende Untersuchung.
 
-{% include StructureDefinition-mii-lm-mikrobio-untersuchung-snapshot.xhtml %}
+Die Struktur als Baum steht auf der Seite des Logical Models: [MII LM Mikrobio Untersuchung](StructureDefinition-mii-lm-mikrobio-untersuchung.html).
 
 {% include StructureDefinition-mii-lm-mikrobio-untersuchung-dict.xhtml %}
 
 ### Untersuchungsarten
 
-Die fachlichen Ausprägungen einer mikrobiologischen Untersuchung. Dieses Modell leitet von *Untersuchung* ab und erbt damit alle dort beschriebenen gemeinsamen Angaben; die folgende Tabelle listet nur die Attribute, die die jeweilige Ausprägung zusätzlich festlegt.
+Die fachlichen Ausprägungen einer mikrobiologischen Untersuchung. Dieses Modell leitet von *Untersuchung* ab und erbt damit alle dort beschriebenen gemeinsamen Angaben; die folgenden Beschreibungen listen nur die Attribute, die die jeweilige Ausprägung zusätzlich festlegt.
 
-{% include StructureDefinition-mii-lm-mikrobio-untersuchungsarten-snapshot.xhtml %}
+Die Struktur als Baum steht auf der Seite des Logical Models: [MII LM Mikrobio Untersuchungsarten](StructureDefinition-mii-lm-mikrobio-untersuchungsarten.html).
 
 {% include StructureDefinition-mii-lm-mikrobio-untersuchungsarten-dict.xhtml %}
