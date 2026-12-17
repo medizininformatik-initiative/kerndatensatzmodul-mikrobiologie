@@ -108,8 +108,7 @@ For value set expansion and code validation, use the MII terminology server:
 
 Access is client-certificate-gated and granted to entities in Germany. The
 versions this guide is pinned to are declared in its
-[expansion parameters](Parameters-mii-param-mikrobio-manifest.html) — SNOMED CT
-`20260701` and LOINC `2.82` at the time of writing. Expanding against a different
+[expansion parameters](Parameters-mii-param-mikrobio-manifest.html). Expanding against a different
 version can yield a different set of codes; this module's value sets are built
 from LOINC axis filters, so a version change moves membership rather than only
 displays.
