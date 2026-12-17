@@ -2,10 +2,11 @@
 
 Items that must be **re-verified against the outside world** before a version of
 *this* module is cut. It is deliberately narrow: it does not repeat the general
-release mechanics in [`release.md`](release.md), nor the click-by-click walkthrough
-in [`recipes/cut-a-release.md`](recipes/cut-a-release.md), nor the template
-conformance checks in
-[`ig-best-practices-checklist.md`](ig-best-practices-checklist.md).
+release mechanics in [`release.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/release.md), nor the click-by-click
+walkthrough in [`recipes/cut-a-release.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/recipes/cut-a-release.md), nor the
+template conformance checks in
+[`ig-best-practices-checklist.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/ig-best-practices-checklist.md), all three in
+the module template.
 
 What belongs here is one specific kind of item: **a decision we took under a
 condition that someone else controls, and that may have changed since.** Each

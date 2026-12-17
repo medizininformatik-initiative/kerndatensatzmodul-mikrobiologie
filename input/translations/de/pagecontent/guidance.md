@@ -6,7 +6,7 @@
      HINWEIS zu "Datensätze und Beschreibungen": der Eintrag zielt auf
      logical-models.html, dieselbe Seite wie Artefakte → Logische Modelle. Keiner
      der Anker der Artefakt-Übersicht ist als Linkziel nutzbar — siehe
-     docs/page-structure.md. Das ist ein Bau-Detail und gehört hierher, nicht in
+     mii-kds-module-template/docs/page-structure.md. Das ist ein Bau-Detail und gehört hierher, nicht in
      den gerenderten Text. -->
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Anwendungsfaelle-Informationsmodell/Beschreibung-von-Szenarien-fuer-die-Anwendung-der-Module.page.md  -->

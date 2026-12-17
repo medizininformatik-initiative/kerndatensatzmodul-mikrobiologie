@@ -89,7 +89,7 @@ jurisdiction: urn:iso:std:iso:3166#DE "Germany" # https://www.hl7.org/fhir/value
 publisher:
   # Gate-A-Entscheidung 2026-09-02: Die Quelle nennt keinen Publisher, der Wert ist
   # also gesetzt und nicht übernommen. Bis zur Ownership-Übergabe an NUM-DIZ zum
-  # 2027-01-01 (siehe SECURITY.md) ist die MII der Herausgeber.
+  # 2027-01-01 ist die MII der Herausgeber.
   name: Medizininformatik Initiative
   # Language-neutral URL: the footer's publisher link is the same on every
   # language's pages, so it must not pin one language's site.
@@ -400,8 +400,8 @@ dependencies:
 # sub-pages.
 #
 # This page tree implements the MII-agreed module menu structure (see
-# docs/page-structure.md for the structure with cardinalities, and
-# docs/optional-pages.md for the OPTIONAL (0..1) entries and how to remove
+# mii-kds-module-template/docs/page-structure.md for the structure with cardinalities, and
+# mii-kds-module-template/docs/optional-pages.md for the OPTIONAL (0..1) entries and how to remove
 # one). kerndatensatz-basis still lists the older combined pages
 # (profiles-and-extensions, search-parameters-and-operations, terminology);
 # this template splits them into one page per artifact type per the agreed
@@ -421,7 +421,7 @@ resources:
     description: "Gepinnte CodeSystem-Versionen, gegen die jedes ValueSet dieses Leitfadens expandiert wird."
     exampleBoolean: false
 
-# removed per docs/optional-pages.md.
+# removed per mii-kds-module-template/docs/optional-pages.md.
 # Every `title:` below is also a msgid in the IG-level translation catalogue
 # input/translations/de/ImplementationGuide-mii-ig-mikrobiologie.po — if you
 # add, rename or delete a page here, update that catalogue in the same commit,
@@ -583,7 +583,7 @@ parameters:
   # another module. Without it the publisher raises
   # "the canonical URL ... does not match the URL. Use the special-url parameter
   # if you really mean for it not to match" (17 errors, measured).
-  # Regenerate per docs/recipes/regenerate-special-url.md after any id or url change.
+  # Regenerate per mii-kds-module-template/docs/recipes/regenerate-special-url.md after any id or url change.
   special-url:
     # R5 cross-version extension, mirrored locally under the HL7 R5 canonical
     - http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy

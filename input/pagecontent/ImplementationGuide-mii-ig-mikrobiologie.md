@@ -9,7 +9,7 @@
      files must say the same thing.
      FILE NAME CARRIES THE IG ID: like the IG-level .po catalogue, this file and
      its German mirror must be RENAMED to your concrete IG id when you create a
-     module (docs/recipes/create-a-new-module.md step 4) — the pages: entry in
+     module (mii-kds-module-template/docs/recipes/create-a-new-module.md step 4) — the pages: entry in
      sushi-config.yaml references it by that name. The template repo's CI
      self-check renames all three automatically for the preview. -->
 This ImplementationGuide resource defines the technical details of this
