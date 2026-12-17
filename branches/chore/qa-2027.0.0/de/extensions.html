@@ -369,7 +369,8 @@ verwenden sie.</p>
 
 <p><a href="StructureDefinition-mii-ex-mikrobio-bebruetung.html">mii-ex-mikrobio-bebruetung</a>
 gibt an, wie lange und bei welcher Temperatur eine Kultur bebrütet wurde:
-<code class="language-plaintext highlighter-rouge">dauer</code> als <code class="language-plaintext highlighter-rouge">Duration</code>, <code class="language-plaintext highlighter-rouge">temperatur</code> als <code class="language-plaintext highlighter-rouge">Range</code> in °C, beide optional. Sie
+<code class="language-plaintext highlighter-rouge">dauer</code> als <code class="language-plaintext highlighter-rouge">Duration</code>, <code class="language-plaintext highlighter-rouge">temperatur</code> als <code class="language-plaintext highlighter-rouge">Range</code> in °C, beide optional. Ein
+einzelner Sollwert steht in <code class="language-plaintext highlighter-rouge">low</code> und <code class="language-plaintext highlighter-rouge">high</code> gleich, z. B. 36 °C als 36–36 °C. Sie
 steht aus demselben Grund wie die Färbung an der Observation: Aus einer Probe
 werden oft mehrere Kulturen unter verschiedenen Bedingungen angelegt. Bei einem
 negativen Ergebnis sagt die Dauer, nach welcher Zeit nichts gewachsen ist.
@@ -422,7 +423,7 @@ macht die Kette suchbar.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 11:15:00 +0000">
+  <span title="2026-12-17 11:31:00 +0000">
     2026-12-17
   </span>
 

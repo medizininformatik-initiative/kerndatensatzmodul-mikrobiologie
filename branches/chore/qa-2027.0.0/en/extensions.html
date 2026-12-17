@@ -395,7 +395,8 @@ use it.</p>
 
 <p><a href="StructureDefinition-mii-ex-mikrobio-bebruetung.html">mii-ex-mikrobio-bebruetung</a>
 gives how long and at which temperature a culture was incubated: <code class="language-plaintext highlighter-rouge">dauer</code> as a
-<code class="language-plaintext highlighter-rouge">Duration</code>, <code class="language-plaintext highlighter-rouge">temperatur</code> as a <code class="language-plaintext highlighter-rouge">Range</code> in °C, both optional. It sits on the
+<code class="language-plaintext highlighter-rouge">Duration</code>, <code class="language-plaintext highlighter-rouge">temperatur</code> as a <code class="language-plaintext highlighter-rouge">Range</code> in °C, both optional. A single set
+temperature goes into <code class="language-plaintext highlighter-rouge">low</code> and <code class="language-plaintext highlighter-rouge">high</code> alike, e.g. 36 °C as 36–36 °C. It sits on the
 Observation for the same reason as the stain: one specimen is often cultured
 several times under different conditions. With a negative result the duration
 states after how long nothing grew.
@@ -447,7 +448,7 @@ makes the chain searchable.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 11:15:00 +0000">
+  <span title="2026-12-17 11:31:00 +0000">
     2026-12-17
   </span>
 

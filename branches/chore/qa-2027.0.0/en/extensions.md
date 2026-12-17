@@ -16,7 +16,7 @@ Its context is `Observation.interpretation`, not the Observation, and that is th
 
 ### MII EX Mikrobio Bebrütung
 
-[mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.md) gives how long and at which temperature a culture was incubated: `dauer` as a `Duration`, `temperatur` as a `Range` in °C, both optional. It sits on the Observation for the same reason as the stain: one specimen is often cultured several times under different conditions. With a negative result the duration states after how long nothing grew. [General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md) and [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) use it, the latter for a targeted culture.
+[mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.md) gives how long and at which temperature a culture was incubated: `dauer` as a `Duration`, `temperatur` as a `Range` in °C, both optional. A single set temperature goes into `low` and `high` alike, e.g. 36 °C as 36–36 °C. It sits on the Observation for the same reason as the stain: one specimen is often cultured several times under different conditions. With a negative result the duration states after how long nothing grew. [General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md) and [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) use it, the latter for a targeted culture.
 
 ### R5: Triggering observation(s)
 
