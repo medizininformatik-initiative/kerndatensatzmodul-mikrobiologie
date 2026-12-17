@@ -5,6 +5,7 @@ Title: "MII PR Mikrobio Diagnostic Report"
 Description: "Mikrobiologischer Befundbericht zur Zusammenfassung und Kontextualisierung zugehöriger mikrobiologischer Untersuchungsergebnisse."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-11-30"
 // Modulthema, ersetzt die vom Parent geerbten Labor-Themen — Begruendung in
 // input/fsh/rulesets/mikrobio-observation-common.fsh.
 * insert CRMIArtifactTopic(0, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C16851)

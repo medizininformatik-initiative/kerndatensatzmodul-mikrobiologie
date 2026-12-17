@@ -9,6 +9,7 @@ Title: "MII LM Mikrobio Untersuchung"
 Description: "Gemeinsame Angaben aller mikrobiologischen Untersuchungen [DE]"
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-11-30"
 * ^abstract = true
 // Erlaubt Bezüge auf eine Untersuchung als Reference (Befund, auslösende und zugrunde liegende Untersuchung)
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics].valueCode = #can-be-target

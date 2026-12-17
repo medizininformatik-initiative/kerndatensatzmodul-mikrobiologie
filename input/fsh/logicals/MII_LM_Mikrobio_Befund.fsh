@@ -7,6 +7,7 @@ Title: "MII LM Mikrobio Befund"
 Description: "Logical Model des mikrobiologischen Befunds für die grafische Darstellung des Mikrobiologie-Datenmodells 2027 [DE]"
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-11-30"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de"
 * ^type = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de"
 * . ^short = "Mikrobiologischer Befund"

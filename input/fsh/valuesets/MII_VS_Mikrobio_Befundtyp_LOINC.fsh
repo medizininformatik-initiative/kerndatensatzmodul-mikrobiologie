@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Befundtyp [LOINC]"
 Description: "Sepzalisierte Kodierung von mikrobiologischen Befunden"
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-11-27"
 * ^status = #active
 * ^immutable = false
 * ^copyright = "This content LOINC® is copyright © 1995 Regenstrief Institute, Inc. and the LOINC Committee, and available at no cost under the license at http://loinc.org/terms-of-use"

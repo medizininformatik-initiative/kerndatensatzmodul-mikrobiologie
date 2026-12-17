@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Molekulare Pathogenlast Tests [LOINC]"
 Description: "Tests-ValueSet für die molekulare Pathogenlast: quantitative LOINC-Codes für die Nukleinsäurekonzentration eines Erregers."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-11-27"
 * ^status = #active
 // Der Filter setzt SCALE_TYP = Qn (LP7753-9) — genau die Achse, die das Blatt
 // "Molecular techniques" in seinem Block "Quantification Procedure" verlangt —

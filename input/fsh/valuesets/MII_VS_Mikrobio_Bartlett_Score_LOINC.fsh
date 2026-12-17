@@ -5,7 +5,7 @@ Description: "Ergebnis-ValueSet für den Bartlett-Score: Punktkategorien von +3 
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #active
-* ^date = "2023-03-02T00:00:00Z"
+* ^date = "2026-11-27"
 * $loinc#LA21392-8 "+3 Active inflammation"
 * $loinc#LA21391-0 "+2 Active inflammation"
 * $loinc#LA21390-2 "+1 Active inflammation"
