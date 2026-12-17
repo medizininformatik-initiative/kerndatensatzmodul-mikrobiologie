@@ -140,6 +140,7 @@
   "title": "MII PR Mikrobio Allgemeine Kultur",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -203,6 +204,22 @@
         "short": "Beschreibt die Art der Auslösung einer Untersuchung im diagnostischen Zusammenhang; insbesondere kennzeichnet der Wert „reflex“ eine durch das Ergebnis einer vorangegangenen Untersuchung ausgelöste Folgediagnostik."
       },
       {
+        "id": "Observation.extension:bebruetung",
+        "path": "Observation.extension",
+        "sliceName": "bebruetung",
+        "short": "Bebruetungsdauer und -temperatur dieser Kultur. Bei 'No growth' die Dauer, nach der kein Wachstum festgestellt wurde.",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung"
+            ]
+          }
+        ]
+      },
+      {
         "id": "Observation.category",
         "path": "Observation.category",
         "min": 2
@@ -264,6 +281,11 @@
           "strength": "extensible",
           "valueSet": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-data-absent-reason"
         }
+      },
+      {
+        "id": "Observation.interpretation",
+        "path": "Observation.interpretation",
+        "comment": "Die Kultur braucht keine Interpretation: Wachstum oder kein Wachstum ist selbst das Ergebnis. Normalflora meldet die folgende Allgemeine Bestimmung (Issue #135)."
       },
       {
         "id": "Observation.method",

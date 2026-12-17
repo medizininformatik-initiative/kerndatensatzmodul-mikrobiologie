@@ -1,12 +1,13 @@
 // Negativer VRE-Nachweis, kulturell durchgefuehrt. Die Methode ist im LOINC-Code
 // enthalten (Organism specific culture); das Ergebnis ist trotzdem "Not detected" und
-// nicht "No growth", weil die Kultur schon im Code steht — siehe Ballotfrage 6 im Intro
-// des Profils.
+// nicht "No growth", weil die Kultur schon im Code steht.
 Instance: mii-exa-mikrobio-spezifische-kultur-vre-negativ
 InstanceOf: MII_PR_Mikrobio_Spezifische_Bestimmung
 Usage: #example
 Title: "MII EXA Mikrobio Spezifische Kultur VRE negativ"
 Description: "Negativer VRE-Nachweis mittels erregerspezifischer Kultur."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "spez-kultur-vre-neg-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

@@ -13,6 +13,8 @@ InstanceOf: MII_PR_Mikrobio_Ct_Wert
 Usage: #example
 Title: "MII EXA Mikrobio Ct Wert"
 Description: "Zyklusschwellenwert einer Echtzeit-PCR auf Influenza A H3."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-ct-wert)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "ct-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

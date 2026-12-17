@@ -1,45 +1,15 @@
-// TODO (2026-09-10): BEBRÜTUNGSDAUER UND -TEMPERATUR — an die europäische
-// Arbeitsgruppe zurückzuspiegeln. Gilt für beide Kulturprofile.
-//
-// Das Datenmodell schlägt im Blatt "Culture General" eine Komponente
-// "Incubation Duration" mit 80581-2 und valueQuantity vor und vermerkt selbst
-// den Widerspruch: 80581-2 ist ein Zeitstempel-INTERVALL (TmStpRange, verlangt
-// Start und Ende), keine Dauer — "New Loinc Concept needed?". Die Temperatur
-// kommt im Modell gar nicht vor.
-//
-// STAND 2026-09-10, nach Messung an R4 Core und am Biobank-Modul: FHIR sieht
-// dafür Specimen.processing vor, und die MII hat dort bereits alles Nötige.
-//
-//   Dauer       Specimen.processing.time[x] als Period. Eine eigene Duration
-//               gibt es dort nicht (Specimen.collection.duration meint die
-//               Entnahme). Start und Ende sind genau das, was das Datenmodell
-//               bei 80581-2 als "mandates for start/enddate" vermerkt — mit
-//               Period ist die Anforderung erfüllt und KEIN neuer LOINC-Code
-//               nötig.
-//   Temperatur  MII_EX_Biobank_Temperaturbedingungen, Context Specimen.processing,
-//               Wert als Range (low/high). Also genau das richtige Element und
-//               der richtige Datentyp für "35–37 °C".
-//
-// KORREKTUR einer früheren Annahme dieses Kommentars: Die Aussage, es gäbe
-// nichts zu übernehmen, war über hl7.fhir.uv.extensions.r4 5.2.0, R4 Core,
-// hl7.fhir.eu.laboratory 2.0.0 und laborbefund rc4 gemessen — das Biobank-Modul
-// war nicht darunter, weil es damals noch keine Dependency war. Eine Extension
-// auf Observation.method zu definieren, wäre danach eine Neuerfindung neben
-// einer vorhandenen Lösung gewesen.
-//
-// OFFEN bleibt die Implementierbarkeit, nicht die Modellierung: Wenn Labore
-// keine Specimen-Ressource erzeugen (Ballotfrage 1), ist Specimen.processing
-// unerreichbar, und dann bleibt nur eine Extension auf Observation.method.
-// Deshalb steht die Frage als Ballotfrage 3 im Leitfaden und wird der
-// europäischen Gruppe gespiegelt.
-//
-// Bis zur Antwort wird die Bebrütung nicht abgebildet.
+// BEBRUETUNG (Issue #136, entschieden 2026-12-16): Dauer und Temperatur stehen
+// optional in extension[bebruetung] an dieser Observation, nicht in
+// Specimen.processing. Aus einer Probe werden oft mehrere Kulturen angelegt, und
+// nur an der Observation bleibt erkennbar, welche Bebruetung zu welchem
+// Ergebnis gehoert. Begruendung bei MII_EX_Mikrobio_Bebruetung.
 Profile: MII_PR_Mikrobio_Allgemeine_Kultur
 Parent: MII_PR_Labor_Laboruntersuchung
 Id: mii-pr-mikrobio-allgemeine-kultur
 Title: "MII PR Mikrobio Allgemeine Kultur"
 Description: "Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichteten mikrobiologischen Kultur, die prüft, ob in der Probe irgendein Mikroorganismus wächst, ohne die Analyse auf einen vordefinierten Erreger zu beschränken."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-16"
 * ^purpose = "Dieses Profil beschreibt die allgemeine Kulturdiagnostik ohne vordefiniertes Ziel." 
 * obeys allgemeine-kultur-method-with-neutral-code
 * code from MII_VS_Mikrobio_Allgemeine_Kultur_Tests_LOINC (extensible)
@@ -48,6 +18,9 @@ Description: "Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichte
 * valueCodeableConcept
 * valueCodeableConcept from MII_VS_Mikrobio_Kultur_Ergebnis_SNOMED (required)
 * method from MII_VS_Mikrobio_Allgemeine_Kultur_Methode_SNOMED (extensible)
+* interpretation ^comment = "Die Kultur braucht keine Interpretation: Wachstum oder kein Wachstum ist selbst das Ergebnis. Normalflora meldet die folgende Allgemeine Bestimmung (Issue #135)."
+* extension contains MII_EX_Mikrobio_Bebruetung named bebruetung 0..1
+* extension[bebruetung] ^short = "Bebruetungsdauer und -temperatur dieser Kultur. Bei 'No growth' die Dauer, nach der kein Wachstum festgestellt wurde."
 
 // Die Pflicht haengt am Code, der sie ausloest, nicht am Element: Bei 11475-1
 // nennt der Code das Verfahren selbst, die Methode fuegt nichts hinzu, und ein

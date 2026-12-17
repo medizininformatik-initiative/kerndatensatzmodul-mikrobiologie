@@ -10,7 +10,6 @@ Description: "Mikrobiologischer Befundbericht zur Zusammenfassung und Kontextual
 * insert CRMIArtifactTopic(0, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C16851)
 * insert CRMIArtifactTopic(+, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C217438)
 * ^purpose = "Dieses Profil beschreibt den mikrobiologischen DiagnosticReport."
-* basedOn ..1
 // Der Parent slict DiagnosticReport.category selbst (Slice `v2-lab`,
 // kerndatensatzmodul-labor#66) und legt seine Pflicht-Codings dort ab. Dieses
 // Profil ergaenzt zwei EIGENSTAENDIGE Kategorien daneben — Mikrobiologie und,

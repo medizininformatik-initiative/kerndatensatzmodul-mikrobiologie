@@ -7,7 +7,7 @@ Usage: #definition
 * url = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/CapabilityStatement/metadata"
 * status = #active
 * experimental = false
-* date = "2027-04-02"
+* date = "2026-12-16"
 * implementationGuide = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide|2027.0.0-alpha.5"
 * name = "MII_CPS_Mikrobio_Metadata"
 * title = "MII CPS Mikrobio Metadata"
@@ -111,8 +111,12 @@ Usage: #definition
 * rest.resource.searchParam[+].name = "value-quantity"
 * rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-value-quantity"
 * rest.resource.searchParam[=].type = #quantity
-* rest.resource.searchParam[+].name = "titer"
-* rest.resource.searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-titer"
+// Titer (Issue #129, 2026-12-16): Der Nenner eines Ratio-Werts wird ueber den
+// Suchparameter aus dem Modul Meta gesucht, den auch das Labor-CapabilityStatement
+// fuehrt. Der fruehere modulspezifische Parameter titer hatte dieselbe Expression
+// und entfaellt.
+* rest.resource.searchParam[+].name = "value-ratio-denominator"
+* rest.resource.searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator"
 * rest.resource.searchParam[=].type = #quantity
 * rest.resource[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].extension.valueCode = #SHALL

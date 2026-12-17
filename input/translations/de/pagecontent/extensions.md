@@ -2,7 +2,7 @@
 <!-- Deutsche Übersetzung von input/pagecontent/extensions.md (aufgeteilt aus
      der früheren Kombi-Seite profiles-and-extensions.md). -->
 
-Das Modul definiert **eine** eigene Extension nach der MII-Namenskonvention
+Das Modul definiert **drei** eigene Extensions nach der MII-Namenskonvention
 `MII_EX_<Modul>_<Name>` und führt **eine** HL7-Cross-Version-Extension mit, die
 es bisher nicht aus einem Paket beziehen kann. Die Profile, die sie verwenden,
 stehen auf der Seite [Profile](profiles.html).
@@ -23,6 +23,29 @@ Norm. [Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html
 verlangt sie je Bewertung genau einmal (`1..1 MS`). Die Begründung steht unter
 [Interpretation](interpretation.html), einschließlich des offenen Punktes, dass
 die *Version* der Norm bisher nicht ausdrückbar ist.
+
+### MII EX Mikrobio Färbung
+
+[mii-ex-mikrobio-faerbung](StructureDefinition-mii-ex-mikrobio-faerbung.html)
+gibt die Färbung einer mikroskopischen Untersuchung an, codiert wie bei der HL7
+EU Lab Semantic Workgroup. Ihr Kontext ist die Observation, nicht
+`Specimen.processing`: Eine Probe wird oft mehrfach gefärbt, ohne Unterproben,
+und nur die Observation zeigt, welche Färbung zu welchem Befund gehört.
+[Allgemeine Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.html)
+und [Spezifische Mikroskopie](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html)
+verwenden sie.
+
+### MII EX Mikrobio Bebrütung
+
+[mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
+gibt an, wie lange und bei welcher Temperatur eine Kultur bebrütet wurde:
+`dauer` als `Duration`, `temperatur` als `Range` in °C, beide optional. Sie
+steht aus demselben Grund wie die Färbung an der Observation: Aus einer Probe
+werden oft mehrere Kulturen unter verschiedenen Bedingungen angelegt. Bei einem
+negativen Ergebnis sagt die Dauer, nach welcher Zeit nichts gewachsen ist.
+[Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)
+und [Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html)
+verwenden sie, letztere bei einer gezielten Kultur.
 
 ### R5: Triggering observation(s)
 

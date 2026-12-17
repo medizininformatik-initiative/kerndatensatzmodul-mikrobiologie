@@ -3,6 +3,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Mikroskopie
 Usage: #example
 Title: "MII EXA Mikrobio Allgemeine Mikroskopie"
 Description: "Mikroskopischer Befund als morphologische Gruppe: grampositive Kokken in Haufen."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "mikroskopie-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

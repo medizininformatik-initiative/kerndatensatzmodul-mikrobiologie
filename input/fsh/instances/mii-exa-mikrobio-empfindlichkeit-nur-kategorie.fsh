@@ -14,6 +14,8 @@ InstanceOf: MII_PR_Mikrobio_Empfindlichkeit
 Usage: #example
 Title: "MII EXA Mikrobio Empfindlichkeit nur Kategorie"
 Description: "Phänotypische Empfindlichkeitstestung, bei der nur die Kategorie berichtet wird und kein Messwert vorliegt; die Norm steht an derselben Stelle wie die Kategorie."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "empf-nur-kategorie-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)

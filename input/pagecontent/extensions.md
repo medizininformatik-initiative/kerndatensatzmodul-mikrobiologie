@@ -3,7 +3,7 @@
      menu structure (one page per artifact type).
      German mirror: input/translations/de/pagecontent/extensions.md. -->
 
-The module defines **one** extension of its own, following the MII naming
+The module defines **three** extensions of its own, following the MII naming
 convention `MII_EX_<Module>_<Name>`, and vendors **one** HL7 cross-version
 extension it cannot yet obtain from a package. The profiles that use them are on
 the [Profiles](profiles.html) page.
@@ -23,6 +23,29 @@ each with its own norm. [Susceptibility](StructureDefinition-mii-pr-mikrobio-emp
 requires it once per interpretation (`1..1 MS`). The reasoning is set out under
 [Interpretation](interpretation.html), including the open point that the norm's
 *version* is not yet expressible.
+
+### MII EX Mikrobio Färbung
+
+[mii-ex-mikrobio-faerbung](StructureDefinition-mii-ex-mikrobio-faerbung.html)
+gives the stain used for a microscopic examination, coded like the HL7 EU Lab
+Semantic Workgroup codes it. Its context is the Observation, not
+`Specimen.processing`: one specimen is often stained several times without
+sub-specimens, and only the Observation shows which stain belongs to which
+finding. [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html)
+and [Specific microscopy](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html)
+use it.
+
+### MII EX Mikrobio Bebrütung
+
+[mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
+gives how long and at which temperature a culture was incubated: `dauer` as a
+`Duration`, `temperatur` as a `Range` in °C, both optional. It sits on the
+Observation for the same reason as the stain: one specimen is often cultured
+several times under different conditions. With a negative result the duration
+states after how long nothing grew.
+[General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)
+and [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html)
+use it, the latter for a targeted culture.
 
 ### R5: Triggering observation(s)
 

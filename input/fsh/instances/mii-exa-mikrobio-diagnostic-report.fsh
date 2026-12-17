@@ -33,6 +33,8 @@ InstanceOf: MII_PR_Mikrobio_Diagnostic_Report
 Usage: #example
 Title: "MII EXA Mikrobio Diagnostic Report"
 Description: "Mikrobiologischer Befundbericht, der die zugehörigen Untersuchungen zusammenfasst."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report)
 * identifier[befund].type.coding[fillerV2] = $v2-0203#FILL "Filler Identifier"
 * identifier[befund].system = "https://example.org/fhir/sid/test-befund"
 * identifier[befund].value = "mikrobio-dr-1"

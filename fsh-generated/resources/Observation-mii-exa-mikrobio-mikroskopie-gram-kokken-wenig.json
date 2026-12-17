@@ -2,8 +2,15 @@
   "resourceType": "Observation",
   "id": "mii-exa-mikrobio-mikroskopie-gram-kokken-wenig",
   "meta": {
+    "security": [
+      {
+        "code": "HTEST",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+        "display": "test health data"
+      }
+    ],
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie"
+      "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie|2027.0.0-ballot2"
     ]
   },
   "identifier": [
@@ -34,7 +41,7 @@
         {
           "code": "26436-6",
           "system": "http://loinc.org",
-          "version": "2.82",
+          "version": "2.83",
           "display": "Laboratory studies (set)"
         }
       ]
@@ -98,7 +105,7 @@
       {
         "code": "664-3",
         "system": "http://loinc.org",
-        "version": "2.82",
+        "version": "2.83",
         "display": "Microscopic observation [Identifier] in Specimen by Gram stain"
       }
     ]

@@ -3,18 +3,18 @@ Titer beschreibt eine semiquantitative Messung aus seriellen Verdünnungsreihen,
 
 ### Suche
 
-Der Wert ist ein `Ratio` mit fest auf `1` gesetztem Zähler; die Verdünnungsstufe steht im Nenner. Der Basis-Suchparameter `value-quantity` greift hier nicht — seine Definition lautet `(Observation.value as Quantity) | (Observation.value as SampledData)` und schließt `Ratio` nicht ein. Für die Suche steht daher der modulspezifische Suchparameter `titer` zur Verfügung:
+Der Wert ist ein `Ratio` mit fest auf `1` gesetztem Zähler; die Verdünnungsstufe steht im Nenner. `value-quantity` erfasst `Ratio` nicht; das leistet der Suchparameter `value-ratio-denominator` aus dem MII-Modul Meta, den auch das Labormodul führt:
 
 | | |
 |---|---|
-| Canonical | `https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-titer` |
+| Canonical | `https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator` |
 | Typ | `quantity` |
 | Ausdruck | `Observation.value.ofType(Ratio).denominator` |
 
 Da der Zähler fest `1` ist, entspricht ein größerer Nenner einem höheren Titer:
 
 ```
-GET Observation?code=http://loinc.org|22497-2&titer=gt160
+GET Observation?code=http://loinc.org|22497-2&value-ratio-denominator=gt160
 ```
 
 liefert alle Befunde mit einem Titer oberhalb von 1:160.

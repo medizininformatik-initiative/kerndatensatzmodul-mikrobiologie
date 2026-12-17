@@ -3,6 +3,8 @@ InstanceOf: MII_PR_Mikrobio_Allgemeine_Kultur
 Usage: #example
 Title: "MII EXA Mikrobio Allgemeine Kultur"
 Description: "Ungerichtete kulturelle Anzucht mit Wachstumsnachweis, aerobe Kultur."
+* insert TestDataLabel
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "allg-kultur-1"
 * identifier[analyseBefundCode].assigner = Reference(mii-exa-mikrobio-labor)
