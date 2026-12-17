@@ -39,7 +39,8 @@ use it.
 
 [mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
 gives how long and at which temperature a culture was incubated: `dauer` as a
-`Duration`, `temperatur` as a `Range` in °C, both optional. It sits on the
+`Duration`, `temperatur` as a `Range` in °C, both optional. A single set
+temperature goes into `low` and `high` alike, e.g. 36 °C as 36–36 °C. It sits on the
 Observation for the same reason as the stain: one specimen is often cultured
 several times under different conditions. With a negative result the duration
 states after how long nothing grew.

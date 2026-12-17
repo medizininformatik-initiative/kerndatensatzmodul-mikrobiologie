@@ -39,7 +39,8 @@ verwenden sie.
 
 [mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
 gibt an, wie lange und bei welcher Temperatur eine Kultur bebrütet wurde:
-`dauer` als `Duration`, `temperatur` als `Range` in °C, beide optional. Sie
+`dauer` als `Duration`, `temperatur` als `Range` in °C, beide optional. Ein
+einzelner Sollwert steht in `low` und `high` gleich, z. B. 36 °C als 36–36 °C. Sie
 steht aus demselben Grund wie die Färbung an der Observation: Aus einer Probe
 werden oft mehrere Kulturen unter verschiedenen Bedingungen angelegt. Bei einem
 negativen Ergebnis sagt die Dauer, nach welcher Zeit nichts gewachsen ist.
