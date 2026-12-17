@@ -329,18 +329,9 @@ dependencies:
   # "A definition could not be found for Canonical URL
   # http://hl7.org/fhir/uv/xver/ValueSet/R5-observation-..."; with it, 0.
   hl7.fhir.uv.xver-r5.r4: 0.1.0
-  # International Patient Summary, current 2.0.1. GATE-A DECISION 2026-09-02.
-  #
-  # This pin used to be a dilemma and no longer is. The old parent
-  # (…kerndatensatz.laborbefund@2026.0.3) bound
-  # results-laboratory-observations-uv-ips, which ships in IPS 1.1.0 only — 2.0.x
-  # renamed it to results-laboratory-PATHOLOGY-observations-uv-ips. Measured:
-  # no pin -> 120 broken links, 2.0.0 -> 120, 2.0.1 -> 120, 1.1.0 -> 0. Pinning
-  # 1.1.0 rendered cleanly but froze an obsolete IPS to hide an upstream defect.
-  #
-  # The parent bump above resolves it: the new module binds the name current IPS
-  # actually ships, so 2.0.1 and a clean render are no longer in conflict.
-  hl7.fhir.uv.ips: 2.0.1
+  # IPS steht seit 2026-12-17 nicht mehr hier: laborbefund 2027.0.0 bringt
+  # hl7.fhir.uv.ips 2.0.1 selbst mit, und dieses Modul nutzt IPS nicht direkt.
+  # Ohne den Pin erzeugt SUSHI dieselbe Ausgabe (gemessen 2026-12-17).
   # Ausdrueckliche Pins statt transitiver Aufloesung, gleiche Versionen wie im
   # Basismodul Labor. Ohne sie lagen beide Pakete DOPPELT im Baum (extensions.r4
   # 5.2.0 und 5.3.0, THO 6.2.0 und 7.3.0), was der Publisher als "multiple
