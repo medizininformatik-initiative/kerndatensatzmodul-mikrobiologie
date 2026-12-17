@@ -1,4 +1,4 @@
-# mii-sp-mikrobio-interpretation - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# mii-sp-mikrobio-interpretation - MII Implementation Guide Microbiology v2027.0.0
 
 ## SearchParameter: mii-sp-mikrobio-interpretation 
 
@@ -11,7 +11,7 @@
   "resourceType" : "SearchParameter",
   "id" : "mii-sp-mikrobio-interpretation",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-norm-kategorie",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Mikrobio_NormKategorie",
   "status" : "active",
   "experimental" : false,

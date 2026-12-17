@@ -1,4 +1,4 @@
-# MII EXA Mikrobio Resistenzkategorie VRE positiv - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EXA Mikrobio Resistenzkategorie VRE positiv - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Observation: MII EXA Mikrobio Resistenzkategorie VRE positiv
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md) version: 2027.0.0-ballot2
+Profil: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -44,7 +44,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-resistenzkategorie-vre-positiv",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status|2027.0.0-ballot2"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

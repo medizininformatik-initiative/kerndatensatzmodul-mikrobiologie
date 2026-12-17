@@ -1,4 +1,4 @@
-# FHIR Profiles - Modelling Notes - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# FHIR Profiles - Modelling Notes - MII Implementation Guide Microbiology v2027.0.0
 
 ## FHIR Profiles - Modelling Notes
 

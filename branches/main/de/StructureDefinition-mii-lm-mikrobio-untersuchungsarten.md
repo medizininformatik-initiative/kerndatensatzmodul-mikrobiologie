@@ -1,4 +1,4 @@
-# MII LM Mikrobio Untersuchungsarten - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII LM Mikrobio Untersuchungsarten - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logisches Modell: MII LM Mikrobio Untersuchungsarten 
 
@@ -50,7 +50,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
     "valueCode" : "can-be-target"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchungsarten",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Untersuchungsarten",
   "title" : "MII LM Mikrobio Untersuchungsarten",
   "status" : "active",

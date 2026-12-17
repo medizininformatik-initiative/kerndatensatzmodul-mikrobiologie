@@ -1,4 +1,4 @@
-# MII EX Mikrobio Bebrütung - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EX Mikrobio Bebrütung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Extension: MII EX Mikrobio Bebrütung 
 
@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-b
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mikrobio-bebruetung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Mikrobio_Bebruetung",
   "title" : "MII EX Mikrobio Bebrütung",
   "status" : "active",

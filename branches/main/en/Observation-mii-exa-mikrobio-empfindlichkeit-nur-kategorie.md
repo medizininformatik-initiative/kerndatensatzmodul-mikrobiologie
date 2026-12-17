@@ -1,4 +1,4 @@
-# MII EXA Mikrobio Empfindlichkeit nur Kategorie - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EXA Mikrobio Empfindlichkeit nur Kategorie - MII Implementation Guide Microbiology v2027.0.0
 
 ## Example Observation: MII EXA Mikrobio Empfindlichkeit nur Kategorie
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Mikrobio Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md) version: 2027.0.0-ballot2
+Profile: [MII PR Mikrobio Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -39,7 +39,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-empfindlichkeit-nur-kategorie",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit|2027.0.0-ballot2"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

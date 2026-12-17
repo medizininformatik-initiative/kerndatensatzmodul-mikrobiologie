@@ -1,4 +1,4 @@
-# MII VS Labor Laborergebnis Semiquantitativ - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Labor Laborergebnis Semiquantitativ - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Labor Laborergebnis Semiquantitativ 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-labor-laborergebnis-semiquantitativ",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-labor-laborergebnis-semiquantitativ",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Labor_Laborergebnis_Semiquantitativ",
   "title" : "MII VS Labor Laborergebnis Semiquantitativ",
   "status" : "active",

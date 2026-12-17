@@ -1,4 +1,4 @@
-# MII EXA Mikrobio Spezifische Kultur VRE negativ - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EXA Mikrobio Spezifische Kultur VRE negativ - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Observation: MII EXA Mikrobio Spezifische Kultur VRE negativ
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) version: 2027.0.0-ballot2
+Profil: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -26,7 +26,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
-**value**: Not detected (qualifier value)
+**value**: Not detected
 
 **method**: Organism specific culture
 
@@ -41,7 +41,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-spezifische-kultur-vre-negativ",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung|2027.0.0-ballot2"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",
@@ -101,7 +101,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "260415000",
-      "display" : "Not detected (qualifier value)"
+      "display" : "Not detected"
     }]
   },
   "method" : {

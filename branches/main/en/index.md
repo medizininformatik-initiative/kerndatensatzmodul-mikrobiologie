@@ -1,4 +1,4 @@
-# Home - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Home - MII Implementation Guide Microbiology v2027.0.0
 
 ## Home
 
@@ -41,8 +41,8 @@ Components of Observations were moved into separate profiles in this version.
 
 | | |
 | :--- | :--- |
-| Date | not yet published |
-| Version | 2027.0.0-ballot2 (CalVer`YYYY.n.n`) |
+| Date | 2026-12-17 |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 

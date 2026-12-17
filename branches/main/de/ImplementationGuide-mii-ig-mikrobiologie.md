@@ -1,4 +1,4 @@
-# MII ImplementationGuide Ressource - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII ImplementationGuide Ressource - MII Implementation Guide Microbiology v2027.0.0
 
 ## MII ImplementationGuide Ressource
 
@@ -94,13 +94,13 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
 * Parameter: default-valueset-version
   * Value: [DataAbsentReason v4.0.1](http://hl7.org/fhir/R4/valueset-data-absent-reason.html)
 * Parameter: system-version
-  * Value: [MII CS Mikrobio MRGN Ergebnis v2027.0.0-ballot2](CodeSystem-mii-cs-mikrobio-mrgn-ergebnis.md)
+  * Value: [MII CS Mikrobio MRGN Ergebnis v2027.0.0](CodeSystem-mii-cs-mikrobio-mrgn-ergebnis.md)
 * Parameter: system-version
-  * Value: [MII CS Mikrobio Resistenzkategorie v2027.0.0-ballot2](CodeSystem-mii-cs-mikrobio-resistenzkategorie.md)
+  * Value: [MII CS Mikrobio Resistenzkategorie v2027.0.0](CodeSystem-mii-cs-mikrobio-resistenzkategorie.md)
 * Parameter: default-valueset-version
-  * Value: [MII VS Mikrobio Detected Not Detected Equivocal [SNOMED] v2027.0.0-ballot2](ValueSet-mii-vs-mikrobio-detected-not-detected-equivocal-snomed.md)
+  * Value: [MII VS Mikrobio Detected Not Detected Equivocal [SNOMED] v2027.0.0](ValueSet-mii-vs-mikrobio-detected-not-detected-equivocal-snomed.md)
 * Parameter: system-version
-  * Value: [MII CS Mikrobio Susceptibility Norm v2027.0.0-ballot2](CodeSystem-mii-cs-mikrobio-susceptibility-norm.md)
+  * Value: [MII CS Mikrobio Susceptibility Norm v2027.0.0](CodeSystem-mii-cs-mikrobio-susceptibility-norm.md)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1)
 * Parameter: default-canonical-version
@@ -234,11 +234,11 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   "language" : "en",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-14"
+    "valueDate" : "2026-12-17"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-lastReviewDate",
-    "valueDate" : "2026-09-14"
+    "valueDate" : "2026-12-17"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -265,7 +265,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot2"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -383,7 +383,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Mikrobiologie",
   "title" : "MII Implementation Guide Microbiology",
   "_title" : {
@@ -401,7 +401,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -505,7 +505,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "value",
-        "valueString" : "ballot"
+        "valueString" : "release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },

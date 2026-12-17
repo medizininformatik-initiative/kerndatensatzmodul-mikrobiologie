@@ -1,4 +1,4 @@
-# MII VS Mikrobio Resistenzmechanismen Determinanten [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Resistenzmechanismen Determinanten [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Resistenzmechanismen Determinanten [LOINC] 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-resistenzmechanismen-determinanten-loinc",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-resistenzmechanismen-determinanten-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Resistenzmechanismen_Determinanten_LOINC",
   "title" : "MII VS Mikrobio Resistenzmechanismen Determinanten [LOINC]",
   "status" : "active",

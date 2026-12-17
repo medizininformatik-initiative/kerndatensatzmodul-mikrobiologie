@@ -1,4 +1,4 @@
-# MII PR Mikrobio Resistenzkategorie Status - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Resistenzkategorie Status - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Resistenzkategorie Status 
 
@@ -221,7 +221,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-r
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Resistenzkategorie_Status",
   "title" : "MII PR Mikrobio Resistenzkategorie Status",
   "status" : "active",

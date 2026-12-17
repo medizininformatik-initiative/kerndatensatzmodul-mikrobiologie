@@ -1,4 +1,4 @@
-# MII PR Mikrobio Allgemeine Mikroskopie - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Allgemeine Mikroskopie - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Allgemeine Mikroskopie 
 
@@ -178,7 +178,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Allgemeine_Mikroskopie",
   "title" : "MII PR Mikrobio Allgemeine Mikroskopie",
   "status" : "active",

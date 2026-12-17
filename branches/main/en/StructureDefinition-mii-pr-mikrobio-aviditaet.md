@@ -1,4 +1,4 @@
-# MII PR Mikrobio Aviditaet - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Aviditaet - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Aviditaet 
 
@@ -162,7 +162,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-aviditaet",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Aviditaet",
   "title" : "MII PR Mikrobio Aviditaet",
   "status" : "active",

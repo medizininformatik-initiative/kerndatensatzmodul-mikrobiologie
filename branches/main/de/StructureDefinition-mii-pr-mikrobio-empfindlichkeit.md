@@ -1,4 +1,4 @@
-# MII PR Mikrobio Empfindlichkeit - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Empfindlichkeit - MII Implementation Guide Microbiology v2027.0.0
 
 ## Ressourcenprofil: MII PR Mikrobio Empfindlichkeit 
 
@@ -226,7 +226,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Empfindlichkeit",
   "title" : "MII PR Mikrobio Empfindlichkeit",
   "status" : "active",

@@ -1,4 +1,4 @@
-# MII VS Mikrobio Voraussichtliche Empfindlichkeit - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Voraussichtliche Empfindlichkeit - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Voraussichtliche Empfindlichkeit 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-voraussichtliche-empfindlichkeit",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-voraussichtliche-empfindlichkeit",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Voraussichtliche_Empfindlichkeit",
   "title" : "MII VS Mikrobio Voraussichtliche Empfindlichkeit",
   "status" : "active",

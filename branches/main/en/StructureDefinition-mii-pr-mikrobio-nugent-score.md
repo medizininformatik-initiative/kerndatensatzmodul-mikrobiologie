@@ -1,4 +1,4 @@
-# MII PR Mikrobio Nugent Score - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Nugent Score - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Nugent Score 
 
@@ -162,7 +162,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-n
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Nugent_Score",
   "title" : "MII PR Mikrobio Nugent Score",
   "status" : "active",

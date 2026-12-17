@@ -1,4 +1,4 @@
-# MII VS Mikrobio Detected Not Detected [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Detected Not Detected [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Detected Not Detected [SNOMED] 
 
@@ -26,7 +26,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-detected-not-detected-snomed",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-detected-not-detected-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Detected_Not_Detected_SNOMED",
   "title" : "MII VS Mikrobio Detected Not Detected [SNOMED]",
   "status" : "active",
@@ -67,11 +67,11 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "260373001",
-        "display" : "Detected (qualifier value)"
+        "display" : "Detected"
       },
       {
         "code" : "260415000",
-        "display" : "Not detected (qualifier value)"
+        "display" : "Not detected"
       }]
     }]
   }

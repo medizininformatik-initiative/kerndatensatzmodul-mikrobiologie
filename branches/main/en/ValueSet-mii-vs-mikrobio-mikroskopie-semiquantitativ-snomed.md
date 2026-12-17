@@ -1,4 +1,4 @@
-# MII VS Mikrobio Mikroskopie Semiquantitativ [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Mikroskopie Semiquantitativ [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Mikroskopie Semiquantitativ [SNOMED] 
 
@@ -27,7 +27,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Mikroskopie_Semiquantitativ_SNOMED",
   "title" : "MII VS Mikrobio Mikroskopie Semiquantitativ [SNOMED]",
   "status" : "active",

@@ -1,4 +1,4 @@
-# MII VS Mikrobio Allgemeine Kultur Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Allgemeine Kultur Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Allgemeine Kultur Methode [SNOMED] 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-allgemeine-kultur-methode-snomed",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-kultur-methode-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Allgemeine_Kultur_Methode_SNOMED",
   "title" : "MII VS Mikrobio Allgemeine Kultur Methode [SNOMED]",
   "status" : "active",

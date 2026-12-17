@@ -1,4 +1,4 @@
-# MII VS Mikrobio Resistenzkategorie Status Ergebnis - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Resistenzkategorie Status Ergebnis - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Resistenzkategorie Status Ergebnis 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-resistenzkategorie-status-ergebnis",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-resistenzkategorie-status-ergebnis",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Resistenzkategorie_Status_Ergebnis",
   "title" : "MII VS Mikrobio Resistenzkategorie Status Ergebnis",
   "status" : "active",

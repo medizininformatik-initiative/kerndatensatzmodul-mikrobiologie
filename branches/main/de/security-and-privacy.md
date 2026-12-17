@@ -1,4 +1,4 @@
-# Sicherheit und Datenschutz - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Sicherheit und Datenschutz - MII Implementation Guide Microbiology v2027.0.0
 
 ## Sicherheit und Datenschutz
 

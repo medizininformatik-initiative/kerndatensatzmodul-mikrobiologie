@@ -1,4 +1,4 @@
-# MII VS Mikrobio Data Absent Reason - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Data Absent Reason - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Data Absent Reason 
 
@@ -43,7 +43,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-data-absent-reason",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-data-absent-reason",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Data_Absent_Reason",
   "title" : "MII VS Mikrobio Data Absent Reason",
   "status" : "active",
@@ -87,7 +87,7 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "82334004",
-        "display" : "Indeterminate (qualifier value)"
+        "display" : "Indeterminate"
       }]
     }]
   }

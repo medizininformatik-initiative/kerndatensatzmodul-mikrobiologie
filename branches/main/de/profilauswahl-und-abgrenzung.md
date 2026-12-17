@@ -1,4 +1,4 @@
-# Profilauswahl und Abgrenzung - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Profilauswahl und Abgrenzung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Profilauswahl und Abgrenzung
 

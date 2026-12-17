@@ -1,4 +1,4 @@
-# MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) 
 
@@ -188,7 +188,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Allgemeine_Bestimmung",
   "title" : "MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)",
   "status" : "active",

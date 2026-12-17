@@ -1,4 +1,4 @@
-# MII VS Mikrobio Nachweis Menge [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Nachweis Menge [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Nachweis Menge [SNOMED] 
 
@@ -26,7 +26,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-nachweis-menge-snomed",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-nachweis-menge-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Nachweis_Menge_SNOMED",
   "title" : "MII VS Mikrobio Nachweis Menge [SNOMED]",
   "status" : "active",

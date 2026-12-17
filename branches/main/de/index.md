@@ -1,4 +1,4 @@
-# Startseite - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Startseite - MII Implementation Guide Microbiology v2027.0.0
 
 ## Startseite
 
@@ -47,8 +47,8 @@ Komponenten aus Observationen wurden in dieser Version fachlich in separate Prof
 
 | | |
 | :--- | :--- |
-| Datum | noch nicht veröffentlicht |
-| Version | 2027.0.0-ballot2 (CalVer`JJJJ.n.n`) |
+| Datum | 2026-12-17 |
+| Version | 2027.0.0 (CalVer`JJJJ.n.n`) |
 | Status | active |
 | Realm | DE |
 

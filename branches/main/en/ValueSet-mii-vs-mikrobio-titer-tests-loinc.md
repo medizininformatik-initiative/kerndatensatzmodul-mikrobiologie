@@ -1,4 +1,4 @@
-# MII VS Mikrobio Titer Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Titer Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Titer Tests [LOINC] 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-titer-tests-loinc",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-titer-tests-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Titer_Tests_LOINC",
   "title" : "MII VS Mikrobio Titer Tests [LOINC]",
   "status" : "active",

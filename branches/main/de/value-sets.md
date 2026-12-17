@@ -1,4 +1,4 @@
-# ValueSets - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# ValueSets - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSets
 

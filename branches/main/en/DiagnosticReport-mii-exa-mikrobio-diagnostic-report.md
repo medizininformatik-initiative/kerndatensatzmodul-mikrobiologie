@@ -1,4 +1,4 @@
-# MII EXA Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EXA Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0
 
 ## Example DiagnosticReport: MII EXA Mikrobio Diagnostic Report
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md) version: 2027.0.0-ballot2
+Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -37,7 +37,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-mikrobio-diagnostic-report",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report|2027.0.0-ballot2"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

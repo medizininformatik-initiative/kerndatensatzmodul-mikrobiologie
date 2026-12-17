@@ -1,4 +1,4 @@
-# MII PR Mikrobio Spezifische Bestimmung - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Spezifische Bestimmung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Spezifische Bestimmung 
 
@@ -180,7 +180,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Spezifische_Bestimmung",
   "title" : "MII PR Mikrobio Spezifische Bestimmung",
   "status" : "active",

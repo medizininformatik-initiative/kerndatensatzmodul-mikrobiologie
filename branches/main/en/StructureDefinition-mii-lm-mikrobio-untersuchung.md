@@ -1,4 +1,4 @@
-# MII LM Mikrobio Untersuchung - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII LM Mikrobio Untersuchung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logical Model: MII LM Mikrobio Untersuchung ( Abstract ) 
 
@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
     "valueCode" : "can-be-target"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Untersuchung",
   "title" : "MII LM Mikrobio Untersuchung",
   "status" : "active",

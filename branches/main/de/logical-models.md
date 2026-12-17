@@ -1,4 +1,4 @@
-# Logische Modelle - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Logische Modelle - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logische Modelle
 

@@ -1,4 +1,4 @@
-# Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0
 
 ## Profile Selection and Delimitation
 

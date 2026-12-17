@@ -1,4 +1,4 @@
-# MII CS Mikrobio Susceptibility Norm - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII CS Mikrobio Susceptibility Norm - MII Implementation Guide Microbiology v2027.0.0
 
 ## CodeSystem: MII CS Mikrobio Susceptibility Norm 
 
@@ -19,12 +19,12 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-mikrobio-susceptibility-norm",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/CodeSystem/mii-cs-mikrobio-susceptibility-norm",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Mikrobio_Susceptibility_NORM",
   "title" : "MII CS Mikrobio Susceptibility Norm",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T15:21:14+00:00",
+  "date" : "2026-12-17T16:12:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

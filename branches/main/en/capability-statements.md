@@ -1,4 +1,4 @@
-# Capability Statements - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Capability Statements - MII Implementation Guide Microbiology v2027.0.0
 
 ## Capability Statements
 

@@ -1,4 +1,4 @@
-# MII PR Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0
 
 ## Ressourcenprofil: MII PR Mikrobio Diagnostic Report 
 
@@ -241,7 +241,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Diagnostic_Report",
   "title" : "MII PR Mikrobio Diagnostic Report",
   "status" : "active",

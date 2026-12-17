@@ -1,4 +1,4 @@
-# MII VS Mikrobio Susceptibility - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII VS Mikrobio Susceptibility - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Susceptibility 
 
@@ -25,7 +25,7 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-susceptibility",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-susceptibility",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Susceptibility",
   "title" : "MII VS Mikrobio Susceptibility",
   "status" : "active",

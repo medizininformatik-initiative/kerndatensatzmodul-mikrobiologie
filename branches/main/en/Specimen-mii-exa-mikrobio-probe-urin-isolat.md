@@ -1,4 +1,4 @@
-# MII EXA Mikrobio Probe Urin Isolat - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EXA Mikrobio Probe Urin Isolat - MII Implementation Guide Microbiology v2027.0.0
 
 ## Example Specimen: MII EXA Mikrobio Probe Urin Isolat
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Mikrobio Probe](StructureDefinition-mii-pr-mikrobio-probe.md) version: 2027.0.0-ballot2
+Profile: [MII PR Mikrobio Probe](StructureDefinition-mii-pr-mikrobio-probe.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -38,7 +38,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "Specimen",
   "id" : "mii-exa-mikrobio-probe-urin-isolat",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe|2027.0.0-ballot2"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

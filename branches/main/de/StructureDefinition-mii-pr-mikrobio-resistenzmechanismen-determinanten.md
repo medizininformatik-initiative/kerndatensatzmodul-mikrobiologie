@@ -1,4 +1,4 @@
-# MII PR Mikrobio Resistenzmechanismen Determinanten - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII PR Mikrobio Resistenzmechanismen Determinanten - MII Implementation Guide Microbiology v2027.0.0
 
 ## Ressourcenprofil: MII PR Mikrobio Resistenzmechanismen Determinanten 
 
@@ -208,7 +208,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Resistenzmechanismen_Determinanten",
   "title" : "MII PR Mikrobio Resistenzmechanismen Determinanten",
   "status" : "active",

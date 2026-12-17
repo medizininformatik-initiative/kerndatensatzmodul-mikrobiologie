@@ -1,4 +1,4 @@
-# MII EXA Mikrobio Labor - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EXA Mikrobio Labor - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Organization: MII EXA Mikrobio Labor
 

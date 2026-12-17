@@ -1,4 +1,4 @@
-# Code Systems - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Code Systems - MII Implementation Guide Microbiology v2027.0.0
 
 ## Code Systems
 

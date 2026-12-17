@@ -1,8 +1,8 @@
-# Extensions - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# Extensions - MII Implementation Guide Microbiology v2027.0.0
 
 ## Extensions
 
-The module defines **three** extensions of its own, following the MII naming convention `MII_EX_<Module>_<Name>`, and vendors **one** HL7 cross-version extension it cannot yet obtain from a package. The profiles that use them are on the [Profiles](profiles.md) page.
+The module defines **three** extensions of its own, following the MII naming convention `MII_EX_<Module>_<Name>`, and uses **one** HL7 cross-version extension. The profiles that use them are on the [Profiles](profiles.md) page.
 
 ### MII EX Mikrobio Empfindlichkeit Norm
 

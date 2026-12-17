@@ -1,4 +1,4 @@
-# MII EX Mikrobio Färbung - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII EX Mikrobio Färbung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Extension: MII EX Mikrobio Färbung 
 
@@ -59,12 +59,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mikro
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mikrobio-faerbung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Mikrobio_Faerbung",
   "title" : "MII EX Mikrobio Färbung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T15:21:14+00:00",
+  "date" : "2026-12-17T16:12:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# MII LM Mikrobio Befund - MII Implementation Guide Microbiology v2027.0.0-ballot2
+# MII LM Mikrobio Befund - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logisches Modell: MII LM Mikrobio Befund 
 
@@ -46,7 +46,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-mikrobio-logical-model",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Befund",
   "title" : "MII LM Mikrobio Befund",
   "status" : "active",
