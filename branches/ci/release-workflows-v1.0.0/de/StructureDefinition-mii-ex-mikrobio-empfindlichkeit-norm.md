@@ -65,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mikro
   "title" : "MII EX Mikrobio Empfindlichkeit Norm",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T13:23:07+00:00",
+  "date" : "2026-12-17T13:36:25+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
