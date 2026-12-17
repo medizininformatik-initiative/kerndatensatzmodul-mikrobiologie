@@ -5,7 +5,7 @@ Description: "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizier
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #active
-* ^date = "2026-12-16"
+* ^date = "2026-12-17"
 * include codes from valueset MII_VS_Mikrobio_Organismen_SNOMEDCT
 // Negatives Ergebnis der allgemeinen Identifikation: Es wurde untersucht, aber kein
 // Erreger identifiziert. Abzugrenzen von 264868006 (No growth), das an das Wachstum in

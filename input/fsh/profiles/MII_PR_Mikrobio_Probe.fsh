@@ -4,6 +4,10 @@
 // die Bedingung. Die Seite probe.md verwies bereits auf
 // MII_PR_Biobank_Specimen_Bioprobe_Core, ohne dass es aufloesbar war.
 //
+// Seit 2026-12-17 kommt der Parent aus dem Basispaket
+// (kerndatensatz.base 2027.0.0) statt aus dem Biobank-Modul; die Canonical ist
+// dieselbe geblieben, siehe sushi-config.yaml.
+//
 // Der Parent ist ausdruecklich fuer diesen Zweck gebaut: "Nicht zur direkten
 // Implementierung gedacht, Module leiten bei Bedarf eigene Profile von diesem
 // Profil ab."
@@ -13,8 +17,8 @@
 // mikrobiologischen Probenarten; ein eigenes ValueSet waere eine Teilmenge ohne
 // zusaetzliche Aussage. Eine Luecke hat es: Der Wurzelcode 123038009 selbst ist
 // ausgeschlossen, "Probe, nicht naeher bestimmt" also nicht ausdrueckbar. Die
-// Bindung ist extensible, der Fall damit nur eine Warnung — an das Biobank-Modul
-// zu melden.
+// Bindung ist extensible, der Fall damit nur eine Warnung — an das Basismodul
+// zu melden, das das ValueSet jetzt mitbringt.
 //
 // TEMPERATURBEDINGUNGEN — ERLEDIGT am 2026-09-14.
 //
@@ -38,11 +42,15 @@ Profile: MII_PR_Mikrobio_Probe
 Parent: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Id: mii-pr-mikrobio-probe
 Title: "MII PR Mikrobio Probe"
-Description: "Probe beschreibt das mikrobiologisch untersuchte Material. Das Profil leitet vom Bioproben-Basisprofil der MII-Biobank ab und ergaenzt die Erwartungen der mikrobiologischen Diagnostik."
+Description: "Probe beschreibt das mikrobiologisch untersuchte Material. Das Profil leitet von SpecimenCore des MII-Basismoduls ab und ergaenzt die Erwartungen der mikrobiologischen Diagnostik."
 * insert PR_CS_VS_Version
 * insert Publisher
-* ^date = "2026-12-16"
-// Modulthema. Der Biobank-Parent traegt keine Themen, hier werden sie also neu
+* ^date = "2026-12-17"
+// Autor: SpecimenCore bringt seit base 2027.0.0 die CRMI-Metadaten des
+// Basismoduls mit, darunter dessen Autor. Hier gilt der Modulautor wie am IG
+// (sushi-config.yaml).
+* ^extension[$artifact-author][0].valueContactDetail.telecom[0].value = "pw@gefyra.de"
+// Modulthema. Der Parent traegt keine Themen, hier werden sie also neu
 // angelegt — dieselbe Regel, siehe input/fsh/rulesets/crmi.fsh.
 * insert CRMIArtifactTopic(0, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C16851)
 * insert CRMIArtifactTopic(+, http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C217438)

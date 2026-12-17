@@ -2,8 +2,8 @@
 
 Specimens are represented by [Specimen](StructureDefinition-mii-pr-mikrobio-probe.html),
 which derives from
-[MII_PR_Biobank_Specimen_Bioprobe_Core](https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core)
-of the [MII Biobank module](https://simplifier.net/medizininformatikinitiative-modulbiobank) —
+[MII_PR_Biobank_Specimen_Bioprobe_Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html)
+of the [MII base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) —
 a base profile written for exactly this purpose, which modules derive from rather
 than implement directly. `Observation.specimen` of every investigation profile
 references it.

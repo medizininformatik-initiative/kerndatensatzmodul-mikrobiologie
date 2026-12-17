@@ -4,6 +4,7 @@ Id: mii-pr-mikrobio-keimzahl
 Title: "MII PR Mikrobio Keimzahl"
 Description: "Keimzahl beschreibt die Bestimmung lebensfähiger Mikroorganismen in einer Probe: quantitativ als koloniebildende Einheiten je Volumen, je Masse oder je Probe, oder semiquantitativ (+ bis ++++), etwa beim Ausstrich."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil beschreibt die Keimzahlbestimmung." 
 * code from MII_VS_Mikrobio_Keimzahl_LOINC (extensible)
 * value[x] only Quantity or CodeableConcept

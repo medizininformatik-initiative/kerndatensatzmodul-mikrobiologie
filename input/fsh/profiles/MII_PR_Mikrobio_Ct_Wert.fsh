@@ -70,6 +70,7 @@ Id: mii-pr-mikrobio-ct-wert
 Title: "MII PR Mikrobio CT Wert"
 Description: "CT-Wert beschreibt die Quantifizierung des Zyklusschwellenwerts bei Nukleinsäurenachweisen (z. B. Echtzeit-PCR) in einer Probe."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * code from MII_VS_Mikrobio_CT_Wert_LOINC (extensible)
 * code ^short = "Es werden bevorzugt LOINC-Codes ohne präkoordinierte Specimentype-Angabe verwendet (System = XXX); der Specimentype wird separat über Specimen.type kodiert."
 * value[x] only Quantity

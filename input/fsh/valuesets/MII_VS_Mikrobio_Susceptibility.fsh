@@ -5,7 +5,7 @@ Description: "Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestun
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #active
-* ^date = "2023-03-02T00:00:00Z"
+* ^date = "2026-12-17"
 // WARUM HIER EIN EINZELNER SNOMED-CODE ZWISCHEN DEN v3-CODES STEHT — und warum
 // das kein Versehen ist, das man "symmetrisch" machen sollte.
 //

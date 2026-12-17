@@ -18,6 +18,7 @@ Id: mii-pr-mikrobio-spezifische-mikroskopie
 Title: "MII PR Mikrobio Spezifische Mikroskopie"
 Description: "Spezifische Mikroskopie beschreibt den mikroskopischen Nachweis eines im Untersuchungscode benannten Objekts — etwa säurefester Stäbchen oder von Leukozyten — mit dem Nachweis als Ergebnis und der Menge als semiquantitativem Wert."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil beschreibt die zielgerichtete Mikroskopie, bei der das gesuchte Objekt im Untersuchungscode steht und das Ergebnis der Nachweis oder Ausschluss dieses Objekts ist; wie viel davon gesehen wurde, steht in der Mengenkomponente."
 * code from MII_VS_Mikrobio_Spezifische_Mikroskopie_Tests_LOINC (extensible)
 * code ^short = "Ordinaler LOINC-Code, der das gesuchte Objekt und die Faerbung benennt, z. B. 87243-2 'Microscopic observation [Presence] in Specimen by Auramine fluorochrome stain'. Steht das Objekt NICHT im Code, sondern soll als Ergebnis berichtet werden, ist die Allgemeine Mikroskopie das richtige Profil."

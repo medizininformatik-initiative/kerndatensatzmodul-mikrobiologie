@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED]"
 Description: "Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay oder Agglutination."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 // Sondenbasierte Zielamplifikation — die Lucke, die beide Quellen nennen und
 // die dieses ValueSet bis 2026-09-10 hatte. Das Whitepaper benutzt den Code in

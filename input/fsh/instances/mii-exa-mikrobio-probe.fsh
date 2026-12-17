@@ -25,7 +25,7 @@ Description: "Generisches Probenmaterial für die Beispiele dieses Moduls. Der T
 * identifier[0].system = "https://example.org/fhir/sid/test-specimen"
 * identifier[0].value = "probe-1"
 * status = #available
-* type = $sct#123038009 "Specimen"
+* type.coding[sct] = $sct-no-ver#123038009 "Specimen"
 * subject = Reference(mii-exa-mikrobio-patient)
 * receivedTime = "2026-04-02T08:30:00+01:00"
 * collection.collectedDateTime = "2026-04-02T08:00:00+01:00"

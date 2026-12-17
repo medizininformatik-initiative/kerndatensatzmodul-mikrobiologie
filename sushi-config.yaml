@@ -310,9 +310,11 @@ dependencies:
   #
   # Das Manifest fuehrt WEITERHIN kein `canonical`-Feld (am 2026-09-14 am
   # Tarball nachgemessen) — der uri-Pin unten bleibt also noetig.
-  de.medizininformatikinitiative.kerndatensatz.laborbefund:
-    uri: https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor
-    version: 2027.0.0-ballot
+  #
+  # 2026-12-17: auf das veroeffentlichte 2027.0.0 gehoben. Dessen Manifest fuehrt
+  # ein `canonical`-Feld (am Simplifier-Tarball nachgemessen), der uri-Pin ist
+  # deshalb entfallen.
+  de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0
   # ---- added by the migration: TEMPLATE MACHINERY, not source identity ----
   # Required by the CRMI profiles this IG now claims under meta.profile above.
   # Without it the three crmi-*implementationguide claims cannot resolve.
@@ -346,32 +348,19 @@ dependencies:
   # Version gilt.
   hl7.fhir.uv.extensions.r4: 5.4.1
   hl7.terminology.r4: 7.5.0
-  # 2026-09-10 neu: Traeger von MII_PR_Biobank_Specimen_Bioprobe_Core, dem Parent
-  # von MII_PR_Mikrobio_Probe. Die Seite probe.md verwies schon vorher auf dieses
-  # Profil, ohne dass das Modul es aufloesen konnte. Version rc2 statt der
-  # Registry-`latest` 2026.0.1, weil sie zum Ballot-Zyklus dieses Moduls und zu
-  # laborbefund rc4 passt; sie bringt hl7.fhir.eu.laboratory 2.0.0 und
-  # hl7.terminology.r4 7.1.0 mit, letzteres in derselben Version wie oben.
+  # Traeger von SpecimenCore (MII_PR_Biobank_Specimen_Bioprobe_Core), dem Parent
+  # von MII_PR_Mikrobio_Probe. Das Profil ist mit kerndatensatz-basis 2027.0.0 aus
+  # dem Biobank-Modul ins Basispaket gewandert, die Canonical ist unveraendert.
+  # Aus Biobank nutzt dieses Modul nichts anderes. Gegenueber biobank
+  # 2027.0.0-ballot (an den Tarballs verglichen, 2026-12-17): Die Extension
+  # infektiositaetsstatus ist durch biosafety-level ersetzt, das ICD-O-3-Binding
+  # zeigt auf das BfArM-ValueSet; beides nutzt dieses Modul nicht.
   #
-  # 2026-09-14: von rc2 auf das finale 2027.0.0-ballot gehoben. Der Sprung LOCKERT
-  # genau die Stelle, die dieses Modul als Ballotfrage 3 aufgeworfen hat —
-  # gemessen an den Tarballs beider Versionen:
-  #
-  #   Specimen.processing.extension                       1..*  ->  frei
-  #   Specimen.processing.extension:temperaturbedingungen  1..1  ->  0..1
-  #   Specimen.processing:lagerprozess.extension          frei  ->  1..*
-  #   …lagerprozess.extension:temperaturbedingungen        1..1  ->  0..1
-  #
-  # Die Pflicht-Lagertemperatur unter jedem processing-Element ist damit
-  # entfallen. Das Manifest fuehrt jetzt auch ein `canonical`-Feld
-  # (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank), das rc2
-  # fehlte; ein uri-Pin ist hier also nicht noetig.
-  #
-  # Transitiv bringt der Ballot eu.miabis.r4 1.3.0 (rc2: 0.2.0) und
-  # extensions.r4 5.3.0 mit. Letzteres steht oben ausdruecklich auf 5.2.0, der
-  # Version des Labormoduls; der explizite Pin gewinnt, siehe die Begruendung
-  # dort.
-  de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
+  # Das Basispaket bringt zwei Pakete mit, die es nur auf dem BfArM-ZTS gibt
+  # (kbv.all.terminology.allergyintolerance 1.0.0, bfarm.terminologien.icdo3
+  # 2019.0.0). Die CI installiert sie ueber die Repository-Variablen
+  # ZTS_ACCEPTED_DOWNLOAD_CONDITIONS und ZTS_PACKAGES, wie im Labormodul.
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   # ---- template pins NOT adopted (① decide at Gate A) ----
   # Each would change what this already-published module resolves against.
   # de.basisprofil.r4: 1.5.4                      # source pins it only transitively, via modul-labor

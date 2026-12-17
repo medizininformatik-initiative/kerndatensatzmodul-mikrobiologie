@@ -140,6 +140,7 @@
   "title": "MII PR Mikrobio Empfindlichkeit",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-17",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -173,6 +174,20 @@
             "source": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
           }
         ]
+      },
+      {
+        "id": "Observation.extension",
+        "path": "Observation.extension",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "url"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        }
       },
       {
         "id": "Observation.extension:triggeredBy-r5",

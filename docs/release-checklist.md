@@ -154,8 +154,8 @@ entry names the condition, how to check it, and what to do if it has changed.
 
 ### Terminology pins
 
-- **Condition:** SNOMED CT `http://snomed.info/sct/900000000000207008/version/20260701`
-  and LOINC `2.83`, pinned in `input/fsh/aliases.fsh` and
+- **Condition:** SNOMED CT `http://snomed.info/sct/11000274103/version/20261115`
+  (German Edition, as Meta 2027.0.0 pins it) and LOINC `2.83`, pinned in `input/fsh/aliases.fsh` and
   `input/resources/Parameters-expansion-manifest.json`.
 - **How to check:** `node --test scripts/terminology-pins.test.mjs`, and a full
   build against the terminology server that actually holds those versions.

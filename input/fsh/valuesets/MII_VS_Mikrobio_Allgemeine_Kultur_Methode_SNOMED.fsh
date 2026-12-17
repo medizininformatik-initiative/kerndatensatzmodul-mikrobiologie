@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Allgemeine Kultur Methode [SNOMED]"
 Description: "Methoden-ValueSet für die allgemeine Kultur: Kulturverfahren ohne Einschränkung auf einen vordefinierten Erreger, einschließlich aerober und anaerober Bebrütung."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 * $sct#703750006 "Aerobic culture technique (qualifier value)"
 * $sct#703751005 "Anaerobic culture technique (qualifier value)"

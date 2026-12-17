@@ -15,6 +15,7 @@ Title: "MII VS Mikrobio Detected Not Detected Equivocal [SNOMED]"
 Description: "Ergebnis-ValueSet für qualitative Nachweise von Virulenzfaktoren und Resistenzmechanismen/Determinanten: nachgewiesen, nicht nachgewiesen oder nicht eindeutig. Ein unbestimmbares Ergebnis wird über Observation.dataAbsentReason abgebildet."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-12-17"
 * ^status = #active
 * include codes from valueset MII_VS_Mikrobio_Detected_Not_Detected_SNOMED
 * $sct#280414007 "Equivocal result"

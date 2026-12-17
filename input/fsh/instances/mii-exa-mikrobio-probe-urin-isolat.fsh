@@ -14,7 +14,7 @@ Description: "Isolat des Escherichia coli aus der Urinkultur, parent: Urinprobe.
 * identifier[0].system = "https://example.org/fhir/sid/test-specimen"
 * identifier[0].value = "probe-urin-1-isolat-1"
 * status = #available
-* type = $sct#119303007 "Microbial isolate"
+* type.coding[sct] = $sct-no-ver#119303007 "Microbial isolate"
 * subject = Reference(mii-exa-mikrobio-patient)
 * parent = Reference(mii-exa-mikrobio-probe-urin)
 * collection.collectedDateTime = "2026-05-04T08:00:00+01:00"

@@ -4,6 +4,7 @@ Id: mii-pr-mikrobio-mikroskopie
 Title: "MII PR Mikrobio Allgemeine Mikroskopie"
 Description: "Allgemeine Mikroskopie beschreibt die morphologische Beobachtung von Mikroorganismen in einer Probe mittels mikroskopischer Untersuchung, optional mit Färbetechniken (z. B. Gramfärbung). Das Ergebnis ist eine morphologische Gruppe, keine Spezies."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * ^purpose = "Dieses Profil beschreibt mikroskopische Beobachtungen der Morphologie." 
 * code from MII_VS_Mikrobio_Allgemeine_Mikroskopie_Tests_LOINC (extensible)
 * code ^short = "Empfohlen: 105059-0 'Microscopic observation [Identifier] in Specimen', weil der Code die Faerbung nicht enthaelt. Zulaessig sind auch die Codes mit Faerbung im Namen, z. B. 664-3 '... by Gram stain'. Die Faerbung wird in jedem Fall in extension[faerbung] angegeben, damit sie unabhaengig von der Codewahl an einer Stelle auswertbar ist."

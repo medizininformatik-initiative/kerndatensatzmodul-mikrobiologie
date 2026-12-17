@@ -4,6 +4,7 @@ Id: mii-pr-mikrobio-nugent-score
 Title: "MII PR Mikrobio Nugent Score"
 Description: "Nugent-Score beschreibt ein Gramfärbungs-basiertes semiquantitatives Punktesystem zur Beurteilung vaginaler Mikrobiotamuster bei bakterieller Vaginose."
 * insert MIKRO_OBSERVATION_COMMON
+* ^date = "2026-12-17"
 * code = $loinc-no-ver#101433-1
 * value[x] only Quantity
 * valueQuantity obeys nugent-score-0-to-10

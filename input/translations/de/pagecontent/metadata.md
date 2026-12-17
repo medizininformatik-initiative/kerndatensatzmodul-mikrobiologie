@@ -162,11 +162,10 @@ Dieses Modul pinnt seine Expansionsparameter. Das Manifest ist
 [`mii-param-mikrobio-manifest`](Parameters-mii-param-mikrobio-manifest.html),
 vom IG über `cqf-expansionParameters` referenziert und vom Publisher über
 `path-expansion-params` und `pin-manifest` gelesen. Es legt fünf Versionen fest:
-SNOMED CT (die dem `v2027`-CalVer-Strang zugeordnete internationale Ausgabe vom
-2026-07-01), LOINC 2.83 — zusätzlich als `force-system-version` —,
+SNOMED CT (die dem `v2027`-CalVer-Strang zugeordnete German Edition vom
+2026-11-15), LOINC 2.83 — zusätzlich als `force-system-version` —,
 `v3-ObservationInterpretation` 4.0.0 und `artifact-version-policy-codes` 3.0.0.
-Die Begründung, und warum der SNOMED-Pin den öffentlichen Terminologieserver für
-diesen Leitfaden unbrauchbar macht, steht in
+Die Begründung, und welche Terminologieserver diese Versionen führen, steht in
 [`input/resources/README.md`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/resources/README.md).
 
 ### Bezug zu FAIR
