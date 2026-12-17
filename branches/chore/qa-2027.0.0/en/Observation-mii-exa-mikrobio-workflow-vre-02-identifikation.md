@@ -32,7 +32,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **value**: Enterococcus faecium
 
-**method**: Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)
+**method**: Matrix assisted laser desorption ionization time of flight mass spectrometry technique
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-1; status = available; type = Specimen; receivedTime = 2026-04-02 08:30:00+0100](Specimen-mii-exa-mikrobio-probe.md)
 
@@ -126,7 +126,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "83581000052107",
-      "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
+      "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
     }]
   },
   "specimen" : {

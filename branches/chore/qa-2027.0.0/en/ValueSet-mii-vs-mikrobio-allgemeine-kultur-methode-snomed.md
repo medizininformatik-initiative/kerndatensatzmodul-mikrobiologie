@@ -66,15 +66,15 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "703750006",
-        "display" : "Aerobic culture technique (qualifier value)"
+        "display" : "Aerobic culture"
       },
       {
         "code" : "703751005",
-        "display" : "Anaerobic culture technique (qualifier value)"
+        "display" : "Anaerobic culture"
       },
       {
         "code" : "702658000",
-        "display" : "Microbial culture technique (qualifier value)"
+        "display" : "Microbial culture"
       }]
     }]
   }

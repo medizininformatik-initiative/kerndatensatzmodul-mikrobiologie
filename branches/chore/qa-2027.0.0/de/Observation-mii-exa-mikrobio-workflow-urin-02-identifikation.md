@@ -32,7 +32,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **value**: Escherichia coli
 
-**method**: Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)
+**method**: Matrix assisted laser desorption ionization time of flight mass spectrometry technique
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-urin-1-isolat-1; status = available; type = Microbial isolate](Specimen-mii-exa-mikrobio-probe-urin-isolat.md)
 
@@ -128,7 +128,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "83581000052107",
-      "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
+      "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
     }]
   },
   "specimen" : {

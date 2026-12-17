@@ -69,8 +69,8 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "extension" : [{
-          "url" : "http://hl7.org/fhir/StructureDefinition/valueset-deprecated",
-          "valueBoolean" : true
+          "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+          "valueCode" : "deprecated"
         }],
         "code" : "260408008",
         "display" : "Weakly positive"

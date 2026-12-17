@@ -66,119 +66,119 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "61609004",
-        "display" : "Gram-positive cocci in chains (finding)"
+        "display" : "Gram-positive cocci in chains"
       },
       {
         "code" : "70003006",
-        "display" : "Gram-positive cocci in clusters (finding)"
+        "display" : "Gram-positive cocci in clusters"
       },
       {
         "code" : "1359949003",
-        "display" : "Gram-positive cocci in pair (finding)"
+        "display" : "Gram-positive cocci in pair"
       },
       {
         "code" : "734444009",
-        "display" : "Gram-positive cocci in chains, clusters, and pairs (finding)"
+        "display" : "Gram-positive cocci in chains, clusters, and pairs"
       },
       {
         "code" : "723529006",
-        "display" : "Extracellular Gram-negative diplococcus (finding)"
+        "display" : "Extracellular Gram-negative diplococcus"
       },
       {
         "code" : "734447002",
-        "display" : "Intracellular Gram-negative diplococcus (finding)"
+        "display" : "Intracellular Gram-negative diplococcus"
       },
       {
         "code" : "404509004",
-        "display" : "Large gram-negative coccobacilli (finding)"
+        "display" : "Large gram-negative coccobacilli"
       },
       {
         "code" : "404510009",
-        "display" : "Large gram-negative rods (finding)"
+        "display" : "Large gram-negative rods"
       },
       {
         "code" : "427824002",
-        "display" : "Small Gram-negative rods (finding)"
+        "display" : "Small Gram-negative rods"
       },
       {
         "code" : "59206002",
-        "display" : "Gram-positive coccus (organism)"
+        "display" : "Gram-positive coccus"
       },
       {
         "code" : "18383003",
-        "display" : "Gram-negative coccus (organism)"
+        "display" : "Gram-negative coccus"
       },
       {
         "code" : "83514008",
-        "display" : "Gram-positive bacillus (organism)"
+        "display" : "Gram-positive bacillus"
       },
       {
         "code" : "87172008",
-        "display" : "Gram-negative bacillus (organism)"
+        "display" : "Gram-negative bacillus"
       },
       {
         "code" : "11471007",
-        "display" : "Gram-positive diplococcus (organism)"
+        "display" : "Gram-positive diplococcus"
       },
       {
         "code" : "116442009",
-        "display" : "Coryneform bacteria (organism)"
+        "display" : "Coryneform bacteria"
       },
       {
         "code" : "62093005",
-        "display" : "Yeast (organism)"
+        "display" : "Yeast"
       },
       {
         "code" : "243365003",
-        "display" : "Acid-fast bacillus (organism)"
+        "display" : "Acid-fast bacillus"
       },
       {
         "code" : "243366002",
-        "display" : "Partially acid-fast bacillus (organism)"
+        "display" : "Partially acid-fast bacillus"
       },
       {
         "code" : "243367006",
-        "display" : "Acid and alcohol-fast bacillus (organism)"
+        "display" : "Acid and alcohol-fast bacillus"
       },
       {
         "code" : "404507002",
-        "display" : "Hyphae of kingdom Fungi detected (finding)"
+        "display" : "Hyphae of kingdom Fungi detected"
       },
       {
         "code" : "768480006",
-        "display" : "Branching hyphae of kingdom Fungi detected (finding)"
+        "display" : "Branching hyphae of kingdom Fungi detected"
       },
       {
         "code" : "768488004",
-        "display" : "Broad irregular hyphae of kingdom Fungi detected (finding)"
+        "display" : "Broad irregular hyphae of kingdom Fungi detected"
       },
       {
         "code" : "768479008",
-        "display" : "Narrow hyphae of kingdom Fungi detected (finding)"
+        "display" : "Narrow hyphae of kingdom Fungi detected"
       },
       {
         "code" : "768481005",
-        "display" : "Nonbranching hyphae of kingdom Fungi detected (finding)"
+        "display" : "Nonbranching hyphae of kingdom Fungi detected"
       },
       {
         "code" : "719645005",
-        "display" : "Nonseptate hyphae of kingdom Fungi detected (finding)"
+        "display" : "Nonseptate hyphae of kingdom Fungi detected"
       },
       {
         "code" : "719644009",
-        "display" : "Septate hyphae of kingdom Fungi detected (finding)"
+        "display" : "Septate hyphae of kingdom Fungi detected"
       },
       {
         "code" : "27863008",
-        "display" : "No organisms seen (finding)"
+        "display" : "No organisms seen"
       },
       {
         "code" : "721786009",
-        "display" : "No cells seen (finding)"
+        "display" : "No cells seen"
       },
       {
         "code" : "250440009",
-        "display" : "Clue cells present (finding)"
+        "display" : "Clue cells present"
       }]
     }]
   }

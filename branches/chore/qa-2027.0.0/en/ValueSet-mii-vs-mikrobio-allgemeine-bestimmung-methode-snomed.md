@@ -66,31 +66,31 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "278289002",
-        "display" : "Microscopy technique (qualifier value)"
+        "display" : "Microscopy technique"
       },
       {
         "code" : "83581000052107",
-        "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
+        "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
       },
       {
         "code" : "258083009",
-        "display" : "Visual estimation (qualifier value)"
+        "display" : "Visual estimation"
       },
       {
         "code" : "1304162005",
-        "display" : "Nucleic acid sequencing technique (qualifier value)"
+        "display" : "Nucleic acid sequencing technique"
       },
       {
         "code" : "53465007",
-        "display" : "Microbial identification, automated and semiautomated methods (procedure)"
+        "display" : "Microbial identification, automated and semiautomated methods"
       },
       {
         "code" : "264788002",
-        "display" : "Biotyping (qualifier value)"
+        "display" : "Biotyping"
       },
       {
         "code" : "258075003",
-        "display" : "Serotyping (qualifier value)"
+        "display" : "Serotyping"
       }]
     }]
   }

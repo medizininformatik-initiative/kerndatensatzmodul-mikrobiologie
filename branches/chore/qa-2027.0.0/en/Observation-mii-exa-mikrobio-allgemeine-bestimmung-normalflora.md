@@ -30,7 +30,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **interpretation**: Normal flora
 
-**method**: Visual estimation (qualifier value)
+**method**: Visual estimation
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-urin-1; status = available; type = Mid-stream urine specimen; receivedTime = 2026-05-04 08:30:00+0100](Specimen-mii-exa-mikrobio-probe-urin.md)
 
@@ -119,7 +119,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "258083009",
-      "display" : "Visual estimation (qualifier value)"
+      "display" : "Visual estimation"
     }]
   },
   "specimen" : {

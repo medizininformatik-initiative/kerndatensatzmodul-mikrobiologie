@@ -25,7 +25,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 **Report Details**
 
 * **Code**: [Microorganism identified in Specimen by Culture](Observation-mii-exa-mikrobio-allgemeine-kultur.md)
-  * **Value**: Organism growth
+  * **Value**: Organism growth - finding
   * **Flags**: Final
 
 

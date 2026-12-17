@@ -206,7 +206,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-d
   "title" : "MII PR Mikrobio Diagnostic Report",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T11:31:01+00:00",
+  "date" : "2026-12-17T11:47:23+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

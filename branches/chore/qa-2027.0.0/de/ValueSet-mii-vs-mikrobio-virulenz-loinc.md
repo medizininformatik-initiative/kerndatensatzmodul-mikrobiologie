@@ -30,7 +30,7 @@
   "title" : "MII VS Mikrobio Virulenz [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T11:31:01+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -122,7 +122,7 @@
       },
       {
         "code" : "87380-2",
-        "display" : "Escherichia coli Stx2e-Toxin stx2e-Gen [Nachweis] in Isolat mittels Nukleinsäureamplifikation mit Sondendetektion"
+        "display" : "Escherichia coli Stx2e toxin stx2e gene [Presence] in Isolate by NAA with probe detection"
       },
       {
         "code" : "87304-2",

@@ -66,11 +66,11 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "365698005",
-        "display" : "Organism growth"
+        "display" : "Organism growth - finding"
       },
       {
         "code" : "264868006",
-        "display" : "No growth (qualifier value)"
+        "display" : "No growth"
       },
       {
         "code" : "280414007",

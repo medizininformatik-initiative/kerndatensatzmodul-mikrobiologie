@@ -66,23 +66,23 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "263696007",
-        "display" : "Broth dilution (qualifier value)"
+        "display" : "Broth dilution"
       },
       {
         "code" : "1303975003",
-        "display" : "Disk diffusion technique (qualifier value)"
+        "display" : "Disk diffusion technique"
       },
       {
         "code" : "703442003",
-        "display" : "Gradient strip susceptibility test technique (qualifier value)"
+        "display" : "Gradient strip susceptibility test"
       },
       {
         "code" : "260111000146108",
-        "display" : "Manual minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+        "display" : "Manual MIC (minimum inhibitory concentration) using microdilution technique"
       },
       {
         "code" : "260101000146106",
-        "display" : "Automated minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+        "display" : "Automated MIC (minimum inhibitory concentration) using microdilution technique"
       }]
     }]
   }

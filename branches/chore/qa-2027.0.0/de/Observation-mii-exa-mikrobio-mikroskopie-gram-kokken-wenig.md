@@ -28,7 +28,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
-**value**: Gram-positive cocci in clusters (finding)
+**value**: Gram-positive cocci in clusters
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-1; status = available; type = Specimen; receivedTime = 2026-04-02 08:30:00+0100](Specimen-mii-exa-mikrobio-probe.md)
 
@@ -119,7 +119,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "70003006",
-      "display" : "Gram-positive cocci in clusters (finding)"
+      "display" : "Gram-positive cocci in clusters"
     }]
   },
   "specimen" : {

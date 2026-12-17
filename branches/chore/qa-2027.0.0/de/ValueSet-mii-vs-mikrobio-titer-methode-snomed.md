@@ -66,15 +66,15 @@
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "708104000",
-        "display" : "Agglutination technique (qualifier value)"
+        "display" : "Agglutination technique"
       },
       {
         "code" : "726449005",
-        "display" : "Immunoassay technique (qualifier value)"
+        "display" : "Immunoassay technique"
       },
       {
         "code" : "703458000",
-        "display" : "Neutralization method (qualifier value)"
+        "display" : "Neutralization method"
       }]
     }]
   }
