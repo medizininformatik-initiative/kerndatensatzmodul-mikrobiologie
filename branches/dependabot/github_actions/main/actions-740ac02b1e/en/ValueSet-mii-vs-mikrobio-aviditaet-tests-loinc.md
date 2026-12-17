@@ -32,7 +32,7 @@ No Expansion for this valueset (Unknown Code System)
   "title" : "MII VS Mikrobio Aviditaet Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T08:03:57+00:00",
+  "date" : "2026-12-17T09:22:31+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

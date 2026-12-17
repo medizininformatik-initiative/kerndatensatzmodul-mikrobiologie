@@ -184,10 +184,11 @@
      only one sub-menu level is supported.
 
      STRUCTURE: this menu implements the TF-KDS-agreed module menu (see
-     docs/page-structure.md for the full structure with cardinalities).
+     mii-kds-module-template/docs/page-structure.md for the full structure with cardinalities).
      Entries marked OPTIONAL (0..1) below may be removed per module — the
-     removal procedure per entry is in docs/optional-pages.md in this
-     repository. Entries without a marker are mandatory (1..1).
+     removal procedure per entry is in
+     mii-kds-module-template/docs/optional-pages.md. Entries without a marker are
+     mandatory (1..1).
 
      LINK-ONLY ENTRIES (no page of their own):
      - "Datasets and Descriptions" points at the Logical Models page
@@ -199,13 +200,13 @@
        (#structures-logical-models) is invisible to the IG Publisher's link
        validator — it injects a marker anchor into the menu (rendered as an
        EMPTY menu entry) and logs a broken-link ERROR on every page's QA.
-       Full analysis: docs/page-structure.md, "Datasets and Descriptions".
+       Full analysis: mii-kds-module-template/docs/page-structure.md, "Datasets and Descriptions".
      - The four Conformance entries point at the KDS-wide conformance rules of
        the Meta module (kerndatensatz-meta). INTERIM: the Meta module has no
        published IG rendering yet (only a CI build with no conformance pages),
        so these link to the authoritative meta-wiki sections; switch them to
        the Meta IG's menu entries once a stable rendering exists (Gate item in
-       docs/page-structure.md). -->
+       mii-kds-module-template/docs/page-structure.md). -->
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
   <li><a href="index.html">Home</a></li>
   <li class="dropdown">
@@ -409,7 +410,7 @@ terminologies do not.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 08:03:00 +0000">
+  <span title="2026-12-17 09:22:00 +0000">
     2026-12-17
   </span>
 

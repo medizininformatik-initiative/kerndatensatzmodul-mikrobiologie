@@ -4,7 +4,7 @@
 
 This guide is written in **English** (the default language); **German** is the translation. English is therefore both the base rendering of the guide and the `/en/` rendering; use the language switcher at the top right to move between `/en/` and `/de/`.
 
-Translated pages live under `input/translations/de/pagecontent/` (same file name as the English page); resource translations are `.po` files under `input/translations/de/`. Details: [`docs/recipes/add-translation.md`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/docs/recipes/add-translation.md) in this repository.
+Translated pages live under `input/translations/de/pagecontent/` (same file name as the English page); resource translations are `.po` files under `input/translations/de/`. Details: [`docs/recipes/add-translation.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/recipes/add-translation.md) in the module template.
 
 ### What is translated
 
