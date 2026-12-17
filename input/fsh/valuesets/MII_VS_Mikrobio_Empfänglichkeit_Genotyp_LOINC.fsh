@@ -5,7 +5,7 @@ Description: "Tests-ValueSet für die voraussichtliche Empfindlichkeit: LOINC-Co
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #active
-* ^date = "2023-03-02T00:00:00Z"
+* ^date = "2026-11-27"
 // WARUM DER FILTER AUF GENOTYPING BEGRENZT BLEIBT — am 2026-09-10 gegen LOINC
 // gemessen, nachdem hier ein TODO eine Weitung auf immunologische Verfahren
 // vorschlug. Es gibt nichts zu weiten:

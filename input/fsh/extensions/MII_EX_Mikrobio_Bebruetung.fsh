@@ -26,7 +26,7 @@ Description: "Incubation of a culture: how long and at which temperature it was 
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #active
-* ^date = "2026-12-16"
+* ^date = "2026-12-17"
 * ^context[0].type = #element
 * ^context[0].expression = "Observation"
 * extension contains
@@ -35,7 +35,7 @@ Description: "Incubation of a culture: how long and at which temperature it was 
 * extension[dauer] ^short = "Bebruetungsdauer, z. B. 48 h oder 5 d. Bei einem negativen Ergebnis die Dauer, nach der kein Wachstum festgestellt wurde."
 * extension[dauer].value[x] only Duration
 * extension[dauer].valueDuration 1..1
-* extension[temperatur] ^short = "Bebruetungstemperatur in Grad Celsius als Bereich, z. B. 35-37 °C."
+* extension[temperatur] ^short = "Bebruetungstemperatur in Grad Celsius als Bereich, z. B. 35-37 °C. Ein einzelner Sollwert steht in low und high gleich, z. B. 36 °C als 36-36 °C."
 * extension[temperatur].value[x] only Range
 * extension[temperatur].valueRange 1..1
 * extension[temperatur].valueRange.low.system = $ucum

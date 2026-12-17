@@ -40,15 +40,15 @@ Description: "Ergebnis-ValueSet für die Mikroskopie: die mikroskopisch beobacht
 // Mehrdeutigkeit entsteht also nicht.
 
 // Morphologische Gruppen, angeordnete Formen — (finding).
-* $sct#61609004 "Gram-positive cocci in chains (finding)"
-* $sct#70003006 "Gram-positive cocci in clusters (finding)"
-* $sct#1359949003 "Gram-positive cocci in pair (finding)"
-* $sct#734444009 "Gram-positive cocci in chains, clusters, and pairs (finding)"
-* $sct#723529006 "Extracellular Gram-negative diplococcus (finding)"
-* $sct#734447002 "Intracellular Gram-negative diplococcus (finding)"
-* $sct#404509004 "Large gram-negative coccobacilli (finding)"
-* $sct#404510009 "Large gram-negative rods (finding)"
-* $sct#427824002 "Small Gram-negative rods (finding)"
+* $sct#61609004 "Gram-positive cocci in chains"
+* $sct#70003006 "Gram-positive cocci in clusters"
+* $sct#1359949003 "Gram-positive cocci in pair"
+* $sct#734444009 "Gram-positive cocci in chains, clusters, and pairs"
+* $sct#723529006 "Extracellular Gram-negative diplococcus"
+* $sct#734447002 "Intracellular Gram-negative diplococcus"
+* $sct#404509004 "Large gram-negative coccobacilli"
+* $sct#404510009 "Large gram-negative rods"
+* $sct#427824002 "Small Gram-negative rods"
 
 // Morphologische Gruppen, unangeordnete Formen — (organism), weil SNOMED sie
 // nur dort fuehrt. Aus dem realen Ergebniskatalog eines deutschen Labors; es
@@ -58,13 +58,13 @@ Description: "Ergebnis-ValueSet für die Mikroskopie: die mikroskopisch beobacht
 // Positive Rods|. Das rueckmeldende Labor bittet ausdruecklich darum und stellt
 // es im Primaersystem ebenfalls um — der Code benennt eine veraltete
 // taxonomische Unterklasse und keinen mikroskopischen Befund.
-* $sct#59206002 "Gram-positive coccus (organism)"
-* $sct#18383003 "Gram-negative coccus (organism)"
-* $sct#83514008 "Gram-positive bacillus (organism)"
-* $sct#87172008 "Gram-negative bacillus (organism)"
-* $sct#11471007 "Gram-positive diplococcus (organism)"
-* $sct#116442009 "Coryneform bacteria (organism)"
-* $sct#62093005 "Yeast (organism)"
+* $sct#59206002 "Gram-positive coccus"
+* $sct#18383003 "Gram-negative coccus"
+* $sct#83514008 "Gram-positive bacillus"
+* $sct#87172008 "Gram-negative bacillus"
+* $sct#11471007 "Gram-positive diplococcus"
+* $sct#116442009 "Coryneform bacteria"
+* $sct#62093005 "Yeast"
 
 // Saeurefeste Morphologie — (organism), aus demselben Grund wie die
 // unangeordneten Gramformen darueber. Am 2026-09-11 ergaenzt, weil das
@@ -72,23 +72,23 @@ Description: "Ergebnis-ValueSet für die Mikroskopie: die mikroskopisch beobacht
 // Rhodamin-Auramin-Faerbung fuehrt und deren Ergebnis sonst unbenennbar waere.
 // Der Negativfall braucht nichts Neues: 27863008 |No organisms seen| unten gilt
 // unabhaengig von der Faerbung.
-* $sct#243365003 "Acid-fast bacillus (organism)"
-* $sct#243366002 "Partially acid-fast bacillus (organism)"
-* $sct#243367006 "Acid and alcohol-fast bacillus (organism)"
+* $sct#243365003 "Acid-fast bacillus"
+* $sct#243366002 "Partially acid-fast bacillus"
+* $sct#243367006 "Acid and alcohol-fast bacillus"
 
 // Pilzmorphologie — (finding), hier ist die Reihe vollstaendig.
-* $sct#404507002 "Hyphae of kingdom Fungi detected (finding)"
-* $sct#768480006 "Branching hyphae of kingdom Fungi detected (finding)"
-* $sct#768488004 "Broad irregular hyphae of kingdom Fungi detected (finding)"
-* $sct#768479008 "Narrow hyphae of kingdom Fungi detected (finding)"
-* $sct#768481005 "Nonbranching hyphae of kingdom Fungi detected (finding)"
-* $sct#719645005 "Nonseptate hyphae of kingdom Fungi detected (finding)"
-* $sct#719644009 "Septate hyphae of kingdom Fungi detected (finding)"
+* $sct#404507002 "Hyphae of kingdom Fungi detected"
+* $sct#768480006 "Branching hyphae of kingdom Fungi detected"
+* $sct#768488004 "Broad irregular hyphae of kingdom Fungi detected"
+* $sct#768479008 "Narrow hyphae of kingdom Fungi detected"
+* $sct#768481005 "Nonbranching hyphae of kingdom Fungi detected"
+* $sct#719645005 "Nonseptate hyphae of kingdom Fungi detected"
+* $sct#719644009 "Septate hyphae of kingdom Fungi detected"
 
 // Untersucht, nichts gesehen — und ein Sonderbefund.
-* $sct#27863008 "No organisms seen (finding)"
-* $sct#721786009 "No cells seen (finding)"
-* $sct#250440009 "Clue cells present (finding)"
+* $sct#27863008 "No organisms seen"
+* $sct#721786009 "No cells seen"
+* $sct#250440009 "Clue cells present"
 
 // BEWUSST NICHT AUFGENOMMEN: die Wirtszellen 52501007 Leukocyte, 41898006
 // Erythrocyte und 4212006 Epithelial cell. Sie liessen sich hier als Wert mit

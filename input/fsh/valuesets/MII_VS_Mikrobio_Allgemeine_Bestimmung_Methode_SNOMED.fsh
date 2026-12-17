@@ -6,15 +6,15 @@ Description: "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasi
 * insert Publisher
 * ^date = "2026-12-17"
 * ^status = #active
-* $sct#278289002 "Microscopy technique (qualifier value)"
-* $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
-* $sct#258083009 "Visual estimation (qualifier value)"
+* $sct#278289002 "Microscopy technique"
+* $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
+* $sct#258083009 "Visual estimation"
 // Aus dem Blatt "Molecular techniques", Block "Identification Procedure
 // (General sequencing)": Dieselbe Frage, dasselbe Ergebnis, anderes Verfahren —
 // das Blatt sagt es woertlich ("same value set as for Phenotypic
 // identification"). Ohne diesen Code waere sequenzierungsbasierte
 // Identifizierung nicht kodierbar.
-* $sct#1304162005 "Nucleic acid sequencing technique (qualifier value)"
+* $sct#1304162005 "Nucleic acid sequencing technique"
 // Automatisierte biochemische Identifizierung (z. B. VITEK, Phoenix).
 // Unter den Techniken (Qualifier Values), aus denen dieses ValueSet sonst
 // kodiert, gibt es keinen Code; die HL7 EU Lab Semantic Workgroup hat einen
@@ -24,14 +24,14 @@ Description: "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasi
 // |Microbial identification kit method|; darunter stehen auch Codes einzelner
 // Systeme und manueller Kits (z. B. 46144006 Microscan, 49411005 API 20E),
 // aufzunehmen, sobald ein Labor sie belegt.
-* $sct#53465007 "Microbial identification, automated and semiautomated methods (procedure)"
+* $sct#53465007 "Microbial identification, automated and semiautomated methods"
 // Typisierung: Das Ergebnis kann unterhalb der Art liegen, denn das
 // Organismen-ValueSet umfasst auch Biovare und Serovare. Wer einen Biovar oder
 // Serovar bestimmt, gibt das Typisierungsverfahren an. Biotyping kommt aus der
 // Ballot-Kommentierung, Serotyping ist der in der Routine haeufigere Fall,
 // etwa bei Salmonellen.
-* $sct#264788002 "Biotyping (qualifier value)"
-* $sct#258075003 "Serotyping (qualifier value)"
+* $sct#264788002 "Biotyping"
+* $sct#258075003 "Serotyping"
 
 // FEHLT IN SNOMED, im Datenmodell angefordert: "Targeted rapid biochemical
 // microbial detection technique" fuer die manuelle biochemische Identifizierung

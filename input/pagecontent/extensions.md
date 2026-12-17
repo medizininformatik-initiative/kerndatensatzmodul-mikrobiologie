@@ -39,7 +39,8 @@ use it.
 
 [mii-ex-mikrobio-bebruetung](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
 gives how long and at which temperature a culture was incubated: `dauer` as a
-`Duration`, `temperatur` as a `Range` in °C, both optional. It sits on the
+`Duration`, `temperatur` as a `Range` in °C, both optional. A single set
+temperature goes into `low` and `high` alike, e.g. 36 °C as 36–36 °C. It sits on the
 Observation for the same reason as the stain: one specimen is often cultured
 several times under different conditions. With a negative result the duration
 states after how long nothing grew.
@@ -49,16 +50,11 @@ use it, the latter for a targeted culture.
 
 ### R5: Triggering observation(s)
 
-[ext-R5-Observation.triggeredBy](StructureDefinition-ext-R5-Observation.triggeredBy.html)
-is **not** an MII extension. It is a copy of the HL7 cross-version extension
-`http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy`,
-which backports the R5 element `Observation.triggeredBy` to R4, kept under its
-original canonical, publisher and work group.
-
-It is vendored because Simplifier did not support the `xver` packages, which broke
-snapshot generation. Once the module can depend on the package again, this copy is
-removed and the dependency restored — the canonical does not change, so consumers
-are unaffected.
+[ext-R5-Observation.triggeredBy](https://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Observation.triggeredBy.html)
+is **not** an MII extension. It is the HL7 cross-version extension
+`http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy`
+from the package `hl7.fhir.uv.xver-r5.r4` 0.1.0, which backports the R5 element
+`Observation.triggeredBy` to R4.
 
 The module uses it to model the reflex chain: an investigation records the
 investigation that triggered it, with `type = reflex`. See

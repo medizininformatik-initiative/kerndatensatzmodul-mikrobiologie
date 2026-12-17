@@ -15,6 +15,6 @@ Description: "Mikroskopischer Befund als morphologische Gruppe: grampositive Kok
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
-* valueCodeableConcept = $sct#70003006 "Gram-positive cocci in clusters (finding)"
+* valueCodeableConcept = $sct#70003006 "Gram-positive cocci in clusters"
 * method = $sct#278289002 "Microscopy technique"
 * specimen = Reference(mii-exa-mikrobio-probe)

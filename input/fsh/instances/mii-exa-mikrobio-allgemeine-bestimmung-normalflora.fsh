@@ -22,5 +22,5 @@ Description: "Nur Normalflora gewachsen: Urogenitalflora im Mittelstrahlurin, oh
 * effectiveDateTime = "2026-04-03T10:00:00+01:00"
 * valueCodeableConcept = $sct#31021000087105 "Normal urogenital microbiota"
 * interpretation = $sct#23506009 "Normal flora"
-* method = $sct#258083009 "Visual estimation (qualifier value)"
+* method = $sct#258083009 "Visual estimation"
 * specimen = Reference(mii-exa-mikrobio-probe-urin)

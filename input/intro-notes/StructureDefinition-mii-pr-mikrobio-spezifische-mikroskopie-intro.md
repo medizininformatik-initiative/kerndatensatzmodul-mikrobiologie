@@ -36,7 +36,7 @@ The codes of this profile usually name the stain themselves, and it is given in
 `extension[faerbung]` all the same — that is where a consumer reads it, whichever
 code the laboratory chose, and where the concrete variant appears when the code
 names only the class ("Acid fast stain" against Kinyoun). Why it sits on the Observation and not on the specimen is explained
-under [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining).
+under [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining-observation).
 
 ### The amount
 

@@ -5,7 +5,7 @@ Description: "Tests-ValueSet für die phänotypische Empfindlichkeitstestung: LO
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^status = #active
-* ^date = "2023-03-02T00:00:00Z"
+* ^date = "2026-11-27"
 // KEIN exclude DER GENOTYPING-CODES — am 2026-09-10 entschieden, nachdem ein
 // TODO hier die Wiederherstellung vorschlug.
 //

@@ -23,5 +23,5 @@ Description: "Negativer VRE-Nachweis: Der Test auf vancomycinresistente Enteroko
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
 * valueCodeableConcept = $sct#260415000 "Not detected (qualifier value)"
-* method = $sct#70601000052104 "Real-time polymerase chain reaction technique (qualifier value)"
+* method = $sct#70601000052104 "Real-time polymerase chain reaction technique"
 * specimen = Reference(mii-exa-mikrobio-probe)

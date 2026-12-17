@@ -323,24 +323,15 @@ dependencies:
   # R5 cross-version extensions. The SOURCE dropped this pin with the note
   # "re-add once Simplifier supports it - it causes problems in snapshot
   # generation". That constraint was SIMPLIFIER's; on the IG Publisher the pin
-  # works. The module mirrors the R5 extension locally
-  # (StructureDefinition-ext-R5-Observation.triggeredBy), whose bindings point
-  # into this package. Measured 2026-08-25: without it 21 errors
+  # works. Since 2026-12-17 the extension Observation.triggeredBy comes from this
+  # package alone; the module's copy of it is gone (same canonical, same
+  # content). Measured 2026-08-25: without the package 21 errors
   # "A definition could not be found for Canonical URL
   # http://hl7.org/fhir/uv/xver/ValueSet/R5-observation-..."; with it, 0.
   hl7.fhir.uv.xver-r5.r4: 0.1.0
-  # International Patient Summary, current 2.0.1. GATE-A DECISION 2026-09-02.
-  #
-  # This pin used to be a dilemma and no longer is. The old parent
-  # (…kerndatensatz.laborbefund@2026.0.3) bound
-  # results-laboratory-observations-uv-ips, which ships in IPS 1.1.0 only — 2.0.x
-  # renamed it to results-laboratory-PATHOLOGY-observations-uv-ips. Measured:
-  # no pin -> 120 broken links, 2.0.0 -> 120, 2.0.1 -> 120, 1.1.0 -> 0. Pinning
-  # 1.1.0 rendered cleanly but froze an obsolete IPS to hide an upstream defect.
-  #
-  # The parent bump above resolves it: the new module binds the name current IPS
-  # actually ships, so 2.0.1 and a clean render are no longer in conflict.
-  hl7.fhir.uv.ips: 2.0.1
+  # IPS steht seit 2026-12-17 nicht mehr hier: laborbefund 2027.0.0 bringt
+  # hl7.fhir.uv.ips 2.0.1 selbst mit, und dieses Modul nutzt IPS nicht direkt.
+  # Ohne den Pin erzeugt SUSHI dieselbe Ausgabe (gemessen 2026-12-17).
   # Ausdrueckliche Pins statt transitiver Aufloesung, gleiche Versionen wie im
   # Basismodul Labor. Ohne sie lagen beide Pakete DOPPELT im Baum (extensions.r4
   # 5.2.0 und 5.3.0, THO 6.2.0 und 7.3.0), was der Publisher als "multiple
@@ -348,6 +339,10 @@ dependencies:
   # Version gilt.
   hl7.fhir.uv.extensions.r4: 5.4.1
   hl7.terminology.r4: 7.5.0
+  # Meta 2027.0.0 kommt auch ueber base und laborbefund. Der direkte Pin macht es
+  # zur sichtbaren Referenz der HL7-Pins oben (THO, Extensions Pack, CRMI), wie
+  # im Labormodul; scripts/meta-pin-drift.mjs vergleicht diese Pins mit Meta.
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # Traeger von SpecimenCore (MII_PR_Biobank_Specimen_Bioprobe_Core), dem Parent
   # von MII_PR_Mikrobio_Probe. Das Profil ist mit kerndatensatz-basis 2027.0.0 aus
   # dem Biobank-Modul ins Basispaket gewandert, die Canonical ist unveraendert.
@@ -367,10 +362,8 @@ dependencies:
   # de.medizininformatikinitiative.kerndatensatz.meta: 2026.0.0
   # hl7.fhir.uv.xver-r5.r4: 0.1.0                 # the source DELIBERATELY dropped this: its
   #                                               # sushi-config carried the note "re-add once Simplifier
-  #                                               # supports it — it breaks snapshot generation". The module
-  #                                               # mirrors the R5 extension locally instead
-  #                                               # (StructureDefinition-ext-R5-Observation.triggeredBy).
-  #                                               # Re-adding it is a MODELLING decision, out of migration scope.
+  #                                               # supports it — it breaks snapshot generation". Re-added
+  #                                               # above; it alone provides the extension since 2026-12-17.
   # hl7.terminology.r4 und hl7.fhir.uv.extensions.r4 standen hier als
   # Gate-A-Empfehlung (7.3.0 / 5.3.0). Am 2026-09-09 entschieden und oben
   # gesetzt — allerdings auf 7.1.0 / 5.2.0, den Versionen des Basismoduls Labor,

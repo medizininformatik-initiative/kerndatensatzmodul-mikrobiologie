@@ -1,4 +1,3 @@
-<!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Technische-Implementierung/FHIR-Profile/Kultur/Mikroskopie.page.md  -->
 Allgemeine Mikroskopie beschreibt die morphologische Beobachtung von Mikroorganismen in einer Probe mittels mikroskopischer Untersuchung, optional mit Färbetechniken (z. B. Gramfärbung). Das Ergebnis ist eine morphologische Gruppe, keine Spezies.
 
 Sie ist die offene Hälfte der Mikroskopie: Der Code fragt, was zu sehen ist, und
@@ -17,7 +16,7 @@ Stelle auswertbar, unabhängig davon, welchen Code ein Labor wählt.
 `Observation.method` trägt nur noch das Mikroskopieverfahren — bei nativer
 Mikroskopie ohne Färbung die einzige Angabe, die zu machen ist.
 
-<a id="staining"></a>
+<a id="staining-observation"></a>
 
 ### Färbung an der Observation
 

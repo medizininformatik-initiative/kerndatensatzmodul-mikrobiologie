@@ -459,8 +459,6 @@ Example chain, urine culture with *Escherichia coli*:
 
 ### Normal flora
 
-<a id="normal-flora"></a>
-
 Normal flora is reported by the identification, not by the culture, as in the
 model of the HL7 EU Lab Semantic Workgroup. The value is `23506009 |Normal flora|`
 or a more specific child, e.g. `1003772006 |Normal flora of pharynx|`;

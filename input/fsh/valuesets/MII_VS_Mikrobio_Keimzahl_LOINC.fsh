@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Keimzahl [LOINC]"
 Description: "Tests-ValueSet für die Keimzahlbestimmung: LOINC-Codes für die quantitative Bestimmung lebensfähiger Mikroorganismen."
 * insert PR_CS_VS_Version
 * insert Publisher
+* ^date = "2026-11-27"
 * ^status = #active
 // WARUM DIE KEIMZAHL EIN EIGENES PROFIL IST, obwohl das EU-Datenmodell sie in
 // denselben Block zoege. Das Blatt "Molecular techniques" fuehrt einen Block

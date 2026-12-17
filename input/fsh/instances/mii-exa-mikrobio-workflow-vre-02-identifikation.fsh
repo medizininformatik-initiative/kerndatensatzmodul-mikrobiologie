@@ -27,5 +27,5 @@ Description: "Workflow VRE, Schritt 2: Identifizierung des gewachsenen Isolats a
 * extension[triggeredBy-r5].extension[observation].valueReference = Reference(mii-exa-mikrobio-workflow-vre-01-kultur)
 * extension[triggeredBy-r5].extension[type].valueCode = #reflex
 * valueCodeableConcept = $sct#90272000 "Enterococcus faecium"
-* method = $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
+* method = $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
 * specimen = Reference(mii-exa-mikrobio-probe)

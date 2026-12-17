@@ -27,6 +27,6 @@ Description: "Workflow Urin, Schritt 2: Escherichia coli per MALDI-TOF; führt d
 * extension[triggeredBy-r5].extension[observation].valueReference = Reference(mii-exa-mikrobio-workflow-urin-01-kultur)
 * extension[triggeredBy-r5].extension[type].valueCode = #reflex
 * valueCodeableConcept = $sct#112283007 "Escherichia coli"
-* method = $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
+* method = $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
 * hasMember = Reference(mii-exa-mikrobio-workflow-urin-03-keimzahl)
 * specimen = Reference(mii-exa-mikrobio-probe-urin-isolat)

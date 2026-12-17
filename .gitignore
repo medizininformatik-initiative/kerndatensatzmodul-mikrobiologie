@@ -30,6 +30,12 @@ fsh-generated/fsh-index.txt
 /translations/
 # The IG Publisher jar itself — downloaded, version-pinned, never committed.
 publisher.jar
+# HL7 IG Publisher scripts (HL7/ig-publisher-scripts). The publisher reports
+# scripts committed to an IG's root folder as an error; keep local copies out.
+/_build.*
+/_genonce.*
+/_gencontinuous.*
+/_updatePublisher.*
 
 # --- Tooling ---
 node_modules/

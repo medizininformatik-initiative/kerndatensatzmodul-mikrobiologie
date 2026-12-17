@@ -69,7 +69,7 @@ clear which stain or which incubation belongs to which finding.
   [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.html),
   with the codes the HL7 EU Lab Semantic Workgroup uses under
   `Specimen.processing.procedure`; see
-  [Microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining).
+  [Microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining-observation).
 - **Incubation** —
   [`extension[bebruetung]`](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
   on the [General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)

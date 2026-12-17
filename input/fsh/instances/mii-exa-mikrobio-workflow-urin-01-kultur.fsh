@@ -18,6 +18,6 @@ Description: "Workflow Urin, Schritt 1: aerobe Urinkultur mit Wachstum."
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-05-05T08:00:00+01:00"
-* valueCodeableConcept = $sct#365698005 "Organism growth"
+* valueCodeableConcept = $sct#365698005 "Organism growth - finding"
 * method = $sct#703750006 "Aerobic culture"
 * specimen = Reference(mii-exa-mikrobio-probe-urin)
