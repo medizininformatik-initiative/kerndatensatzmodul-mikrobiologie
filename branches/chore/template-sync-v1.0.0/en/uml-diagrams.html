@@ -1,0 +1,493 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>UML Diagrams - MII Implementation Guide Microbiology v2027.0.0-ballot2</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
+     (base ships includes/fragment-css.html as a single comment; it is included
+     in <head> AFTER all base stylesheets, so the linked files win the
+     cascade).
+     Load model (docs/styleguide.md §1/§10): bootstrap-accessibility.css
+     (PayPal Bootstrap Accessibility Plugin v1.0.7, vendored + pinned - §8)
+     patches Bootstrap-3 component styling for accessibility (focus outlines,
+     alert contrast) and loads FIRST so the template's own rules can override;
+     then template-base.css carries the
+     brand-INDEPENDENT rule blocks and always loads; then EXACTLY ONE palette
+     file follows - num-diz.css, the DEFAULT design, unless the consuming IG
+     ships input/data/brand.json with { "design": "mii" } (read as
+     site.data.brand.design via the base's input/data -> _data pre-process),
+     which selects mii.css instead. Only the exact value 'mii' selects the
+     MII design; anything else - including no brand.json at all and unknown
+     values - renders NUM-DIZ. Both palettes declare the same variable set
+     (scripts/brand-switch.test.mjs). -->
+<link href="assets/css/bootstrap-accessibility.css" rel="stylesheet"/>
+<link href="assets/css/template-base.css" rel="stylesheet"/>
+
+<link href="assets/css/num-diz.css" rel="stylesheet"/>
+
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2.3"}
+    h3,h4,h5,h6{--heading-prefix:"2.3"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Branding override for the fhir2.base.template header placeholder
+     (base ships includes/fragment-header.html as a single comment; it is included
+     inside "#segment-header > .container", before the #ig-status block).
+     Language handling: only the asset and its descriptive alt text switch on
+     include.lang (the pattern kerndatensatz-basis uses); no translatable UI
+     strings are hard-coded.
+     Brand handling: the project logo additionally switches on
+     site.data.brand.design (input/data/brand.json in the consuming IG, see
+     docs/styleguide.md §10). Only the exact value 'mii' selects the MII
+     logos - anything else, including no brand.json at all, falls through to
+     the NUM-DIZ default.
+     Two logos, mirroring kerndatensatz-basis: the HL7 FHIR logo (links to the
+     FHIR spec) in #family-nav, and the project logo in #project-nav.
+     fhir-logo-www.png is shipped by fhir2.base.template
+     (content/assets/images/), so it resolves from the inherited assets without
+     shipping it here. -->
+<div id="family-nav">
+  <a id="family-logo" no-external="true" href="https://hl7.org/fhir">
+    <img height="50" alt="HL7 FHIR" src="assets/images/fhir-logo-www.png"/>
+  </a>
+</div>
+<div id="project-nav">
+
+  <a id="project-logo" no-external="true" href="https://www.netzwerk-universitaetsmedizin.de/forschung/num-diz">
+
+    <img height="50" alt="NUM-DIZ (Network of University Medicine — Data Integration Center)" src="assets/images/logo-num-diz-en.svg"/>
+
+  </a>
+
+</div>
+<!-- Font-size control (A / A+ / A++): three reader-selectable levels; level A
+     is the untouched default. Logic in assets/js/font-size-control.js, the
+     zoom mapping + button styling in template-base.css ("font-size control"
+     block). All three buttons read "A" — the button's own font size shows the level; labels are language-neutral; only the aria texts switch
+     on include.lang. REMOVAL: delete this block, the js file and the CSS
+     block - one commit, styleguide §5a. -->
+
+<div class="ig-fontsize" role="group" aria-label="Font size">
+  <button type="button" data-level="0" aria-pressed="true" aria-label="Font size: default">A</button>
+  <button type="button" data-level="1" aria-pressed="false" aria-label="Font size: larger">A</button>
+  <button type="button" data-level="2" aria-pressed="false" aria-label="Font size: largest">A</button>
+</div>
+
+<script src="assets/js/font-size-control.js" defer></script>
+<!-- PayPal Bootstrap Accessibility Plugin v1.0.7 (vendored + pinned, §8):
+     patches the Bootstrap-3 components the publisher renders - navbar
+     dropdowns gain ARIA menu semantics + arrow-key navigation, tab panels
+     (structure-tabs) the full ARIA tabs pattern, alerts live-region
+     announcements. `defer` guarantees it executes AFTER the parser-inserted
+     bootstrap.min.js at the end of the body. Vendored from
+     paypal/bootstrap-accessibility-plugin @ v1.0.7 (the admin-ch fork was
+     evaluated and rejected: 151 commits behind upstream, its 6 deltas are
+     site-specific tab tweaks). REMOVAL: delete this tag, both vendored
+     assets and the fragment-css link - guard test pins the hashes. -->
+<script src="assets/js/bootstrap-accessibility.min.js" defer></script>
+<!-- Back-to-top button: appears after one viewport of scrolling (logic in
+     assets/js/back-to-top.js, styling in template-base.css "back-to-top"
+     block). Rendered here inside #segment-header, which is OUTSIDE the
+     data-fontsize zoom regions, so the fixed button never scales. REMOVAL:
+     this block, the js file and the CSS block - one commit, styleguide §8. -->
+
+<button type="button" class="ig-back-to-top" aria-label="Back to top">↑</button>
+
+<script src="assets/js/back-to-top.js" defer></script>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Microbiology</span>
+            <br/>
+            <span style="display:inline-block;">2027.0.0-ballot2 - ballot
+
+
+
+  Germany
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- Menu in the IG's DEFAULT language (English).
+     The IG Publisher renders the navigation from this file. To translate it,
+     ship a per-language copy at input/translations/<lang>/includes/menu.xml —
+     this is the mechanism the HL7 reference IG FHIR/multi-lang-test-ig uses and
+     the ONLY way to get a TRANSLATED menu: the `menu:` property in
+     sushi-config.yaml generates a single menu.xml that cannot be translated.
+     Rules: keep the href targets identical across languages; dropdown parents
+     must link to a REAL page (href="#" is rejected by the template's menu QA);
+     only one sub-menu level is supported.
+
+     STRUCTURE: this menu implements the TF-KDS-agreed module menu (see
+     docs/page-structure.md for the full structure with cardinalities).
+     Entries marked OPTIONAL (0..1) below may be removed per module — the
+     removal procedure per entry is in docs/optional-pages.md in this
+     repository. Entries without a marker are mandatory (1..1).
+
+     LINK-ONLY ENTRIES (no page of their own):
+     - "Datasets and Descriptions" points at the Logical Models page
+       (logical-models.html) — the module's datasets ARE its logical models.
+       NEITHER Artifacts-Summary anchor is usable for the TF-KDS "Sec.
+       15.0.2" target: the numeric #2 is POSITIONAL (grouping index — wrong
+       section whenever the artifact mix differs from the full standard set),
+       and the browser-generated NAMED AnchorJS anchor
+       (#structures-logical-models) is invisible to the IG Publisher's link
+       validator — it injects a marker anchor into the menu (rendered as an
+       EMPTY menu entry) and logs a broken-link ERROR on every page's QA.
+       Full analysis: docs/page-structure.md, "Datasets and Descriptions".
+     - The four Conformance entries point at the KDS-wide conformance rules of
+       the Meta module (kerndatensatz-meta). INTERIM: the Meta module has no
+       published IG rendering yet (only a CI build with no conformance pages),
+       so these link to the authoritative meta-wiki sections; switch them to
+       the Meta IG's menu entries once a stable rendering exists (Gate item in
+       docs/page-structure.md). -->
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li><a href="index.html">Home</a></li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="guidance.html" class="dropdown-toggle">Guidance<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="guidance.html">Guidance</a></li>
+      <li><a href="researcher-guidance.html">Guidance for Researchers</a></li>
+      <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
+      <li><a href="logical-models.html">Datasets and Descriptions</a></li>
+      <li><a href="uml-diagrams.html">UML Diagrams</a></li>
+      <!-- MIGRATED narrative, re-homed 2026-09-02. These three used to hang under a
+           top-level "Technical Implementation" dropdown that mirrored the Simplifier
+           section tree. That section's index page carried no content of its own, so
+           the level was navigation rather than a page. They are guidance about the
+           profiles, not artefact listings, so Artifacts stays a pure artefact index
+           and these live here. -->
+      <!-- Budget, recounted from this file on 2026-09-10 after "Guidance for
+           Researchers" was added: 7 top-level (limit 8), 9 children here
+           (limit 10), depth 2 (limit 2), 32 entries in total (limit 33). The
+           figures recorded here before were stale by one addition. -->
+      <li><a href="profilauswahl-und-abgrenzung.html">Profile Selection and Delimitation</a></li>
+      <li><a href="interpretation.html">Interpretation</a></li>
+      <li><a href="fhir-profile.html">FHIR Profiles - Modelling Notes</a></li>
+      <li><a href="probe.html">Specimen</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <!-- The parent and the first four entries link to the KDS-wide conformance
+         rules of the Meta module (INTERIM: meta-wiki; see header note). -->
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="security-and-privacy.html">Security and Privacy</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="artifacts.html" class="dropdown-toggle">Artifacts<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="artifacts.html">Artifacts Summary</a></li>
+      <li><a href="profiles.html">Profiles</a></li>
+      <li><a href="extensions.html">Extensions</a></li>
+      <li><a href="capability-statements.html">Capability Statements</a></li>
+      <li><a href="search-parameters.html">Search Parameters</a></li>
+      <li><a href="logical-models.html">Logical Models</a></li>
+      <li><a href="value-sets.html">Value Sets</a></li>
+      <li><a href="code-systems.html">Code Systems</a></li>
+      <li><a href="examples.html">Examples</a></li>
+    </ul>
+  </li>
+  <li><a href="downloads.html">Downloads</a></li>
+  <li><a href="changes.html">Changelog</a></li>
+  <li class="dropdown">
+    <!-- The parent deliberately links the MANDATORY child (Versioning): the
+         Metadata Overview page is optional, and a parent pointing at it would
+         have to be re-targeted when that page is removed. -->
+    <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadata<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="metadata.html">Metadata Overview</a></li>
+      <li><a href="version-history.html">Versioning</a></li>
+    </ul>
+  </li>
+</ul>
+
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+
+
+
+
+<div style="float: var(--ig-right);padding: 8px 0px;" id="language">
+  <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
+  </div>
+  <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
+ 	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+
+    <div><a href="../de/uml-diagrams.html"><img class="flag" src="assets/images/lang-de.png" alt="flag de"/>Deutsch</a></div>
+
+  </div>
+</div>
+
+
+
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>UML Diagrams</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Microbiology - Local Development build (v2027.0.0-ballot2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>UML Diagrams</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
+  <li><a href="#investigation-types" id="markdown-toc-investigation-types">Investigation types</a></li>
+</ul>
+
+</div>
+<!-- markdownlint-disable MD041 -->
+<!-- Source: kerndatensatz-basis input/pagecontent/uml-diagrams.md.
+     German mirror: input/translations/de/pagecontent/uml-diagrams.md. -->
+
+<p>UML overviews of the data models of the <strong>Microbiology</strong> module and their relationships. The editable sources are <code class="language-plaintext highlighter-rouge">input/images-source/*.plantuml</code>; the IG Publisher renders them to SVG during the build, so no rendered image is checked in.</p>
+
+<p>As a more abstract version of the information model, and to make the relations between the domain concepts clearer, UML class diagrams were produced. They serve only to represent the data elements and their descriptions. The data types and cardinalities used are not to be regarded as binding; that is settled conclusively by the FHIR profiles.</p>
+
+<h3 id="overview">Overview</h3>
+
+<p>The microbiological report summarises investigations. All investigations share a common base class derived from the laboratory investigation of the Laboratory module; the domain variants are grouped into four families.</p>
+
+<figure>
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="CLASS" height="762px" preserveAspectRatio="none" style="width:1164px;height:762px;background:#FFFFFF;" version="1.1" viewBox="0 0 1164 762" width="1164px" zoomAndPan="magnify"><defs xmlns="" /><g xmlns=""><!--class Laborbefund--><g class="entity" data-qualified-name="Laborbefund" data-source-line="23" id="ent0002"><rect fill="#90EE90" height="56.2656" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="120.6484" x="921" y="12" /><ellipse cx="936" cy="32.1328" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M938.9688,37.7734 Q938.3906,38.0703 937.75,38.2109 Q937.1094,38.3672 936.4063,38.3672 Q933.9063,38.3672 932.5781,36.7266 Q931.2656,35.0703 931.2656,31.9453 Q931.2656,28.8203 932.5781,27.1641 Q933.9063,25.5078 936.4063,25.5078 Q937.1094,25.5078 937.75,25.6641 Q938.4063,25.8203 938.9688,26.1172 L938.9688,28.8359 Q938.3438,28.2578 937.75,27.9922 Q937.1563,27.7109 936.5313,27.7109 Q935.1875,27.7109 934.5,28.7891 Q933.8125,29.8516 933.8125,31.9453 Q933.8125,34.0391 934.5,35.1172 Q935.1875,36.1797 936.5313,36.1797 Q937.1563,36.1797 937.75,35.9141 Q938.3438,35.6328 938.9688,35.0547 L938.9688,37.7734 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="69.9902" x="959.3291" y="28.1387">&#xab;MII Labor&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="88.6484" x="950" y="43.9639">Laborbefund</text><line style="stroke:#666666;stroke-width:0.5;" x1="922" x2="1040.6484" y1="52.2656" y2="52.2656" /><line style="stroke:#666666;stroke-width:0.5;" x1="922" x2="1040.6484" y1="60.2656" y2="60.2656" /></g><!--class Laboruntersuchung--><g class="entity" data-qualified-name="Laboruntersuchung" data-source-line="24" id="ent0003"><rect fill="#90EE90" height="56.2656" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="168.5615" x="541" y="150" /><ellipse cx="556" cy="170.1328" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M558.9688,175.7734 Q558.3906,176.0703 557.75,176.2109 Q557.1094,176.3672 556.4063,176.3672 Q553.9063,176.3672 552.5781,174.7266 Q551.2656,173.0703 551.2656,169.9453 Q551.2656,166.8203 552.5781,165.1641 Q553.9063,163.5078 556.4063,163.5078 Q557.1094,163.5078 557.75,163.6641 Q558.4063,163.8203 558.9688,164.1172 L558.9688,166.8359 Q558.3438,166.2578 557.75,165.9922 Q557.1563,165.7109 556.5313,165.7109 Q555.1875,165.7109 554.5,166.7891 Q553.8125,167.8516 553.8125,169.9453 Q553.8125,172.0391 554.5,173.1172 Q555.1875,174.1797 556.5313,174.1797 Q557.1563,174.1797 557.75,173.9141 Q558.3438,173.6328 558.9688,173.0547 L558.9688,175.7734 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="69.9902" x="603.2856" y="166.1387">&#xab;MII Labor&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="136.5615" x="570" y="181.9639">Laboruntersuchung</text><line style="stroke:#666666;stroke-width:0.5;" x1="542" x2="708.5615" y1="190.2656" y2="190.2656" /><line style="stroke:#666666;stroke-width:0.5;" x1="542" x2="708.5615" y1="198.2656" y2="198.2656" /></g><!--class Patient--><g class="entity" data-qualified-name="Patient" data-source-line="27" id="ent0004"><rect fill="#F5F5F5" height="48" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="81.376" x="918" y="573" /><ellipse cx="933" cy="589" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M935.9688,594.6406 Q935.3906,594.9375 934.75,595.0781 Q934.1094,595.2344 933.4063,595.2344 Q930.9063,595.2344 929.5781,593.5938 Q928.2656,591.9375 928.2656,588.8125 Q928.2656,585.6875 929.5781,584.0313 Q930.9063,582.375 933.4063,582.375 Q934.1094,582.375 934.75,582.5313 Q935.4063,582.6875 935.9688,582.9844 L935.9688,585.7031 Q935.3438,585.125 934.75,584.8594 Q934.1563,584.5781 933.5313,584.5781 Q932.1875,584.5781 931.5,585.6563 Q930.8125,586.7188 930.8125,588.8125 Q930.8125,590.9063 931.5,591.9844 Q932.1875,593.0469 933.5313,593.0469 Q934.1563,593.0469 934.75,592.7813 Q935.3438,592.5 935.9688,591.9219 L935.9688,594.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49.376" x="947" y="593.8467">Patient</text><line style="stroke:#666666;stroke-width:0.5;" x1="919" x2="998.376" y1="605" y2="605" /><line style="stroke:#666666;stroke-width:0.5;" x1="919" x2="998.376" y1="613" y2="613" /></g><!--class Probenmaterial--><g class="entity" data-qualified-name="Probenmaterial" data-source-line="28" id="ent0005"><rect fill="#F5F5F5" height="56.2656" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="139.5703" x="1017.5" y="569" /><ellipse cx="1032.5" cy="589.1328" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M1035.4688,594.7734 Q1034.8906,595.0703 1034.25,595.2109 Q1033.6094,595.3672 1032.9063,595.3672 Q1030.4063,595.3672 1029.0781,593.7266 Q1027.7656,592.0703 1027.7656,588.9453 Q1027.7656,585.8203 1029.0781,584.1641 Q1030.4063,582.5078 1032.9063,582.5078 Q1033.6094,582.5078 1034.25,582.6641 Q1034.9063,582.8203 1035.4688,583.1172 L1035.4688,585.8359 Q1034.8438,585.2578 1034.25,584.9922 Q1033.6563,584.7109 1033.0313,584.7109 Q1031.6875,584.7109 1031,585.7891 Q1030.3125,586.8516 1030.3125,588.9453 Q1030.3125,591.0391 1031,592.1172 Q1031.6875,593.1797 1033.0313,593.1797 Q1033.6563,593.1797 1034.25,592.9141 Q1034.8438,592.6328 1035.4688,592.0547 L1035.4688,594.7734 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="74.0391" x="1063.2656" y="585.1387">&#xab;Specimen&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107.5703" x="1046.5" y="600.9639">Probenmaterial</text><line style="stroke:#666666;stroke-width:0.5;" x1="1018.5" x2="1156.0703" y1="609.2656" y2="609.2656" /><line style="stroke:#666666;stroke-width:0.5;" x1="1018.5" x2="1156.0703" y1="617.2656" y2="617.2656" /></g><!--class Befund--><g class="entity" data-qualified-name="Befund" data-source-line="31" id="ent0006"><rect fill="#F5F5F5" height="145.7813" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="307.8184" x="827.5" y="105" /><ellipse cx="952.2695" cy="121" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M955.2383,126.6406 Q954.6602,126.9375 954.0195,127.0781 Q953.3789,127.2344 952.6758,127.2344 Q950.1758,127.2344 948.8477,125.5938 Q947.5352,123.9375 947.5352,120.8125 Q947.5352,117.6875 948.8477,116.0313 Q950.1758,114.375 952.6758,114.375 Q953.3789,114.375 954.0195,114.5313 Q954.6758,114.6875 955.2383,114.9844 L955.2383,117.7031 Q954.6133,117.125 954.0195,116.8594 Q953.4258,116.5781 952.8008,116.5781 Q951.457,116.5781 950.7695,117.6563 Q950.082,118.7188 950.082,120.8125 Q950.082,122.9063 950.7695,123.9844 Q951.457,125.0469 952.8008,125.0469 Q953.4258,125.0469 954.0195,124.7813 Q954.6133,124.5 955.2383,123.9219 L955.2383,126.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49.7793" x="972.7695" y="125.8467">Befund</text><line style="stroke:#666666;stroke-width:0.5;" x1="828.5" x2="1134.3184" y1="137" y2="137" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="177.707" x="833.5" y="153.9951">Befund-ID: Identifier[1..*]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="109.4502" x="833.5" y="170.292">Status: Code[1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="241.0488" x="833.5" y="186.5889">Befundtyp: CodeableConcept[0..*]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="285.4072" x="833.5" y="202.8857">Klinischer Bezugszeitpunkt: Zeitpunkt[1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="261.2217" x="833.5" y="219.1826">Quelle Bezugszeitpunkt: Coding[0..1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="295.8184" x="833.5" y="235.4795">Dokumentationszeitpunkt: Zeitpunkt[0..1]</text><line style="stroke:#666666;stroke-width:0.5;" x1="828.5" x2="1134.3184" y1="242.7813" y2="242.7813" /></g><!--class Untersuchung--><g class="entity" data-qualified-name="Untersuchung" data-source-line="40" id="ent0007"><rect fill="#F5F5F5" height="194.6719" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="402.6328" x="424" y="288" /><ellipse cx="571.8921" cy="304" fill="#A9DCDF" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M572.0015,299.3438 L570.8452,304.4219 L573.1733,304.4219 L572.0015,299.3438 Z M570.5171,297.1094 L573.5015,297.1094 L576.8608,309.5 L574.4077,309.5 L573.6421,306.4375 L570.3608,306.4375 L569.6108,309.5 L567.1733,309.5 L570.5171,297.1094 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="98.3486" x="592.3921" y="308.8467">Untersuchung</text><line style="stroke:#666666;stroke-width:0.5;" x1="425" x2="825.6328" y1="320" y2="320" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="233.5703" x="430" y="336.9951">Untersuchungs-ID: Identifier[1..*]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="109.4502" x="430" y="353.292">Status: Code[1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292.1133" x="430" y="369.5889">Untersuchungscode: CodeableConcept[1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="268.0234" x="430" y="385.8857">Untersuchungszeitpunkt: Zeitpunkt[1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="316.2441" x="430" y="402.1826">Quelle Untersuchungszeitpunkt: Coding[0..1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="295.8184" x="430" y="418.4795">Dokumentationszeitpunkt: Zeitpunkt[0..1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="338.8369" x="430" y="434.7764">Untersuchungsmethode: CodeableConcept[0..1]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="390.6328" x="430" y="451.0732">Interpretationsbeeinflussende Eigenschaft: Coding[0..*]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="130.375" x="430" y="467.3701">Hinweis: Text[0..*]</text><line style="stroke:#666666;stroke-width:0.5;" x1="425" x2="825.6328" y1="474.6719" y2="474.6719" /></g><!--class Kultur--><g class="entity" data-qualified-name="Kultur" data-source-line="52" id="ent0008"><rect fill="#F5F5F5" height="154.0469" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="165.3438" x="6" y="520" /><ellipse cx="21" cy="540.1328" fill="#A9DCDF" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M21.1094,535.4766 L19.9531,540.5547 L22.2813,540.5547 L21.1094,535.4766 Z M19.625,533.2422 L22.6094,533.2422 L25.9688,545.6328 L23.5156,545.6328 L22.75,542.5703 L19.4688,542.5703 L18.7188,545.6328 L16.2813,545.6328 L19.625,533.2422 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="137.3438" x="33" y="536.1387">&#xab;Untersuchungsarten&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="42.0615" x="80.6411" y="551.9639">Kultur</text><line style="stroke:#666666;stroke-width:0.5;" x1="7" x2="170.3438" y1="560.2656" y2="560.2656" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124.9951" x="12" y="577.2607">Allgemeine Kultur</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83.7539" x="12" y="593.5576">Mikroskopie</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="96.8789" x="12" y="609.8545">Bartlett Score</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="95.1768" x="12" y="626.1514">Nugent Score</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="64.0117" x="12" y="642.4482">Keimzahl</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108.3975" x="12" y="658.7451">Empfindlichkeit</text><line style="stroke:#666666;stroke-width:0.5;" x1="7" x2="170.3438" y1="666.0469" y2="666.0469" /></g><!--class Bestimmung--><g class="entity" data-qualified-name="Bestimmung" data-source-line="61" id="ent0009"><rect fill="#F5F5F5" height="105.1563" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="184.1699" x="189.5" y="544.5" /><ellipse cx="212.9718" cy="564.6328" fill="#A9DCDF" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M213.0812,559.9766 L211.9249,565.0547 L214.253,565.0547 L213.0812,559.9766 Z M211.5968,557.7422 L214.5812,557.7422 L217.9405,570.1328 L215.4874,570.1328 L214.7218,567.0703 L211.4405,567.0703 L210.6905,570.1328 L208.253,570.1328 L211.5968,557.7422 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="137.3438" x="226.8544" y="560.6387">&#xab;Untersuchungsarten&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="88.7988" x="251.1269" y="576.4639">Bestimmung</text><line style="stroke:#666666;stroke-width:0.5;" x1="190.5" x2="372.6699" y1="584.7656" y2="584.7656" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171.7324" x="195.5" y="601.7607">Allgemeine Bestimmung</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172.1699" x="195.5" y="618.0576">Spezifische Bestimmung</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="54.0176" x="195.5" y="634.3545">Ct-Wert</text><line style="stroke:#666666;stroke-width:0.5;" x1="190.5" x2="372.6699" y1="641.6563" y2="641.6563" /></g><!--class WeitereEigenschaften--><g class="entity" data-qualified-name="WeitereEigenschaften" data-source-line="67" id="ent0010"><rect fill="#F5F5F5" height="154.0469" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="297.4209" x="392" y="520" /><ellipse cx="457.0986" cy="540.1328" fill="#A9DCDF" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M457.208,535.4766 L456.0518,540.5547 L458.3799,540.5547 L457.208,535.4766 Z M455.7236,533.2422 L458.708,533.2422 L462.0674,545.6328 L459.6143,545.6328 L458.8486,542.5703 L455.5674,542.5703 L454.8174,545.6328 L452.3799,545.6328 L455.7236,533.2422 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="137.3438" x="488.2886" y="536.1387">&#xab;Untersuchungsarten&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="158.7236" x="477.5986" y="551.9639">Weitere Eigenschaften</text><line style="stroke:#666666;stroke-width:0.5;" x1="393" x2="688.4209" y1="560.2656" y2="560.2656" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.2461" x="398" y="577.2607">Virulenzfaktor</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="285.4209" x="398" y="593.5576">Resistenzmechanismen / Determinanten</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="93.0303" x="398" y="609.8545">MRGN-Klasse</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183.3057" x="398" y="626.1514">Resistenzkategorie-Status</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227.6982" x="398" y="642.4482">Voraussichtliche Empfindlichkeit</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="54.0859" x="398" y="658.7451">Avidit&#xe4;t</text><line style="stroke:#666666;stroke-width:0.5;" x1="393" x2="688.4209" y1="666.0469" y2="666.0469" /></g><!--class QuantitativeTests--><g class="entity" data-qualified-name="QuantitativeTests" data-source-line="76" id="ent0011"><rect fill="#F5F5F5" height="105.1563" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="191.7783" x="707.5" y="544.5" /><ellipse cx="734.3956" cy="564.6328" fill="#A9DCDF" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M734.5049,559.9766 L733.3487,565.0547 L735.6768,565.0547 L734.5049,559.9766 Z M733.0206,557.7422 L736.0049,557.7422 L739.3643,570.1328 L736.9112,570.1328 L736.1456,567.0703 L732.8643,567.0703 L732.1143,570.1328 L729.6768,570.1328 L733.0206,557.7422 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="137.3438" x="749.039" y="560.6387">&#xab;Untersuchungsarten&#xbb;</text><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="128.7617" x="753.33" y="576.4639">Quantitative Tests</text><line style="stroke:#666666;stroke-width:0.5;" x1="708.5" x2="898.2783" y1="584.7656" y2="584.7656" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="179.7783" x="713.5" y="601.7607">Antigen-/Antik&#xf6;rper-Tests</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="32.2998" x="713.5" y="618.0576">Titer</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172.9902" x="713.5" y="634.3545">Molekulare Pathogenlast</text><line style="stroke:#666666;stroke-width:0.5;" x1="708.5" x2="898.2783" y1="641.6563" y2="641.6563" /></g><g class="link" data-entity-1="ent0002" data-entity-2="ent0006" data-link-type="extension" id="lnk12"><polygon fill="none" points="981.5,68.1948,975.5,86.1948,987.5,86.1948,981.5,68.1948" style="stroke:#666666;stroke-width:1;" /><path d="M981.5,86.1948 C981.5,96.892 981.5,91.7271 981.5,104.7706" fill="none" style="stroke:#666666;stroke-width:1;" /></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0007" data-link-type="extension" id="lnk13"><polygon fill="none" points="625.5,206.2888,619.5,224.2888,631.5,224.2888,625.5,206.2888" style="stroke:#666666;stroke-width:1;" /><path d="M625.5,224.2888 C625.5,245.3605 625.5,257.8688 625.5,287.7052" fill="none" style="stroke:#666666;stroke-width:1;" /></g><g class="link" data-entity-1="ent0006" data-entity-2="ent0007" data-link-type="association" id="lnk14"><path d="M856.7384,251.0183 C836.0944,262.935 814.398,275.4591 792.9083,287.864" fill="none" style="stroke:#666666;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="768.9083" y="283.9309">0..*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8.271" x="847.7384" y="264.0852">1</text></g><g class="link" data-entity-1="ent0006" data-entity-2="ent0004" data-link-type="association" id="lnk15"><path d="M977.52,251.1598 C972.2228,347.1999 963.1349,511.9671 959.787,572.6656" fill="none" style="stroke:#666666;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8.271" x="950.787" y="568.7325">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="953.52" y="264.2267">0..*</text></g><g class="link" data-entity-1="ent0006" data-entity-2="ent0005" data-link-type="association" id="lnk16"><path d="M999.8428,251.1598 C1023.7226,345.1019 1064.3176,504.8013 1080.5199,568.5406" fill="none" style="stroke:#666666;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="1056.5199" y="564.6075">0..*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="1000.8428" y="264.2267">0..*</text></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0004" data-link-type="association" id="lnk17"><path d="M827.332,464.6717 C856.2149,480.5743 884.2948,498.9906 908.5,520 C925.4371,534.7009 938.9685,556.4765 947.6613,572.9552" fill="none" style="stroke:#666666;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8.271" x="938.6613" y="569.0221">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="828.332" y="460.7386">0..*</text></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0005" data-link-type="association" id="lnk18"><path d="M827.1964,438.7624 C887.9508,459.1771 953.145,486.0067 1008.5,520 C1029.7452,533.0466 1049.9339,552.6419 1064.5842,568.6674" fill="none" style="stroke:#666666;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8.271" x="1055.5842" y="564.7343">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="828.1964" y="434.8293">0..*</text></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0007" data-link-type="association" id="lnk19"><path d="M827.2214,370.9216 C838.3678,374.4667 845,379.3262 845,385.5 C845,391.6738 838.3678,396.5333 827.2214,400.0784" fill="none" style="stroke:#666666;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="104.019" x="847" y="390.0669">ausgel&#xf6;st durch</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="828.2214" y="413.1453">0..*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23.0356" x="828.2214" y="366.9885">0..*</text></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0008" data-link-type="extension" id="lnk20"><polygon fill="none" points="423.8607,428.7721,404.9209,427.6381,408.0284,439.2287,423.8607,428.7721" style="stroke:#666666;stroke-width:1;" /><path d="M406.4747,433.4334 C327.767,454.5354 255.8995,479.6906 180.5,520 C177.3941,521.6605 174.2949,523.4356 171.2154,525.3027" fill="none" style="stroke:#666666;stroke-width:1;" /></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0009" data-link-type="extension" id="lnk21"><polygon fill="none" points="443.0322,483.0328,424.4565,486.8984,430.491,497.2707,443.0322,483.0328" style="stroke:#666666;stroke-width:1;" /><path d="M427.4737,492.0846 C406.8028,504.1107 401.8042,507.5249 382.5,520 C370.8886,527.5037 358.8754,535.917 347.3614,544.3376" fill="none" style="stroke:#666666;stroke-width:1;" /></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0010" data-link-type="extension" id="lnk22"><polygon fill="none" points="586.2345,483.2779,573.9074,497.7015,585.027,502.2131,586.2345,483.2779" style="stroke:#666666;stroke-width:1;" /><path d="M579.4672,499.9573 C574.5083,512.1795 576.2577,507.8679 571.4528,519.7105" fill="none" style="stroke:#666666;stroke-width:1;" /></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0011" data-link-type="extension" id="lnk23"><polygon fill="none" points="707.7265,483.2779,714.8089,500.8801,723.9538,493.1102,707.7265,483.2779" style="stroke:#666666;stroke-width:1;" /><path d="M719.3814,496.9952 C737.3265,518.116 743.9862,525.9543 759.7292,544.4833" fill="none" style="stroke:#666666;stroke-width:1;" /></g><g class="legend" data-source-line="99"><rect fill="#DDDDDD" height="62.8906" rx="7.5" ry="7.5" style="stroke:#000000;stroke-width:1;" width="299.5635" x="12" y="680" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="4.874" x="17" y="699.9951">&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="67.416" x="39.6748" y="699.9951">Legende</text><rect fill="#F5F5F5" height="16.2969" style="stroke:none;stroke-width:1;" width="17.8008" x="17" y="703.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="17.8008" x="17" y="716.292">&#xa0;&#xa0;&#xa0;&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="262.8623" x="39.251" y="716.292">abgeleitet aus FHIR-Kernspezifikation</text><rect fill="#90EE90" height="16.2969" style="stroke:none;stroke-width:1;" width="17.8008" x="17" y="719.5938" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="17.8008" x="17" y="732.5889">&#xa0;&#xa0;&#xa0;&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="163.3652" x="39.251" y="732.5889">andere MII KDS-Module</text><line style="stroke:#000000;stroke-width:1;" x1="17" x2="306.5635" y1="687" y2="687" /><line style="stroke:#000000;stroke-width:1;" x1="17" x2="306.5635" y1="703.2969" y2="703.2969" /><line style="stroke:#000000;stroke-width:1;" x1="17" x2="306.5635" y1="719.5938" y2="719.5938" /><line style="stroke:#000000;stroke-width:1;" x1="17" x2="306.5635" y1="735.8906" y2="735.8906" /><line style="stroke:#000000;stroke-width:1;" x1="17" x2="17" y1="687" y2="735.8906" /><line style="stroke:#000000;stroke-width:1;" x1="34.8008" x2="34.8008" y1="687" y2="735.8906" /><line style="stroke:#000000;stroke-width:1;" x1="306.5635" x2="306.5635" y1="687" y2="735.8906" /></g></g></svg>
+<figcaption>Information model of the Microbiology module: report, the abstract investigation and the four families of investigation types.</figcaption>
+</figure>
+
+<p>The diagram is vector graphics and scales without loss; its <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/images-source/mii-mikrobio-informationsmodell.plantuml">source</a> is in the repository.</p>
+
+<h3 id="investigation-types">Investigation types</h3>
+
+<p>The individual investigation types with the investigation code used, the result and the method. The common statements from the base class <em>Investigation</em> are not repeated here.</p>
+
+<figure>
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="CLASS" height="1193px" preserveAspectRatio="none" style="width:1629px;height:1193px;background:#FFFFFF;" version="1.1" viewBox="0 0 1629 1193" width="1629px" zoomAndPan="magnify"><defs xmlns="" /><g xmlns=""><!--cluster Kultur--><g class="cluster" data-qualified-name="Kultur" data-source-line="36" id="ent0002"><path d="M82.5,12 L132.6777,12 A3.75,3.75 0 0 1 135.1777,14.5 L142.1777,34.2969 L1265.5,34.2969 A2.5,2.5 0 0 1 1268,36.7969 L1268,439.5 A2.5,2.5 0 0 1 1265.5,442 L82.5,442 A2.5,2.5 0 0 1 80,439.5 L80,14.5 A2.5,2.5 0 0 1 82.5,12" fill="#FFFFFF" style="stroke:#999999;stroke-width:1.5;" /><line style="stroke:#999999;stroke-width:1.5;" x1="80" x2="142.1777" y1="34.2969" y2="34.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="49.1777" x="84" y="26.9951">Kultur</text></g><!--cluster Bestimmung--><g class="cluster" data-qualified-name="Bestimmung" data-source-line="78" id="ent0014"><path d="M111.5,450 L211.6211,450 A3.75,3.75 0 0 1 214.1211,452.5 L221.1211,472.2969 L1469.5,472.2969 A2.5,2.5 0 0 1 1472,474.7969 L1472,595.5 A2.5,2.5 0 0 1 1469.5,598 L111.5,598 A2.5,2.5 0 0 1 109,595.5 L109,452.5 A2.5,2.5 0 0 1 111.5,450" fill="#FFFFFF" style="stroke:#999999;stroke-width:1.5;" /><line style="stroke:#999999;stroke-width:1.5;" x1="109" x2="221.1211" y1="472.2969" y2="472.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="99.1211" x="113" y="464.9951">Bestimmung</text></g><!--cluster Weitere Eigenschaften--><g class="cluster" data-qualified-name="Weitere Eigenschaften" data-source-line="99" id="ent0020"><path d="M45.5,606 L225.834,606 A3.75,3.75 0 0 1 228.334,608.5 L235.334,628.2969 L1437.5,628.2969 A2.5,2.5 0 0 1 1440,630.7969 L1440,884.5 A2.5,2.5 0 0 1 1437.5,887 L45.5,887 A2.5,2.5 0 0 1 43,884.5 L43,608.5 A2.5,2.5 0 0 1 45.5,606" fill="#FFFFFF" style="stroke:#999999;stroke-width:1.5;" /><line style="stroke:#999999;stroke-width:1.5;" x1="43" x2="235.334" y1="628.2969" y2="628.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="179.334" x="47" y="620.9951">Weitere Eigenschaften</text></g><!--cluster Quantitative Tests--><g class="cluster" data-qualified-name="Quantitative Tests" data-source-line="139" id="ent0034"><path d="M16.5,895 L163.8027,895 A3.75,3.75 0 0 1 166.3027,897.5 L173.3027,917.2969 L1619.5,917.2969 A2.5,2.5 0 0 1 1622,919.7969 L1622,1024.5 A2.5,2.5 0 0 1 1619.5,1027 L16.5,1027 A2.5,2.5 0 0 1 14,1024.5 L14,897.5 A2.5,2.5 0 0 1 16.5,895" fill="#FFFFFF" style="stroke:#999999;stroke-width:1.5;" /><line style="stroke:#999999;stroke-width:1.5;" x1="14" x2="173.3027" y1="917.2969" y2="917.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="146.3027" x="18" y="909.9951">Quantitative Tests</text></g><g class="entity" data-qualified-name="N" data-source-line="168" id="ent0043"><path d="M104,1055 L104,1186.0625 A0,0 0 0 0 104,1186.0625 L520.1353,1186.0625 A0,0 0 0 0 520.1353,1186.0625 L520.1353,1065 L510.1353,1055 L316,1055 L312,1019.1428 L308,1055 L104,1055 A0,0 0 0 0 104,1055" fill="#FAFAFA" style="stroke:#999999;stroke-width:0.5;" /><path d="M510.1353,1055 L510.1353,1065 L520.1353,1065 L510.1353,1055" fill="#FAFAFA" style="stroke:#999999;stroke-width:0.5;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="385.4551" x="110" y="1072.0669">Alle Untersuchungsarten erben die gemeinsamen Angaben</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="395.1353" x="110" y="1087.1997">(Identifikation, Status, Zeitpunkte, Probenbezug, ausl&#xf6;sende</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="124.4141" x="110" y="1102.3325">Untersuchung) von</text><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="103.0225" x="238.5464" y="1102.3325">Untersuchung</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="4.1323" x="341.5688" y="1102.3325">.</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="4.1323" x="110" y="1117.4653">&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="241.2808" x="110" y="1132.5981">ValueSet-Namen ohne das Pr&#xe4;fix</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="4.1323" x="351.2808" y="1132.5981">&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacing" textLength="111.0015" x="355.4131" y="1132.5981">MII_VS_Mikrobio_</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="4.1323" x="110" y="1147.731">&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="389.3652" x="110" y="1162.8638">Ein unbestimmbares Ergebnis wird nicht &#xfc;ber das Ergebnis,</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="86.7661" x="110" y="1177.9966">sondern &#xfc;ber</text><text fill="#000000" font-family="sans-serif" font-size="13" font-style="italic" lengthAdjust="spacing" textLength="122.4971" x="200.8984" y="1177.9966">dataAbsentReason</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="73.4233" x="327.5278" y="1177.9966">abgebildet.</text></g><!--class AllgemeineKultur--><g class="entity" data-qualified-name="Kultur.AllgemeineKultur" data-source-line="37" id="ent0003"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="408.0127" x="88" y="39" /><ellipse cx="225.2588" cy="55" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M228.2275,60.6406 Q227.6494,60.9375 227.0088,61.0781 Q226.3682,61.2344 225.665,61.2344 Q223.165,61.2344 221.8369,59.5938 Q220.5244,57.9375 220.5244,54.8125 Q220.5244,51.6875 221.8369,50.0313 Q223.165,48.375 225.665,48.375 Q226.3682,48.375 227.0088,48.5313 Q227.665,48.6875 228.2275,48.9844 L228.2275,51.7031 Q227.6025,51.125 227.0088,50.8594 Q226.415,50.5781 225.79,50.5781 Q224.4463,50.5781 223.7588,51.6563 Q223.0713,52.7188 223.0713,54.8125 Q223.0713,56.9063 223.7588,57.9844 Q224.4463,59.0469 225.79,59.0469 Q226.415,59.0469 227.0088,58.7813 Q227.6025,58.5 228.2275,57.9219 L228.2275,60.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124.9951" x="245.7588" y="59.8467">Allgemeine Kultur</text><line style="stroke:#666666;stroke-width:0.5;" x1="89" x2="495.0127" y1="71" y2="71" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151.1494" x="94" y="87.9951">Code: LOINC 11475-1</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396.0127" x="94" y="104.292">Ergebnis: CodeableConcept &#x2014; Kultur_Ergebnis_SNOMED</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="335.0361" x="94" y="120.5889">Methode: Allgemeine_Kultur_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="89" x2="495.0127" y1="127.8906" y2="127.8906" /></g><!--class Mikroskopie--><g class="entity" data-qualified-name="Kultur.Mikroskopie" data-source-line="42" id="ent0004"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="452.5215" x="806.5" y="39" /><ellipse cx="986.6338" cy="55" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M989.6025,60.6406 Q989.0244,60.9375 988.3838,61.0781 Q987.7432,61.2344 987.04,61.2344 Q984.54,61.2344 983.2119,59.5938 Q981.8994,57.9375 981.8994,54.8125 Q981.8994,51.6875 983.2119,50.0313 Q984.54,48.375 987.04,48.375 Q987.7432,48.375 988.3838,48.5313 Q989.04,48.6875 989.6025,48.9844 L989.6025,51.7031 Q988.9775,51.125 988.3838,50.8594 Q987.79,50.5781 987.165,50.5781 Q985.8213,50.5781 985.1338,51.6563 Q984.4463,52.7188 984.4463,54.8125 Q984.4463,56.9063 985.1338,57.9844 Q985.8213,59.0469 987.165,59.0469 Q987.79,59.0469 988.3838,58.7813 Q988.9775,58.5 989.6025,57.9219 L989.6025,60.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83.7539" x="1007.1338" y="59.8467">Mikroskopie</text><line style="stroke:#666666;stroke-width:0.5;" x1="807.5" x2="1258.0215" y1="71" y2="71" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="160.0566" x="812.5" y="87.9951">Code: LOINC 105059-0</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="440.5215" x="812.5" y="104.292">Ergebnis: CodeableConcept &#x2014; Morphologie_Ergebnis_SNOMED</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="294.0615" x="812.5" y="120.5889">Methode: Morphologie_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="807.5" x2="1258.0215" y1="127.8906" y2="127.8906" /></g><!--class BartlettScore--><g class="entity" data-qualified-name="Kultur.BartlettScore" data-source-line="47" id="ent0005"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="378.4473" x="88" y="180" /><ellipse cx="224.5342" cy="196" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M227.5029,201.6406 Q226.9248,201.9375 226.2842,202.0781 Q225.6436,202.2344 224.9404,202.2344 Q222.4404,202.2344 221.1123,200.5938 Q219.7998,198.9375 219.7998,195.8125 Q219.7998,192.6875 221.1123,191.0313 Q222.4404,189.375 224.9404,189.375 Q225.6436,189.375 226.2842,189.5313 Q226.9404,189.6875 227.5029,189.9844 L227.5029,192.7031 Q226.8779,192.125 226.2842,191.8594 Q225.6904,191.5781 225.0654,191.5781 Q223.7217,191.5781 223.0342,192.6563 Q222.3467,193.7188 222.3467,195.8125 Q222.3467,197.9063 223.0342,198.9844 Q223.7217,200.0469 225.0654,200.0469 Q225.6904,200.0469 226.2842,199.7813 Q226.8779,199.5 227.5029,198.9219 L227.5029,201.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="96.8789" x="245.0342" y="200.8467">Bartlett Score</text><line style="stroke:#666666;stroke-width:0.5;" x1="89" x2="465.4473" y1="212" y2="212" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151.1494" x="94" y="228.9951">Code: LOINC 75371-5</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="366.4473" x="94" y="245.292">Ergebnis: CodeableConcept &#x2014; Bartlett_Score_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="305.1904" x="94" y="261.5889">Methode: SNOMED 702661004 Mikroskopie</text><line style="stroke:#666666;stroke-width:0.5;" x1="89" x2="465.4473" y1="268.8906" y2="268.8906" /></g><!--class NugentScore--><g class="entity" data-qualified-name="Kultur.NugentScore" data-source-line="52" id="ent0006"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="341.998" x="484" y="180" /><ellipse cx="603.1606" cy="196" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M606.1294,201.6406 Q605.5513,201.9375 604.9106,202.0781 Q604.27,202.2344 603.5669,202.2344 Q601.0669,202.2344 599.7388,200.5938 Q598.4263,198.9375 598.4263,195.8125 Q598.4263,192.6875 599.7388,191.0313 Q601.0669,189.375 603.5669,189.375 Q604.27,189.375 604.9106,189.5313 Q605.5669,189.6875 606.1294,189.9844 L606.1294,192.7031 Q605.5044,192.125 604.9106,191.8594 Q604.3169,191.5781 603.6919,191.5781 Q602.3481,191.5781 601.6606,192.6563 Q600.9731,193.7188 600.9731,195.8125 Q600.9731,197.9063 601.6606,198.9844 Q602.3481,200.0469 603.6919,200.0469 Q604.3169,200.0469 604.9106,199.7813 Q605.5044,199.5 606.1294,198.9219 L606.1294,201.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="95.1768" x="623.6606" y="200.8467">Nugent Score</text><line style="stroke:#666666;stroke-width:0.5;" x1="485" x2="824.998" y1="212" y2="212" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="160.0566" x="490" y="228.9951">Code: LOINC 101433-1</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="329.998" x="490" y="245.292">Ergebnis: Messwert &#x2014; Einheit 1, dimensionslos</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="305.1904" x="490" y="261.5889">Methode: SNOMED 702661004 Mikroskopie</text><line style="stroke:#666666;stroke-width:0.5;" x1="485" x2="824.998" y1="268.8906" y2="268.8906" /></g><!--class Keimzahl--><g class="entity" data-qualified-name="Kultur.Keimzahl" data-source-line="57" id="ent0007"><rect fill="#F5F5F5" height="113.1875" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="415.6621" x="844" y="172" /><ellipse cx="1015.5752" cy="188" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M1018.5439,193.6406 Q1017.9658,193.9375 1017.3252,194.0781 Q1016.6846,194.2344 1015.9814,194.2344 Q1013.4814,194.2344 1012.1533,192.5938 Q1010.8408,190.9375 1010.8408,187.8125 Q1010.8408,184.6875 1012.1533,183.0313 Q1013.4814,181.375 1015.9814,181.375 Q1016.6846,181.375 1017.3252,181.5313 Q1017.9814,181.6875 1018.5439,181.9844 L1018.5439,184.7031 Q1017.9189,184.125 1017.3252,183.8594 Q1016.7314,183.5781 1016.1064,183.5781 Q1014.7627,183.5781 1014.0752,184.6563 Q1013.3877,185.7188 1013.3877,187.8125 Q1013.3877,189.9063 1014.0752,190.9844 Q1014.7627,192.0469 1016.1064,192.0469 Q1016.7314,192.0469 1017.3252,191.7813 Q1017.9189,191.5 1018.5439,190.9219 L1018.5439,193.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="64.0117" x="1036.0752" y="192.8467">Keimzahl</text><line style="stroke:#666666;stroke-width:0.5;" x1="845" x2="1258.6621" y1="204" y2="204" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="159.2158" x="850" y="220.9951">Code: Keimzahl_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="403.6621" x="850" y="237.292">Ergebnis: Messwert &#x2014; Einheit: Keimzahl_Einheiten_UCUM</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="372.9004" x="850" y="253.5889">Bewertung: MII Labor Laborergebnis_Semiquantitativ</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="302.5039" x="850" y="269.8857">Methode: SNOMED 410681005 Ausz&#xe4;hlung</text><line style="stroke:#666666;stroke-width:0.5;" x1="845" x2="1258.6621" y1="277.1875" y2="277.1875" /></g><!--class Empfindlichkeit--><g class="entity" data-qualified-name="Kultur.Empfindlichkeit" data-source-line="63" id="ent0008"><rect fill="#F5F5F5" height="113.1875" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="460.0479" x="88" y="321" /><ellipse cx="259.5752" cy="337" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M262.5439,342.6406 Q261.9658,342.9375 261.3252,343.0781 Q260.6846,343.2344 259.9814,343.2344 Q257.4814,343.2344 256.1533,341.5938 Q254.8408,339.9375 254.8408,336.8125 Q254.8408,333.6875 256.1533,332.0313 Q257.4814,330.375 259.9814,330.375 Q260.6846,330.375 261.3252,330.5313 Q261.9814,330.6875 262.5439,330.9844 L262.5439,333.7031 Q261.9189,333.125 261.3252,332.8594 Q260.7314,332.5781 260.1064,332.5781 Q258.7627,332.5781 258.0752,333.6563 Q257.3877,334.7188 257.3877,336.8125 Q257.3877,338.9063 258.0752,339.9844 Q258.7627,341.0469 260.1064,341.0469 Q260.7314,341.0469 261.3252,340.7813 Q261.9189,340.5 262.5439,339.9219 L262.5439,342.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108.3975" x="280.0752" y="341.8467">Empfindlichkeit</text><line style="stroke:#666666;stroke-width:0.5;" x1="89" x2="547.0479" y1="353" y2="353" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="276.6299" x="94" y="369.9951">Code: Empfindlichkeit_Phenotyp_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="448.0479" x="94" y="386.292">Ergebnis: Messwert &#x2014; Einheit: Empfindlichkeit_Einheiten_UCUM</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="179.2861" x="94" y="402.5889">Bewertung: Susceptibility</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="191.8574" x="94" y="418.8857">Norm: Susceptibility_NORM</text><line style="stroke:#666666;stroke-width:0.5;" x1="89" x2="547.0479" y1="426.1875" y2="426.1875" /></g><!--class AllgemeineBestimmung--><g class="entity" data-qualified-name="Bestimmung.AllgemeineBestimmung" data-source-line="79" id="ent0015"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="401.6553" x="117" y="485" /><ellipse cx="227.7114" cy="501" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M230.6802,506.6406 Q230.1021,506.9375 229.4614,507.0781 Q228.8208,507.2344 228.1177,507.2344 Q225.6177,507.2344 224.2896,505.5938 Q222.9771,503.9375 222.9771,500.8125 Q222.9771,497.6875 224.2896,496.0313 Q225.6177,494.375 228.1177,494.375 Q228.8208,494.375 229.4614,494.5313 Q230.1177,494.6875 230.6802,494.9844 L230.6802,497.7031 Q230.0552,497.125 229.4614,496.8594 Q228.8677,496.5781 228.2427,496.5781 Q226.8989,496.5781 226.2114,497.6563 Q225.5239,498.7188 225.5239,500.8125 Q225.5239,502.9063 226.2114,503.9844 Q226.8989,505.0469 228.2427,505.0469 Q228.8677,505.0469 229.4614,504.7813 Q230.0552,504.5 230.6802,503.9219 L230.6802,506.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171.7324" x="248.2114" y="505.8467">Allgemeine Bestimmung</text><line style="stroke:#666666;stroke-width:0.5;" x1="118" x2="517.6553" y1="517" y2="517" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151.1494" x="123" y="533.9951">Code: LOINC 41852-5</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="389.6553" x="123" y="550.292">Ergebnis: CodeableConcept &#x2014; Organismen_SNOMEDCT</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="381.7734" x="123" y="566.5889">Methode: Allgemeine_Bestimmung_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="118" x2="517.6553" y1="573.8906" y2="573.8906" /></g><!--class SpezifischeBestimmung--><g class="entity" data-qualified-name="Bestimmung.SpezifischeBestimmung" data-source-line="84" id="ent0016"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="540.6709" x="537.5" y="485" /><ellipse cx="717.5005" cy="501" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M720.4692,506.6406 Q719.8911,506.9375 719.2505,507.0781 Q718.6099,507.2344 717.9067,507.2344 Q715.4067,507.2344 714.0786,505.5938 Q712.7661,503.9375 712.7661,500.8125 Q712.7661,497.6875 714.0786,496.0313 Q715.4067,494.375 717.9067,494.375 Q718.6099,494.375 719.2505,494.5313 Q719.9067,494.6875 720.4692,494.9844 L720.4692,497.7031 Q719.8442,497.125 719.2505,496.8594 Q718.6567,496.5781 718.0317,496.5781 Q716.688,496.5781 716.0005,497.6563 Q715.313,498.7188 715.313,500.8125 Q715.313,502.9063 716.0005,503.9844 Q716.688,505.0469 718.0317,505.0469 Q718.6567,505.0469 719.2505,504.7813 Q719.8442,504.5 720.4692,503.9219 L720.4692,506.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172.1699" x="738.0005" y="505.8467">Spezifische Bestimmung</text><line style="stroke:#666666;stroke-width:0.5;" x1="538.5" x2="1077.1709" y1="517" y2="517" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="314.166" x="543.5" y="533.9951">Code: Spezifische_Bestimmung_Tests_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="528.6709" x="543.5" y="550.292">Ergebnis: CodeableConcept &#x2014; Spezifische_Bestimmung_Ergebnis_SNOMED</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="382.2109" x="543.5" y="566.5889">Methode: Spezifische_Bestimmung_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="538.5" x2="1077.1709" y1="573.8906" y2="573.8906" /></g><!--class CtWert--><g class="entity" data-qualified-name="Bestimmung.CtWert" data-source-line="89" id="ent0017"><rect fill="#F5F5F5" height="113.1875" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="367.2158" x="1096.5" y="477" /><ellipse cx="1248.8491" cy="493" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M1251.8179,498.6406 Q1251.2397,498.9375 1250.5991,499.0781 Q1249.9585,499.2344 1249.2554,499.2344 Q1246.7554,499.2344 1245.4272,497.5938 Q1244.1147,495.9375 1244.1147,492.8125 Q1244.1147,489.6875 1245.4272,488.0313 Q1246.7554,486.375 1249.2554,486.375 Q1249.9585,486.375 1250.5991,486.5313 Q1251.2554,486.6875 1251.8179,486.9844 L1251.8179,489.7031 Q1251.1929,489.125 1250.5991,488.8594 Q1250.0054,488.5781 1249.3804,488.5781 Q1248.0366,488.5781 1247.3491,489.6563 Q1246.6616,490.7188 1246.6616,492.8125 Q1246.6616,494.9063 1247.3491,495.9844 Q1248.0366,497.0469 1249.3804,497.0469 Q1250.0054,497.0469 1250.5991,496.7813 Q1251.1929,496.5 1251.8179,495.9219 L1251.8179,498.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="54.0176" x="1269.3491" y="497.8467">Ct-Wert</text><line style="stroke:#666666;stroke-width:0.5;" x1="1097.5" x2="1462.7158" y1="509" y2="509" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="154.2324" x="1102.5" y="525.9951">Code: CT_Wert_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="329.998" x="1102.5" y="542.292">Ergebnis: Messwert &#x2014; Einheit 1, dimensionslos</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="355.2158" x="1102.5" y="558.5889">Methode: SNOMED 70601000052104 Echtzeit-PCR</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="280.3486" x="1102.5" y="574.8857">Abgeleitet aus: vorherige Untersuchung</text><line style="stroke:#666666;stroke-width:0.5;" x1="1097.5" x2="1462.7158" y1="582.1875" y2="582.1875" /></g><!--class Virulenzfaktor--><g class="entity" data-qualified-name="Weitere Eigenschaften.Virulenzfaktor" data-source-line="100" id="ent0021"><rect fill="#F5F5F5" height="80.5938" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="464.7988" x="85.5" y="641" /><ellipse cx="264.5264" cy="657" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M267.4951,662.6406 Q266.917,662.9375 266.2764,663.0781 Q265.6357,663.2344 264.9326,663.2344 Q262.4326,663.2344 261.1045,661.5938 Q259.792,659.9375 259.792,656.8125 Q259.792,653.6875 261.1045,652.0313 Q262.4326,650.375 264.9326,650.375 Q265.6357,650.375 266.2764,650.5313 Q266.9326,650.6875 267.4951,650.9844 L267.4951,653.7031 Q266.8701,653.125 266.2764,652.8594 Q265.6826,652.5781 265.0576,652.5781 Q263.7139,652.5781 263.0264,653.6563 Q262.3389,654.7188 262.3389,656.8125 Q262.3389,658.9063 263.0264,659.9844 Q263.7139,661.0469 265.0576,661.0469 Q265.6826,661.0469 266.2764,660.7813 Q266.8701,660.5 267.4951,659.9219 L267.4951,662.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.2461" x="285.0264" y="661.8467">Virulenzfaktor</text><line style="stroke:#666666;stroke-width:0.5;" x1="86.5" x2="549.2988" y1="673" y2="673" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152.0244" x="91.5" y="689.9951">Code: Virulenz_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="452.7988" x="91.5" y="706.292">Ergebnis: CodeableConcept &#x2014; Detected_Not_Detected_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="86.5" x2="549.2988" y1="713.5938" y2="713.5938" /></g><!--class Resistenzmechanismen--><g class="entity" data-qualified-name="Weitere Eigenschaften.Resistenzmechanismen" data-source-line="104" id="ent0022"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="464.7988" x="574.5" y="633" /><ellipse cx="659.939" cy="649" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M662.9077,654.6406 Q662.3296,654.9375 661.689,655.0781 Q661.0483,655.2344 660.3452,655.2344 Q657.8452,655.2344 656.5171,653.5938 Q655.2046,651.9375 655.2046,648.8125 Q655.2046,645.6875 656.5171,644.0313 Q657.8452,642.375 660.3452,642.375 Q661.0483,642.375 661.689,642.5313 Q662.3452,642.6875 662.9077,642.9844 L662.9077,645.7031 Q662.2827,645.125 661.689,644.8594 Q661.0952,644.5781 660.4702,644.5781 Q659.1265,644.5781 658.439,645.6563 Q657.7515,646.7188 657.7515,648.8125 Q657.7515,650.9063 658.439,651.9844 Q659.1265,653.0469 660.4702,653.0469 Q661.0952,653.0469 661.689,652.7813 Q662.2827,652.5 662.9077,651.9219 L662.9077,654.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="285.4209" x="680.439" y="653.8467">Resistenzmechanismen / Determinanten</text><line style="stroke:#666666;stroke-width:0.5;" x1="575.5" x2="1038.2988" y1="665" y2="665" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="374.0078" x="580.5" y="681.9951">Code: Resistenzmechanismen_Determinanten_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="452.7988" x="580.5" y="698.292">Ergebnis: CodeableConcept &#x2014; Detected_Not_Detected_SNOMED</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="373.2148" x="580.5" y="714.5889">Methode: Resistenzmechanismen_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="575.5" x2="1038.2988" y1="721.8906" y2="721.8906" /></g><!--class MRGNKlasse--><g class="entity" data-qualified-name="Weitere Eigenschaften.MRGNKlasse" data-source-line="109" id="ent0023"><rect fill="#F5F5F5" height="80.5938" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="373.9971" x="1058" y="641" /><ellipse cx="1194.2334" cy="657" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M1197.2021,662.6406 Q1196.624,662.9375 1195.9834,663.0781 Q1195.3428,663.2344 1194.6396,663.2344 Q1192.1396,663.2344 1190.8115,661.5938 Q1189.499,659.9375 1189.499,656.8125 Q1189.499,653.6875 1190.8115,652.0313 Q1192.1396,650.375 1194.6396,650.375 Q1195.3428,650.375 1195.9834,650.5313 Q1196.6396,650.6875 1197.2021,650.9844 L1197.2021,653.7031 Q1196.5771,653.125 1195.9834,652.8594 Q1195.3896,652.5781 1194.7646,652.5781 Q1193.4209,652.5781 1192.7334,653.6563 Q1192.0459,654.7188 1192.0459,656.8125 Q1192.0459,658.9063 1192.7334,659.9844 Q1193.4209,661.0469 1194.7646,661.0469 Q1195.3896,661.0469 1195.9834,660.7813 Q1196.5771,660.5 1197.2021,659.9219 L1197.2021,662.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="93.0303" x="1214.7334" y="661.8467">MRGN-Klasse</text><line style="stroke:#666666;stroke-width:0.5;" x1="1059" x2="1430.9971" y1="673" y2="673" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151.1494" x="1064" y="689.9951">Code: LOINC 99780-9</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="361.9971" x="1064" y="706.292">Ergebnis: CodeableConcept &#x2014; MRGN_Klasse_LOINC</text><line style="stroke:#666666;stroke-width:0.5;" x1="1059" x2="1430.9971" y1="713.5938" y2="713.5938" /></g><!--class ResistenzkategorieStatus--><g class="entity" data-qualified-name="Weitere Eigenschaften.ResistenzkategorieStatus" data-source-line="113" id="ent0024"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="522.043" x="51" y="774" /><ellipse cx="216.1187" cy="790" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M219.0874,795.6406 Q218.5093,795.9375 217.8687,796.0781 Q217.228,796.2344 216.5249,796.2344 Q214.0249,796.2344 212.6968,794.5938 Q211.3843,792.9375 211.3843,789.8125 Q211.3843,786.6875 212.6968,785.0313 Q214.0249,783.375 216.5249,783.375 Q217.228,783.375 217.8687,783.5313 Q218.5249,783.6875 219.0874,783.9844 L219.0874,786.7031 Q218.4624,786.125 217.8687,785.8594 Q217.2749,785.5781 216.6499,785.5781 Q215.3062,785.5781 214.6187,786.6563 Q213.9312,787.7188 213.9312,789.8125 Q213.9312,791.9063 214.6187,792.9844 Q215.3062,794.0469 216.6499,794.0469 Q217.2749,794.0469 217.8687,793.7813 Q218.4624,793.5 219.0874,792.9219 L219.0874,795.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183.3057" x="236.6187" y="794.8467">Resistenzkategorie-Status</text><line style="stroke:#666666;stroke-width:0.5;" x1="52" x2="572.043" y1="806" y2="806" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="230.2617" x="57" y="822.9951">Code: Resistenzkategorie_Status</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="470.1211" x="57" y="839.292">Ergebnis: CodeableConcept &#x2014; Resistenzkategorie_Status_Ergebnis</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="510.043" x="57" y="855.5889">Grundlage: Untersuchungen, aus denen die Bewertung abgeleitet wurde</text><line style="stroke:#666666;stroke-width:0.5;" x1="52" x2="572.043" y1="862.8906" y2="862.8906" /></g><!--class VoraussichtlicheEmpfindlichkeit--><g class="entity" data-qualified-name="Weitere Eigenschaften.VoraussichtlicheEmpfindlichkeit" data-source-line="118" id="ent0025"><rect fill="#F5F5F5" height="80.5938" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="459.0703" x="591.5" y="782" /><ellipse cx="702.936" cy="798" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M705.9048,803.6406 Q705.3267,803.9375 704.686,804.0781 Q704.0454,804.2344 703.3423,804.2344 Q700.8423,804.2344 699.5142,802.5938 Q698.2017,800.9375 698.2017,797.8125 Q698.2017,794.6875 699.5142,793.0313 Q700.8423,791.375 703.3423,791.375 Q704.0454,791.375 704.686,791.5313 Q705.3423,791.6875 705.9048,791.9844 L705.9048,794.7031 Q705.2798,794.125 704.686,793.8594 Q704.0923,793.5781 703.4673,793.5781 Q702.1235,793.5781 701.436,794.6563 Q700.7485,795.7188 700.7485,797.8125 Q700.7485,799.9063 701.436,800.9844 Q702.1235,802.0469 703.4673,802.0469 Q704.0923,802.0469 704.686,801.7813 Q705.2798,801.5 705.9048,800.9219 L705.9048,803.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227.6982" x="723.436" y="802.8467">Voraussichtliche Empfindlichkeit</text><line style="stroke:#666666;stroke-width:0.5;" x1="592.5" x2="1049.5703" y1="814" y2="814" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="283.4658" x="597.5" y="830.9951">Code: Empfaenglichkeit_Genotyp_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="447.0703" x="597.5" y="847.292">Ergebnis: CodeableConcept &#x2014; Voraussichtliche_Empfindlichkeit</text><line style="stroke:#666666;stroke-width:0.5;" x1="592.5" x2="1049.5703" y1="854.5938" y2="854.5938" /></g><!--class Aviditaet--><g class="entity" data-qualified-name="Weitere Eigenschaften.Aviditaet" data-source-line="122" id="ent0026"><rect fill="#F5F5F5" height="113.1875" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="362.8203" x="1068.5" y="766" /><ellipse cx="1218.6172" cy="782" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M1221.5859,787.6406 Q1221.0078,787.9375 1220.3672,788.0781 Q1219.7266,788.2344 1219.0234,788.2344 Q1216.5234,788.2344 1215.1953,786.5938 Q1213.8828,784.9375 1213.8828,781.8125 Q1213.8828,778.6875 1215.1953,777.0313 Q1216.5234,775.375 1219.0234,775.375 Q1219.7266,775.375 1220.3672,775.5313 Q1221.0234,775.6875 1221.5859,775.9844 L1221.5859,778.7031 Q1220.9609,778.125 1220.3672,777.8594 Q1219.7734,777.5781 1219.1484,777.5781 Q1217.8047,777.5781 1217.1172,778.6563 Q1216.4297,779.7188 1216.4297,781.8125 Q1216.4297,783.9063 1217.1172,784.9844 Q1217.8047,786.0469 1219.1484,786.0469 Q1219.7734,786.0469 1220.3672,785.7813 Q1220.9609,785.5 1221.5859,784.9219 L1221.5859,787.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="54.0859" x="1239.1172" y="786.8467">Avidit&#xe4;t</text><line style="stroke:#666666;stroke-width:0.5;" x1="1069.5" x2="1430.3203" y1="798" y2="798" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="202.1455" x="1074.5" y="814.9951">Code: Aviditaet_Tests_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="225.9277" x="1074.5" y="831.292">Ergebnis: Messwert &#x2014; Einheit %</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="216.0703" x="1074.5" y="847.5889">Bewertung: Aviditaet_Ergebnis</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="350.8203" x="1074.5" y="863.8857">Methode: Antigen_Antikoerper_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="1069.5" x2="1430.3203" y1="871.1875" y2="871.1875" /></g><!--class AntigenAntikoerper--><g class="entity" data-qualified-name="Quantitative Tests.AntigenAntikoerper" data-source-line="140" id="ent0035"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="580.4355" x="22" y="922" /><ellipse cx="218.0786" cy="938" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M221.0474,943.6406 Q220.4692,943.9375 219.8286,944.0781 Q219.188,944.2344 218.4849,944.2344 Q215.9849,944.2344 214.6567,942.5938 Q213.3442,940.9375 213.3442,937.8125 Q213.3442,934.6875 214.6567,933.0313 Q215.9849,931.375 218.4849,931.375 Q219.188,931.375 219.8286,931.5313 Q220.4849,931.6875 221.0474,931.9844 L221.0474,934.7031 Q220.4224,934.125 219.8286,933.8594 Q219.2349,933.5781 218.6099,933.5781 Q217.2661,933.5781 216.5786,934.6563 Q215.8911,935.7188 215.8911,937.8125 Q215.8911,939.9063 216.5786,940.9844 Q217.2661,942.0469 218.6099,942.0469 Q219.2349,942.0469 219.8286,941.7813 Q220.4224,941.5 221.0474,940.9219 L221.0474,943.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="179.7783" x="238.5786" y="942.8467">Antigen-/Antik&#xf6;rper-Tests</text><line style="stroke:#666666;stroke-width:0.5;" x1="23" x2="601.4355" y1="954" y2="954" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="376.8447" x="28" y="970.9951">Code: Antigen_Antikoerper_Quantitative_Tests_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="568.4355" x="28" y="987.292">Ergebnis: Messwert &#x2014; Einheit: Antigen_Antikoerper_Quantitativ_Einheiten_UCUM</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="350.8203" x="28" y="1003.5889">Methode: Antigen_Antikoerper_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="23" x2="601.4355" y1="1010.8906" y2="1010.8906" /></g><!--class Titer--><g class="entity" data-qualified-name="Quantitative Tests.Titer" data-source-line="145" id="ent0036"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="465.4688" x="620.5" y="922" /><ellipse cx="832.8345" cy="938" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M835.8032,943.6406 Q835.2251,943.9375 834.5845,944.0781 Q833.9438,944.2344 833.2407,944.2344 Q830.7407,944.2344 829.4126,942.5938 Q828.1001,940.9375 828.1001,937.8125 Q828.1001,934.6875 829.4126,933.0313 Q830.7407,931.375 833.2407,931.375 Q833.9438,931.375 834.5845,931.5313 Q835.2407,931.6875 835.8032,931.9844 L835.8032,934.7031 Q835.1782,934.125 834.5845,933.8594 Q833.9907,933.5781 833.3657,933.5781 Q832.022,933.5781 831.3345,934.6563 Q830.647,935.7188 830.647,937.8125 Q830.647,939.9063 831.3345,940.9844 Q832.022,942.0469 833.3657,942.0469 Q833.9907,942.0469 834.5845,941.7813 Q835.1782,941.5 835.8032,940.9219 L835.8032,943.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="32.2998" x="853.3345" y="942.8467">Titer</text><line style="stroke:#666666;stroke-width:0.5;" x1="621.5" x2="1084.9688" y1="954" y2="954" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171.7461" x="626.5" y="970.9951">Code: Titer_Tests_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="453.4688" x="626.5" y="987.292">Ergebnis: Verh&#xe4;ltnis &#x2014; Z&#xe4;hler fix 1, Nenner = Verd&#xfc;nnungsstufe</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="239.791" x="626.5" y="1003.5889">Methode: Titer_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="621.5" x2="1084.9688" y1="1010.8906" y2="1010.8906" /></g><!--class MolekularePathogenlast--><g class="entity" data-qualified-name="Quantitative Tests.MolekularePathogenlast" data-source-line="150" id="ent0037"><rect fill="#F5F5F5" height="96.8906" rx="2.5" ry="2.5" style="stroke:#666666;stroke-width:0.5;" width="509.9707" x="1104" y="922" /><ellipse cx="1268.2402" cy="938" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;" /><path d="M1271.209,943.6406 Q1270.6309,943.9375 1269.9902,944.0781 Q1269.3496,944.2344 1268.6465,944.2344 Q1266.1465,944.2344 1264.8184,942.5938 Q1263.5059,940.9375 1263.5059,937.8125 Q1263.5059,934.6875 1264.8184,933.0313 Q1266.1465,931.375 1268.6465,931.375 Q1269.3496,931.375 1269.9902,931.5313 Q1270.6465,931.6875 1271.209,931.9844 L1271.209,934.7031 Q1270.584,934.125 1269.9902,933.8594 Q1269.3965,933.5781 1268.7715,933.5781 Q1267.4277,933.5781 1266.7402,934.6563 Q1266.0527,935.7188 1266.0527,937.8125 Q1266.0527,939.9063 1266.7402,940.9844 Q1267.4277,942.0469 1268.7715,942.0469 Q1269.3965,942.0469 1269.9902,941.7813 Q1270.584,941.5 1271.209,940.9219 L1271.209,943.6406 Z " fill="#000000" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172.9902" x="1288.7402" y="942.8467">Molekulare Pathogenlast</text><line style="stroke:#666666;stroke-width:0.5;" x1="1105" x2="1612.9707" y1="954" y2="954" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="314.9863" x="1110" y="970.9951">Code: Molekulare_Pathogenlast_Tests_LOINC</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="497.9707" x="1110" y="987.292">Ergebnis: Messwert &#x2014; Einheit: Molekulare_Diagnostik_Einheiten_UCUM</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="383.0313" x="1110" y="1003.5889">Methode: Molekulare_Pathogenlast_Methode_SNOMED</text><line style="stroke:#666666;stroke-width:0.5;" x1="1105" x2="1612.9707" y1="1010.8906" y2="1010.8906" /></g></g></svg>
+<figcaption>Investigation types in the Microbiology module, each with its investigation code, result and method.</figcaption>
+</figure>
+
+<p>The diagram is vector graphics and scales without loss; its <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/images-source/mii-mikrobio-untersuchungsarten.plantuml">source</a> is in the repository.</p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
+          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-17 08:38:00 +0000">
+    2026-12-17
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+            <!-- Branding override for the fhir2.base.template footer fragment.
+     Unlike header/css, the base footer fragment is NOT an empty placeholder: it
+     renders "Links: Table of Contents | QA Report [| feedback dashboards]".
+     The base uses site.data.stringsBase[include.lang][...] for the labels. The
+     reason this override supplies its own is the Imprint label: the base ships no
+     stringsBase key for it and a child template cannot add one (docs/styleguide.md
+     section 6), and the same include.lang branch then has to carry the other
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
+     links (TOC, QA, feedback dashboards) and appends the project information links.
+     NUM-DIZ takes over IG development and maintenance when MII funding ends
+     (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
+     in BOTH brand designs and both languages; the MII links stay because the
+     modules remain MII content. Both anchors are the SITE ROOTS with the bare
+     domain as anchor text (TF-KDS feedback 2026-08-14: aligned anchor style;
+     domains are language-neutral, styleguide §6).
+     Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
+     (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
+     the NUM-DIZ counterpart where one exists) - German /impressum and English
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
+
+          Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
+                 
+                 | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
+                 | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>
+                 | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/en/legal-notice">Legal notice</a>
+                 <br/>
+                 <!-- HL7 trademark attribution (required wherever the FHIR flame
+                      renders - the header shows it on every page; see HL7's
+                      trademark guidelines; permission request tracked in issue #109). The sentence is
+                      HL7's prescribed formula and stays in English on every
+                      language's pages (legal wording, styleguide §6). -->
+                 <span>HL7®, FHIR® and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7.</span>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+
