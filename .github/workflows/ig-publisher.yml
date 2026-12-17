@@ -5,13 +5,15 @@
 # layout (gh-pages/branches/<branch>/) live there; this file says when to
 # build and which module-specific hooks run. Dependabot proposes a new SHA
 # with each template release (docs/adr/0006 in the template).
+#
+# Every branch, main included, previews below gh-pages/branches/<branch>/.
+# The site root belongs to go-publish.yml, which publishes from a release tag.
 name: IG build and preview
 
 on:
   push:
     branches:
       - "**"
-      - "!main"
       - "!gh-pages"
       - "!fsh-generated"
   workflow_dispatch:
@@ -31,5 +33,5 @@ concurrency:
 
 jobs:
   build:
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_build.yml@0b9d3e449fff140d23f2c1facc2540e799d4f507 # v1.0.0
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_build.yml@3b10d960b58cd102e53f62f926975c6a2d85bb66 # v1.0.1
     secrets: inherit
