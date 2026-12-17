@@ -74,7 +74,7 @@ oder welche Bebrütung zu welchem Befund gehört.
   [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.html),
   mit den Codes, die die HL7 EU Lab Semantic Workgroup unter
   `Specimen.processing.procedure` verwendet; siehe
-  [Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining).
+  [Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining-observation).
 - **Bebrütung** —
   [`extension[bebruetung]`](StructureDefinition-mii-ex-mikrobio-bebruetung.html)
   an der [Allgemeinen Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)

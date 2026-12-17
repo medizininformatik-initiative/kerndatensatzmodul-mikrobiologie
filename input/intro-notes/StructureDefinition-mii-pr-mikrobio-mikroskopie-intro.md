@@ -14,7 +14,7 @@ test code already names it: it is then readable in one place, whichever code a
 laboratory chooses. `Observation.method` carries the microscopy technique only,
 which for native microscopy without a stain is the one statement to be made.
 
-<a id="staining"></a>
+<a id="staining-observation"></a>
 
 ### Staining on the Observation
 

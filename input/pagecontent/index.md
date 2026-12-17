@@ -26,7 +26,7 @@ guide states the decision it took and why.
 ### Target audience
 
 <div class="ig-highlight ig-highlight-blue" markdown="1">
-<h5>Implementers</h5>
+<h4>Implementers</h4>
 For data management and integration in data integration centres (DIC), software developers and system architects building FHIR-based solutions.
 
 * → [Profiles](profiles.html) — the normative constraints
@@ -35,7 +35,7 @@ For data management and integration in data integration centres (DIC), software 
 </div>
 
 <div class="ig-highlight ig-highlight-green" markdown="1">
-<h5>Researchers</h5>
+<h4>Researchers</h4>
 For scientists working with MII data.
 
 * → [Guidance for Researchers](researcher-guidance.html) — where to start

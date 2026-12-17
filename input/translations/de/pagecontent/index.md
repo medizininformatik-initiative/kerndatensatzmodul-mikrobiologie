@@ -38,7 +38,7 @@ dieser Leitfaden die getroffene Entscheidung und ihre Begründung.
 Dieser Implementierungsleitfaden richtet sich an:
 
 <div class="ig-highlight ig-highlight-blue" markdown="1">
-<h5>Implementierende</h5>
+<h4>Implementierende</h4>
 Für Datenmanagement und Integration in Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
 
 * → [Profile](profiles.html) — die verbindlichen Einschränkungen
@@ -47,7 +47,7 @@ Für Datenmanagement und Integration in Datenintegrationszentren (DIZ), Software
 </div>
 
 <div class="ig-highlight ig-highlight-green" markdown="1">
-<h5>Forschende</h5>
+<h4>Forschende</h4>
 Für Wissenschaftler:innen, die mit MII-Daten arbeiten.
 
 * → [Anleitung für Forschende](researcher-guidance.html) — wo die Auswertung beginnt
