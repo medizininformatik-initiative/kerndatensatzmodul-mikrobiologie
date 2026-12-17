@@ -17,154 +17,85 @@ Usage: #definition
 * format[0] = #application/fhir+xml
 * format[+] = #application/fhir+json
 * rest.mode = #server
-* rest.resource.extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource.extension.valueCode = #SHALL
-* rest.resource.type = #Observation
-* rest.resource.supportedProfile[0] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-antigen-antikoerper-quantitativ"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-aviditaet"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-ct-wert"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-bartlett-score"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-molekulare-pathogenlast"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-virulenzfaktor"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status"
-* rest.resource.supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mrgn-klasse"
-* rest.resource.interaction[0].code = #read
-* rest.resource.interaction[+].code = #search-type
-* rest.resource.searchParam[0].name = "_id"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Resource-id"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "_profile"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Resource-profile"
-* rest.resource.searchParam[=].type = #uri
-* rest.resource.searchParam[+].name = "_lastUpdated"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Resource-lastUpdated"
-* rest.resource.searchParam[=].type = #date
-* rest.resource.searchParam[+].name = "patient"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-patient"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "subject"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-subject"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "based-on"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-based-on"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "category"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-category"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "code"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-code"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "code-value-quantity"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity"
-* rest.resource.searchParam[=].type = #composite
-* rest.resource.searchParam[+].name = "code-value-concept"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-code-value-concept"
-* rest.resource.searchParam[=].type = #composite
-* rest.resource.searchParam[+].name = "data-absent-reason"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "date"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-date"
-* rest.resource.searchParam[=].type = #date
-* rest.resource.searchParam[+].name = "device"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-device"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "derived-from"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-derived-from"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "encounter"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-encounter"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "identifier"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-identifier"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "interpretation"
-* rest.resource.searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-interpretation"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "method"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-method"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "specimen"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-specimen"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "status"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-status"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "triggered-by"
-* rest.resource.searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by"
-* rest.resource.searchParam[=].type = #reference
-* rest.resource.searchParam[+].name = "value-concept"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-value-concept"
-* rest.resource.searchParam[=].type = #token
-* rest.resource.searchParam[+].name = "value-quantity"
-* rest.resource.searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Observation-value-quantity"
-* rest.resource.searchParam[=].type = #quantity
+// Erwartungen (2026-12-17): SHALL fuer die Hauptwege mikrobiologischer
+// Abfragen (Patient, Zeitraum, Code, Erreger und Ergebnis, Material, Methode,
+// Bewertung), SHOULD fuer die Navigation zwischen Ressourcen und fuer die
+// modulspezifischen Parameter. Die Auswahl folgt den Profilen dieses Moduls,
+// nicht der Liste des Labormoduls: code-value-date und value-ratio(-numerator)
+// fehlen, weil kein Profil Datumswerte fuehrt und ein Titer ueber den Nenner
+// gesucht wird.
+* insert SupportResource(Observation, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-antigen-antikoerper-quantitativ, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-aviditaet, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-ct-wert, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-bartlett-score, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-molekulare-pathogenlast, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-virulenzfaktor, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mrgn-klasse, #SHALL)
+* insert SupportInteraction(#read, #SHALL)
+* insert SupportInteraction(#search-type, #SHALL)
+* insert SupportSearchParam(_id, http://hl7.org/fhir/SearchParameter/Resource-id, #token, #SHALL)
+* insert SupportSearchParam(_lastUpdated, http://hl7.org/fhir/SearchParameter/Resource-lastUpdated, #date, #SHALL)
+* insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
+* insert SupportSearchParam(identifier, http://hl7.org/fhir/SearchParameter/clinical-identifier, #token, #SHALL)
+* insert SupportSearchParam(patient, http://hl7.org/fhir/SearchParameter/clinical-patient, #reference, #SHALL)
+* insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/Observation-subject, #reference, #SHALL)
+* insert SupportSearchParam(status, http://hl7.org/fhir/SearchParameter/Observation-status, #token, #SHALL)
+* insert SupportSearchParam(category, http://hl7.org/fhir/SearchParameter/Observation-category, #token, #SHALL)
+* insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/clinical-code, #token, #SHALL)
+* insert SupportSearchParam(date, http://hl7.org/fhir/SearchParameter/clinical-date, #date, #SHALL)
+* insert SupportSearchParam(specimen, http://hl7.org/fhir/SearchParameter/Observation-specimen, #reference, #SHALL)
+* insert SupportSearchParam(value-concept, http://hl7.org/fhir/SearchParameter/Observation-value-concept, #token, #SHALL)
+* insert SupportSearchParam(code-value-concept, http://hl7.org/fhir/SearchParameter/Observation-code-value-concept, #composite, #SHALL)
+// interpretation ueber den Suchparameter aus Meta, den auch das Labormodul
+// fuehrt. Der eigene Parameter Observation-interpretation hatte denselben Code
+// und dieselbe Expression und kollidierte auf einem Server mit beiden Modulen.
+* insert SupportSearchParam(interpretation, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-interpretation, #token, #SHALL)
+* insert SupportSearchParam(method, http://hl7.org/fhir/SearchParameter/Observation-method, #token, #SHALL)
+* insert SupportSearchParam(data-absent-reason, http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason, #token, #SHALL)
+* insert SupportSearchParam(value-quantity, http://hl7.org/fhir/SearchParameter/Observation-value-quantity, #quantity, #SHOULD)
+* insert SupportSearchParam(code-value-quantity, http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity, #composite, #SHOULD)
 // Titer (Issue #129, 2026-12-16): Der Nenner eines Ratio-Werts wird ueber den
 // Suchparameter aus dem Modul Meta gesucht, den auch das Labor-CapabilityStatement
 // fuehrt. Der fruehere modulspezifische Parameter titer hatte dieselbe Expression
 // und entfaellt.
-* rest.resource.searchParam[+].name = "value-ratio-denominator"
-* rest.resource.searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator"
-* rest.resource.searchParam[=].type = #quantity
-* rest.resource[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].extension.valueCode = #SHALL
-* rest.resource[=].type = #DiagnosticReport
-* rest.resource[=].supportedProfile[0] = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report"
-* rest.resource[=].interaction[0].code = #read
-* rest.resource[=].interaction[+].code = #search-type
-* rest.resource[=].searchParam[0].name = "_id"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Resource-id"
-* rest.resource[=].searchParam[=].type = #token
-* rest.resource[=].searchParam[+].name = "_profile"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Resource-profile"
-* rest.resource[=].searchParam[=].type = #uri
-* rest.resource[=].searchParam[+].name = "_lastUpdated"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/Resource-lastUpdated"
-* rest.resource[=].searchParam[=].type = #date
-* rest.resource[=].searchParam[+].name = "status"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-status"
-* rest.resource[=].searchParam[=].type = #token
-* rest.resource[=].searchParam[+].name = "based-on"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on"
-* rest.resource[=].searchParam[=].type = #reference
-* rest.resource[=].searchParam[+].name = "category"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-category"
-* rest.resource[=].searchParam[=].type = #token
-* rest.resource[=].searchParam[+].name = "code"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-code"
-* rest.resource[=].searchParam[=].type = #token
-* rest.resource[=].searchParam[+].name = "subject"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject"
-* rest.resource[=].searchParam[=].type = #reference
-* rest.resource[=].searchParam[+].name = "encounter"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-encounter"
-* rest.resource[=].searchParam[=].type = #reference
-* rest.resource[=].searchParam[+].name = "date"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/clinical-date"
-* rest.resource[=].searchParam[=].type = #date
-* rest.resource[=].searchParam[+].name = "issued"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued"
-* rest.resource[=].searchParam[=].type = #date
-* rest.resource[=].searchParam[+].name = "performer"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer"
-* rest.resource[=].searchParam[=].type = #reference
-* rest.resource[=].searchParam[+].name = "specimen"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen"
-* rest.resource[=].searchParam[=].type = #reference
-* rest.resource[=].searchParam[+].name = "result"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-result"
-* rest.resource[=].searchParam[=].type = #reference
-* rest.resource[=].searchParam[+].name = "conclusion"
-* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion"
-* rest.resource[=].searchParam[=].type = #token
+* insert SupportSearchParam(value-ratio-denominator, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator, #quantity, #SHOULD)
+* insert SupportSearchParam(derived-from, http://hl7.org/fhir/SearchParameter/Observation-derived-from, #reference, #SHOULD)
+* insert SupportSearchParam(has-member, http://hl7.org/fhir/SearchParameter/Observation-has-member, #reference, #SHOULD)
+* insert SupportSearchParam(triggered-by, https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by, #reference, #SHOULD)
+* insert SupportSearchParam(norm-kategorie, https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-norm-kategorie, #token, #SHOULD)
+* insert SupportSearchParam(based-on, http://hl7.org/fhir/SearchParameter/Observation-based-on, #reference, #SHOULD)
+* insert SupportSearchParam(encounter, http://hl7.org/fhir/SearchParameter/clinical-encounter, #reference, #SHOULD)
+* insert SupportSearchParam(device, http://hl7.org/fhir/SearchParameter/Observation-device, #reference, #SHOULD)
+* insert SupportResource(DiagnosticReport, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report, #SHALL)
+* insert SupportInteraction(#read, #SHALL)
+* insert SupportInteraction(#search-type, #SHALL)
+* insert SupportSearchParam(_id, http://hl7.org/fhir/SearchParameter/Resource-id, #token, #SHALL)
+* insert SupportSearchParam(_lastUpdated, http://hl7.org/fhir/SearchParameter/Resource-lastUpdated, #date, #SHALL)
+* insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
+* insert SupportSearchParam(status, http://hl7.org/fhir/SearchParameter/DiagnosticReport-status, #token, #SHALL)
+* insert SupportSearchParam(category, http://hl7.org/fhir/SearchParameter/DiagnosticReport-category, #token, #SHALL)
+* insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/clinical-code, #token, #SHALL)
+* insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject, #reference, #SHALL)
+* insert SupportSearchParam(date, http://hl7.org/fhir/SearchParameter/clinical-date, #date, #SHALL)
+* insert SupportSearchParam(issued, http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued, #date, #SHALL)
+* insert SupportSearchParam(specimen, http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen, #reference, #SHALL)
+* insert SupportSearchParam(result, http://hl7.org/fhir/SearchParameter/DiagnosticReport-result, #reference, #SHALL)
+// conclusion entfaellt: Der R4-Parameter sucht conclusionCode, das dieses
+// Profil bewusst nicht fuehrt (Freitext in conclusion, siehe Profil).
+* insert SupportSearchParam(based-on, http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on, #reference, #SHOULD)
+* insert SupportSearchParam(encounter, http://hl7.org/fhir/SearchParameter/clinical-encounter, #reference, #SHOULD)
+* insert SupportSearchParam(performer, http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer, #reference, #SHOULD)
