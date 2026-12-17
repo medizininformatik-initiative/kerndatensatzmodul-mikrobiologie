@@ -348,6 +348,10 @@ dependencies:
   # Version gilt.
   hl7.fhir.uv.extensions.r4: 5.4.1
   hl7.terminology.r4: 7.5.0
+  # Meta 2027.0.0 kommt auch ueber base und laborbefund. Der direkte Pin macht es
+  # zur sichtbaren Referenz der HL7-Pins oben (THO, Extensions Pack, CRMI), wie
+  # im Labormodul; scripts/meta-pin-drift.mjs vergleicht diese Pins mit Meta.
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # Traeger von SpecimenCore (MII_PR_Biobank_Specimen_Bioprobe_Core), dem Parent
   # von MII_PR_Mikrobio_Probe. Das Profil ist mit kerndatensatz-basis 2027.0.0 aus
   # dem Biobank-Modul ins Basispaket gewandert, die Canonical ist unveraendert.
