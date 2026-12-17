@@ -30,7 +30,7 @@
   "title" : "MII VS Mikrobio Keimzahl [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T11:47:23+00:00",
+  "date" : "2026-11-27",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

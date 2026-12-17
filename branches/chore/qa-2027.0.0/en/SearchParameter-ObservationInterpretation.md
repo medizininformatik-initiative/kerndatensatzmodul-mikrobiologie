@@ -14,7 +14,7 @@
   "version" : "2027.0.0-ballot2",
   "name" : "ObservationInterpretation",
   "status" : "active",
-  "date" : "2026-12-17T11:47:23+00:00",
+  "date" : "2026-12-17T12:00:05+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
