@@ -33,7 +33,7 @@ In diesem Abschnitt werden Bestimmungs-Beobachtungen beschrieben (allgemeine/spe
 ### Quantitative Tests
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Technische-Implementierung/FHIR-Profile/Quantitative-tests/Index.page.md  -->
-In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikoerper, Titer, molekulare Pathogenlast).
+In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikörper, Titer, molekulare Pathogenlast).
 
 - [Antigen/Antikörper, quantitativ](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.html)
 - [Titer](StructureDefinition-mii-pr-mikrobio-titer.html)
@@ -42,7 +42,7 @@ In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikoerper, 
 ### Weitere Eigenschaften
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Technische-Implementierung/FHIR-Profile/Weitere-Eigenschaften/Index.page.md  -->
-In diesem Abschnitt werden weitere Eigenschaften als eigenständige Observationen beschrieben (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet).
+In diesem Abschnitt werden weitere Eigenschaften als eigenständige Observationen beschrieben (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität).
 
 - [Virulenzfaktor](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.html)
 - [Resistenzmechanismen / Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.html)

@@ -1,7 +1,7 @@
 ValueSet: MII_VS_Mikrobio_Kultur_Ergebnis_SNOMED
 Id: mii-vs-mikrobio-kultur-ergebnis-snomed
 Title: "MII VS Mikrobio Kultur Ergebnis [SNOMED]"
-Description: "Ergebnis-ValueSet fuer die allgemeine und die spezifische Kultur: Wachstum, kein Wachstum oder ein nicht eindeutiges Ergebnis. Wie viel gewachsen ist, sagt nicht dieses ValueSet, sondern die Keimzahl. Ein unbestimmbares Ergebnis wird nicht ueber value[x], sondern ueber Observation.dataAbsentReason abgebildet."
+Description: "Ergebnis-ValueSet fuer die allgemeine Kultur: Wachstum, kein Wachstum oder ein nicht eindeutiges Ergebnis. Wie viel gewachsen ist, sagt nicht dieses ValueSet, sondern die Keimzahl. Ein unbestimmbares Ergebnis wird nicht ueber value[x], sondern ueber Observation.dataAbsentReason abgebildet."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^date = "2026-12-17"

@@ -21,7 +21,7 @@ Laboratory Standards Institute ([CLSI](https://clsi.org/ "CLSI")). A dedicated
 DiagnosticReport gathers the results that belong to one microbiological report.
 
 Investigations this information model does not cover belong in the
-[MII Laboratory module](https://simplifier.net/medizininformatikinitiative-modullabor "KDS module Laboratory").
+[MII Laboratory module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/ "KDS module Laboratory").
 
 The subjects treated in detail have their own pages:
 

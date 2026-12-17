@@ -11,6 +11,6 @@ FHIR-Basisparameter hinaus. Alle gelten für `Observation`.
 |---|---|
 {%- for r in site.data.resources %}
 {%- if r[0] contains 'SearchParameter/' %}
-| [{{ r[1].title | replace: '[', '' | replace: ']', '' }}]({{ r[1].path }}) | {{ r[1].description | default: '&mdash;' }} |
+| [{{ r[1].title | default: r[1].name | replace: '[', '' | replace: ']', '' }}]({{ r[1].path }}) | {{ r[1].description | default: '&mdash;' }} |
 {%- endif %}
 {%- endfor %}

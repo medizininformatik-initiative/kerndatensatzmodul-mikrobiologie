@@ -46,16 +46,17 @@ the Meta module, not repeated here:
 
 ### Technical Artifacts
 
-* [Profiles](profiles.html) — the 22 profiles with their constraints, one per
+* [Profiles](profiles.html) — the profiles with their constraints, one per
   investigation type plus the report and the specimen
-* [Extensions](extensions.html) — the norm behind a susceptibility assessment,
-  and the R5 backport that carries the triggering investigation
-* [Value Sets](value-sets.html) — the 48 value sets the module defines
-* [Code Systems](code-systems.html) — the four the module defines itself, among
+* [Extensions](extensions.html) — the module's extensions (susceptibility norm,
+  staining, incubation) and the HL7 cross-version extension for the triggering
+  investigation
+* [Value Sets](value-sets.html) — the value sets the module defines
+* [Code Systems](code-systems.html) — the code systems the module defines itself, among
   them the interim codes for which no LOINC or SNOMED code exists yet
 * [Capability Statements](capability-statements.html) — the REST requirements,
   including interactions and search parameters
-* [Search Parameters](search-parameters.html) — the four the module defines,
+* [Search Parameters](search-parameters.html) — the search parameters the module defines,
   including the one for the triggering investigation
 * [Examples](examples.html) — sample resources
 * [ImplementationGuide resource](ImplementationGuide-mii-ig-mikrobiologie.html) —
@@ -71,8 +72,7 @@ Four subjects are described separately for implementation:
   distinguished, and how the steps of a diagnostic workflow are linked
 * [Interpretation](interpretation.html) — the susceptibility categories, the norm
   they rest on, and how a measured value and its assessment relate
-* [FHIR Profiles – Modelling Notes](fhir-profile.html) — the conventions behind
-  the profiles: post-coordination, the method axis, and the representation of
+* [FHIR Profiles – Modelling Notes](fhir-profile.html) — the representation of
   diagnostic chains
 * [Specimen](probe.html) — the representation of specimen material via the
   base module
@@ -83,7 +83,7 @@ This KDS module is closely related to the [KDS module Laboratory report](https:/
 
 The genetic investigations are likewise specific to the microbiological domain and therefore differ from the [KDS module Molecular genetic report](https://simplifier.net/medizininformatikinitiative-modulomics "KDS module Molecular genetic report").
 
-For the description of the specimen we refer to [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) of the [KDS base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/). For the description of the encounter and the organisation, see the [KDS module Case](https://simplifier.net/medizininformatikinitiative-modulfall "KDS module Case") and the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten "KDS module Structural data").
+For the description of the specimen we refer to [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) of the [KDS base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/). For the description of the encounter, see [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) of the KDS base module; for the organisation, the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten "KDS module Structural data").
 
 ### References
 

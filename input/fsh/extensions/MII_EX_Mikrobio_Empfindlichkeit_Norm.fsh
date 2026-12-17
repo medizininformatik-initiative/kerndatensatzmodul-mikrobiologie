@@ -1,8 +1,9 @@
 Extension: MII_EX_Mikrobio_Empfindlichkeit_Norm
 Id: mii-ex-mikrobio-empfindlichkeit-norm
 Title: "MII EX Mikrobio Empfindlichkeit Norm"
-Description: "Normative susceptibility interpretation metadata (system, version, category)."
+Description: "Norm (EUCAST, CLSI, other) whose breakpoints a susceptibility category rests on."
 * insert PR_CS_VS_Version
+* ^date = "2026-12-17"
 * insert Publisher
 * ^status = #active
 * ^context[0].type = #element

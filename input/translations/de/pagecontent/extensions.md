@@ -13,15 +13,15 @@ benennt das Normsystem, auf dessen Grenzwerten eine Empfindlichkeitskategorie
 beruht — `EUCAST`, `CLSI` oder `Andere`, aus
 [MII VS Mikrobio Susceptibility Norm](ValueSet-mii-vs-mikrobio-susceptibility-norm.html).
 
-Ihr Kontext ist `Observation.interpretation`, nicht die Observation, und genau
+Ihr Kontext ist `Observation.interpretation` und, wenn nur die Kategorie
+berichtet wird, `Observation.value[x]`, nie die Observation selbst, und genau
 darauf kommt es an: Eine Kategorie ist ohne die zugrunde liegenden Grenzwerte
 bedeutungslos, und dieselbe MHK ist unter der einen Norm sensibel und unter der
 anderen resistent. An der Bewertung hängend kann eine einzige gemessene MHK eine
 EUCAST- und eine CLSI-Kategorie nebeneinander tragen, jede mit ihrer eigenen
 Norm. [Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html)
 verlangt sie je Bewertung genau einmal (`1..1 MS`). Die Begründung steht unter
-[Interpretation](interpretation.html), einschließlich des offenen Punktes, dass
-die *Version* der Norm bisher nicht ausdrückbar ist.
+[Interpretation](interpretation.html).
 
 ### MII EX Mikrobio Färbung
 

@@ -14,14 +14,14 @@ names the normative system on whose breakpoints a susceptibility category rests 
 `EUCAST`, `CLSI` or `Andere`, from
 [MII VS Mikrobio Susceptibility Norm](ValueSet-mii-vs-mikrobio-susceptibility-norm.html).
 
-Its context is `Observation.interpretation`, not the Observation, and that is the
+Its context is `Observation.interpretation` and, where only the category is
+reported, `Observation.value[x]`, never the Observation itself, and that is the
 point: a category is meaningless without the breakpoints behind it, and the same
 MIC is susceptible under one norm and resistant under another. Hanging on the
 assessment lets one measured MIC carry a EUCAST and a CLSI category side by side,
 each with its own norm. [Susceptibility](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html)
-requires it once per interpretation (`1..1 MS`). The reasoning is set out under
-[Interpretation](interpretation.html), including the open point that the norm's
-*version* is not yet expressible.
+requires it once per assessment (`1..1 MS`). The reasoning is set out under
+[Interpretation](interpretation.html).
 
 ### MII EX Mikrobio Färbung
 
