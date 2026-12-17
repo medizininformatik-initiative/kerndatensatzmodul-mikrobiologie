@@ -44,7 +44,7 @@ description: "Core Dataset extension module Microbiology of the Medical Informat
 status: active # draft | active | retired | unknown
 # MII modules use CalVer YYYY.n.n (e.g. 2026.0.1) per the MII Module Release
 # Workflow — NOT SemVer. Only the template tooling repos use SemVer.
-version: "2027.0.0-ballot2"
+version: "2027.0.0"
 # packageId pattern per the MII naming convention:
 # de.medizininformatikinitiative.kerndatensatz.<slug> (for example,
 # kerndatensatz-basis uses de.medizininformatikinitiative.kerndatensatz.base).
@@ -62,10 +62,9 @@ copyrightYear: "2019+"
 # Gate-A-Punkt gemeldet, nicht korrigiert (spec §2.2).
 #
 # releaseLabel ist kein Versionsfeld, sondern das Statuslabel, das der IG
-# Publisher in das Kopfbanner rendert. Fuer einen Ballot-Kandidaten ist `ballot`
-# der Wert. Ein Versionsstring an dieser Stelle haette auf dem Ballot-Leitfaden
-# sichtbar `2026.0.0-alpha.6` angezeigt.
-releaseLabel: ballot
+# Publisher in das Kopfbanner rendert. Ein Versionsstring an dieser Stelle
+# haette im Leitfaden sichtbar `2026.0.0-alpha.6` angezeigt.
+releaseLabel: release
 # MIGRATION (spec §2.2): the source declares NO licence anywhere — no LICENSE
 # file, no `license:`, no package-manifest field. This is the TEMPLATE DEFAULT,
 # confirmed as the intended value at Gate A on 2026-08-25, not a carried value,
@@ -75,11 +74,7 @@ releaseLabel: ballot
 # text in LICENSE is an asserted decision, not an unexamined template artefact.
 license: CC-BY-4.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 # Must equal the publication date; go-publish.yml validates this.
-# MIGRATION: the template placeholder RELEASE_DATE has NO value in the source and none may be
-# invented (guardrail 3). The property is omitted rather than filled with a
-# placeholder date. Set it at Gate D, when the publication date is known;
-# go-publish.yml requires it to equal that date.
-date: "2026-09-14"   # Freeze-Datum des Ballot-Kandidaten, identisch mit approvalDate und lastReviewDate
+date: "2026-12-17"   # identisch mit approvalDate und lastReviewDate
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # https://www.hl7.org/fhir/valueset-jurisdiction.html
 # NUM-DIZ takes over IG development and maintenance when MII funding ends
 # (end-2026), so NUM-DIZ is the publisher shown in the footer's
@@ -107,17 +102,12 @@ experimental: false
 # The artifact-* / cqf-* extension set below mirrors the reference module
 # kerndatensatz-basis one-for-one; only the per-module values are placeholders.
 extension:
-  # Freigabe- und Pruefdatum des Ballot-Kandidaten: der 2026-09-14, an dem der
-  # Stand fuer das Ballot eingefroren wird. Auf Entscheidung des
-  # Modulverantwortlichen am 2026-09-10 von 2026-09-09 auf dieses Datum gezogen,
-  # damit beide Angaben den eingefrorenen Stand datieren und nicht einen
-  # Zwischenstand. VERSCHIEBT SICH DER FREEZE, sind beide Daten nachzuziehen —
-  # sie liegen dann in der Zukunft. Beim formalen Release (Gate D) auf das Datum
-  # der dortigen Freigabe zu heben.
+  # Freigabe- und Pruefdatum: das Datum des Releases. Der Ballot-Kandidat trug
+  # hier das Freeze-Datum 2026-09-14.
   - url: http://hl7.org/fhir/StructureDefinition/resource-approvalDate
-    valueDate: "2026-09-14"
+    valueDate: "2026-12-17"
   - url: http://hl7.org/fhir/StructureDefinition/resource-lastReviewDate
-    valueDate: "2026-09-14"
+    valueDate: "2026-12-17"
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -134,7 +124,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.mikrobiologie
       - url: version
-        valueString: "2027.0.0-ballot2"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/modul-mikrobio
   # Year this release sequence became effective

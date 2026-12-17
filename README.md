@@ -10,11 +10,14 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Erweiterungsmoduls
 
 ### Status:
 
-**Aktuelle stabile Version: 2025.0.2**
+**Aktuelle stabile Version: 2027.0.0**
+[Gerenderter Leitfaden](https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/2027.0.0/) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0) · [GitHub-Release](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/releases/tag/v2027.0.0) · [Änderungen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/2027.0.0/de/changes.html)
+
+**Vorherige stabile Version: 2025.0.2**
 [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2025.0.2)
 
-**Aktuelle Ballot-Fassung: 2027.0.0-ballot2** — eingefroren am 2026-09-14
-[Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-ballot2) · [Gerenderter Leitfaden](https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/branches/release/2027.0.0-ballot2/de/index.html) · [Änderungen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/branches/release/2027.0.0-ballot2/de/changes.html) · [Release](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/releases/tag/v2027.0.0-ballot2)
+**Veröffentlichte Versionen**
+[Versionshistorie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/history.html) — formale Publikationen ab 2027.0.0; ältere Versionen auf Simplifier.
 
 **Entwicklungsstand**
 [Gerenderter Leitfaden aus main](https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/branches/main/) · [CI-Builds von main](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/actions/workflows/ig-publisher.yml?query=branch%3Amain)
@@ -26,7 +29,7 @@ Hier erscheinen Änderungen, bevor sie in einer Version publiziert sind.
 Alle veröffentlichten FHIR-Artefakte innerhalb des Projektes verfügen über einen Status, durch welchen der jeweilige Reifegrad abgeleitet werden kann.
 Profile mit dem Status 'Draft' wurden noch nicht ballotiert und können noch diversen und substantiellen Änderungen unterliegen. Verpflichtende und ballotierte Ergebnisse sind unter dem Tab 'Packages' zu finden.
 
-Im Zuge eines Harmonisierungsprozesses zwischen RKI, MIO42 und MII wurde das mikrobiologische Datenmodell grundlegend überarbeitet und die Abstimmung auf den europäischen Kontext (EHDS) ausgeweitet. Sechs Punkte sind im Leitfaden bewusst offengelassen und als Ballotfragen zur Kommentierung gestellt; das ballotierte Release 2027.0.0 folgt nach deren Auswertung.
+Im Zuge eines Harmonisierungsprozesses zwischen RKI, MIO42 und MII wurde das mikrobiologische Datenmodell grundlegend überarbeitet und die Abstimmung auf den europäischen Kontext (EHDS) ausgeweitet. Die Ballotkommentare sind in 2027.0.0 eingearbeitet.
 
 ### Lokal bauen
 
