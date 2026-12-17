@@ -1,10 +1,20 @@
 {
-  "suppress" : [
-    "Terminology_TX_NoValid_16@ImplementationGuide.definition.parameter.code",
-    "MSG_DRAFT",
-    "TERMINOLOGY_TX_WARNING@StructureDefinition.*",
+  "_note": [
+    "Unknown_Code_in_Version: the HL7 Java validator looks the code 'package' of artifact-version-policy-codes (CRMI version policy, input/fsh/rulesets/crmi.fsh) up in version '5.4.1', the package version of hl7.fhir.uv.extensions.r4 that defines the extension, not a version of the CodeSystem. The code is in the CodeSystem version 3.0.0 this module pins (hl7.terminology.r4 7.5.0, input/resources/Parameters-expansion-manifest.json). Suppressed only on that extension, on the StructureDefinitions and the ImplementationGuide. Same as kerndatensatzmodul-labor.",
+    "TYPE_SPECIFIC_CHECKS_DT_URL_EXAMPLE: the examples use example.org identifier systems on purpose; -forPublication reports them as errors. Suppressed only on the resource types the examples use, not on conformance resources.",
+    "ImplementationGuide.definition.parameter.code: the IG Publisher parameters (copyrightyear, path-expansion-params, ...) are not in the R4 value set guide-parameter-code, which binds the code as required; every IG built with the IG Publisher has them. From the template default (Terminology_TX_NoValid_16) and kerndatensatz-basis (UNABLE_TO_INFER_CODESYSTEM).",
+    "dom-6: the IG Publisher generates the narrative; the validator checks the sources without it. From the template default."
+  ],
+  "suppress": [
     "http://hl7.org/fhir/StructureDefinition/DomainResource#dom-6",
-    "UNABLE_TO_INFER_CODESYSTEM@StructureDefinition.*",
-    "Terminology_TX_NoValid_16@StructureDefinition.*"
+    "Unknown_Code_in_Version@StructureDefinition.extension.value.ofType(CodeableConcept).coding.code",
+    "Unknown_Code_in_Version@ImplementationGuide.extension.value.ofType(CodeableConcept).coding.code",
+    "Terminology_TX_NoValid_16@ImplementationGuide.definition.parameter.code",
+    "UNABLE_TO_INFER_CODESYSTEM@ImplementationGuide.definition.parameter.code",
+    "TYPE_SPECIFIC_CHECKS_DT_URL_EXAMPLE@DiagnosticReport.*",
+    "TYPE_SPECIFIC_CHECKS_DT_URL_EXAMPLE@Observation.*",
+    "TYPE_SPECIFIC_CHECKS_DT_URL_EXAMPLE@Organization.*",
+    "TYPE_SPECIFIC_CHECKS_DT_URL_EXAMPLE@Patient.*",
+    "TYPE_SPECIFIC_CHECKS_DT_URL_EXAMPLE@Specimen.*"
   ]
 }

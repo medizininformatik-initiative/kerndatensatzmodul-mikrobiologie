@@ -9,24 +9,17 @@
 # sich verstaendlich ist, und keine leeren Kommentarzeilen. Diese Kopfzeilen sind
 # unschaedlich, weil eine Leerzeile zwischen ihnen und dem ersten Muster steht.
 
-# Der Terminologieserver hat fuer http://hl7.org/fhir/ValueSet/all-languages eine unvollstaendige Expansion; betrifft jedes zweisprachige Modul dieses Templates. Uebernommen aus kerndatensatz-basis.
-The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
-The System URI could not be determined for the code 'de-DE' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
-The System URI could not be determined for the code 'en' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
-The System URI could not be determined for the code 'en-US' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'
-The value provided ('de') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
-The value provided ('de-DE') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'de-DE' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#de-DE' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
-The value provided ('en') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'en' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#en' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
-The value provided ('en-US') was not found in the value set 'All Languages' (http://hl7.org/fhir/ValueSet/all-languages|4.0.1), and a code is required from this value set  (error message = The System URI could not be determined for the code 'en-US' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1'; The provided code '#en-US' was not found in the value set 'http://hl7.org/fhir/ValueSet/all-languages|4.0.1')
+# Die Elementnamen der Logical Models folgen dem abgenommenen ART-DECOR-Modell (deutsches CamelCase); eld-20 ist eine Empfehlung fuer Codegeneratoren und keine Konformitaetsanforderung, wortgleich im Basismodul Labor unterdrueckt.
+%Constraint failed: eld-20: 'Element names should be simple alphanumerics%
 
-# Die Elementnamen der Logical Models folgen dem abgenommenen ART-DECOR-Modell (deutsches CamelCase); eld-20 ist eine Empfehlung fuer Codegeneratoren und keine Konformitaetsanforderung. 315 Meldungen, wortgleich im Basismodul Labor unterdrueckt.
-Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))'
-
-# Quittung fuer pin-canonicals: pin-all in sushi-config.yaml — der Publisher meldet jede Referenz, die er auf eine Version festlegt. 5866 Meldungen.
+# Quittung fuer pin-canonicals: pin-all in sushi-config.yaml — der Publisher meldet jede Referenz, die er auf eine Version festlegt.
 %Pinned the version of%
 
 # Die xver-Extension wird als eigene Kopie mitgefuehrt, weil Simplifier die xver-Pakete nicht unterstuetzt, und ist zugleich als Abhaengigkeit gesetzt; beide Definitionen derselben Canonical kollidieren zwangslaeufig. Begruendung in input/fsh/extensions/ExtensionObservation_TriggeredBy.fsh.
 %potential matches for the url 'http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy'%
+
+# Extension-Referenzen bleiben unversioniert wie im ganzen KDS; die Version legt pin-canonicals bei der Publikation fest. Wortgleich im Basismodul Labor.
+%multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/extension-quantity-translation'%
 
 # OIDs fuer ValueSets und CodeSystems sind eine Empfehlung fuer OID-basierte Systeme (CDA); auto-oid-root braucht einen zugewiesenen MII-Wurzel-OID, der nicht vorliegt. Das Basismodul Labor haelt es genauso.
 %should have an OID assigned%
@@ -40,8 +33,8 @@ Constraint failed: eld-20: 'Element names should be simple alphanumerics with a 
 # Der zweite category-Eintrag traegt absichtlich die Mikrobiologie-Kategorie MB; die HL7-Basisbindung (preferred) erfuellt der erste Eintrag mit `laboratory`.
 %None of the codings provided are in the value set 'Observation Category Codes'%
 
-# artifact-topic verweist auf den NCI Thesaurus, den der Publisher nicht aufloesen kann; dieselbe Wurzel wie die Unknown-Code-Meldungen.
-%Reference to draft CodeSystem%
+# Das CodeSystem spdx-license gehoert der FHIR-Kernspezifikation und wird dort als draft gefuehrt. Wortgleich im Basismodul Labor.
+%Reference to draft CodeSystem http://hl7.org/fhir/spdx-license%
 
 # ext-R5-Observation.triggeredBy ist eine zeichengleiche Kopie der HL7-Extension aus xver 0.1.0; die Meldung verlangt eine neuere HL7-Hausregel, die das Originalpaket selbst nicht erfuellt.
 %The nominated WG 'fhir' means that%
@@ -49,8 +42,11 @@ Constraint failed: eld-20: 'Element names should be simple alphanumerics with a 
 # Die Resource-Id folgt der MII-Namenskonvention (mii-ig-mikrobiologie) und nicht der packageId; das Basismodul Labor haelt es genauso.
 The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.mikrobiologie
 
-# artifact-topic kodiert die Modulthemen mit dem NCI Thesaurus, der kein FHIR-Terminologieserver ist: C16851 Microbiology, C217438 Diagnostic Microbiology Testing, C25294 Laboratory Procedure, alle am 2026-09-10 gegen die NCI-EVS-API geprueft.
-%in the CodeSystem 'http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl'%
+# Die uri-Sub-Extension von package-source traegt die Modul-Basis-URL; die identifiziert bewusst kein Artefakt. Wortgleich im Basismodul Labor.
+No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-mikrobio'
+
+# Die Skripte in scripts/ sind das Werkzeug des Modul-Templates (sync-scripts.yml) und laufen nicht im Publisher; Skripte im Wurzelverzeichnis bleiben ein Fehler.
+%scripts or programs in sub-folders: scripts/%
 
 # Verweis auf ein FREMDES experimentelles CodeSystem: der NCI Thesaurus aus artifact-topic. Bewusst je System gefiltert, damit ein eigenes experimentelles CodeSystem sichtbar bliebe.
 %Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl%
@@ -58,10 +54,17 @@ The Implementation Guide Resource id should be de.medizininformatikinitiative.ke
 # Verweis auf ein FREMDES experimentelles CodeSystem: observation-triggeredbytype aus der mitgefuehrten R5-Extension.
 %Reference to experimental CodeSystem http://hl7.org/fhir/observation-triggeredbytype%
 
-# Das ValueSet jurisdiction umfasst ISO 3166-2, fuer das keine THO-Version eine Definition mit Inhalt liefert (7.1.0/7.2.0/7.3.0 gar nicht, 6.2.0 nur einen leeren Stummel, gemessen 2026-09-09); unsere eigene Kodierung urn:iso:std:iso:3166#DE ist korrekt.
+# Das ValueSet jurisdiction umfasst ISO 3166-2, fuer das kein Paket eine Definition mit Inhalt liefert; unsere eigene Kodierung urn:iso:std:iso:3166#DE ist korrekt.
 %A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found%
 
-# UCUM liegt auf beiden Terminologieservern nur ohne Codeliste vor (SU-TermServ 2024.7.1, tx.fhir.org 2.2, angefragt wird 3.0.1); 'null' ist die Publisher-Darstellung eines nicht aufloesbaren Systems und kein fehlendes system in unseren Daten.
-%Resolved system http://unitsofmeasure.org%
-%A definition for CodeSystem 'http://unitsofmeasure.org' could not be found%
-%A definition for CodeSystem 'null' could not be found%
+# UCUM liegt auf dem Terminologieserver nur ohne Codeliste vor; 'null' ist die Publisher-Darstellung eines nicht aufloesbaren Systems, und der Code '1' (Einheit eins) ist gueltiges UCUM.
+%A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found%
+%A definition for CodeSystem 'null' version 'null' could not be found%
+%Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org'%
+
+# LOINC fuehrt 101433-1 als Ord, gibt aber {score} als Beispieleinheit an; der Nugent-Score ist eine Zahl von 0 bis 10 und wird als Quantity berichtet.
+%The LOINC code 101433-1 (%
+%The profile fixes the LOINC code 101433-1,%
+
+# Die zwei PlantUML-Diagramme auf uml-diagrams.html vergeben dieselben Entitaets-IDs; nichts verweist auf sie, und das anstehende PlantUML-Refactoring des Templates loest es.
+%The html source has duplicate element ids: ent0002,%
