@@ -1,8 +1,5 @@
 # Code Systems - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 This page lists the code systems the **Microbiology** module defines itself (naming convention `MII_CS_<Module>_<Name>`). They cover what the international terminologies do not.

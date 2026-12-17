@@ -1,8 +1,5 @@
 # Versioning - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* **Versioning**
-
 ## Versioning
 
 The module follows MII calendar versioning. The version published here is `2027.0.0-ballot2`, the ballot release of the 2027.0.0 line; detailed changes are recorded in the [changelog](changes.md), and how the scheme is expressed as CRMI metadata is described under [Metadata Overview](metadata.md).

@@ -1,18 +1,6 @@
 # MII VS Mikrobio MRGN Klasse [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio MRGN Klasse [LOINC]**
-
 ## ValueSet: MII VS Mikrobio MRGN Klasse [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mrgn-klasse-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2023-03-02 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_MRGN_Klasse_LOINC |
-
- 
-Ergebnis-ValueSet für die MRGN-Klassifikation: 2MRGN, 3MRGN und 4MRGN nach RKI-Kategorisierung. Die negative Einstufung steht im modul­eigenen CodeSystem, da die LOINC-AnswerList sie nicht führt. 
 
  **References** 
 

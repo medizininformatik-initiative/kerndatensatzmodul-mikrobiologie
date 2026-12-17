@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Probe - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Probe**
-
 ## Example Specimen: MII EXA Mikrobio Probe
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Probe](StructureDefinition-mii-pr-mikrobio-probe.md)
+Profile: [MII PR Mikrobio Probe](StructureDefinition-mii-pr-mikrobio-probe.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: `https://example.org/fhir/sid/test-specimen`/probe-1
 
@@ -40,7 +38,12 @@ Profile: [MII PR Mikrobio Probe](StructureDefinition-mii-pr-mikrobio-probe.md)
   "resourceType" : "Specimen",
   "id" : "mii-exa-mikrobio-probe",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "system" : "https://example.org/fhir/sid/test-specimen",

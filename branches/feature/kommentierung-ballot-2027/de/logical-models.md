@@ -1,8 +1,5 @@
 # Logische Modelle - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Logische Modelle**
-
 ## Logische Modelle
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -25,17 +22,17 @@ Es ist zu beachten, dass die Logical Models rein auf die Abbildung der Datenelem
 
 Der mikrobiologische Befund, abgeleitet aus dem Profil `mii-pr-mikrobio-diagnostic-report`. Er verweist über `Untersuchung` auf die enthaltenen Einzeluntersuchungen.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 
 ### Untersuchung
 
 Die abstrakte Basisklasse aller mikrobiologischen Untersuchungen. Sie enthält die Angaben, die das Profil `mii-pr-labor-laboruntersuchung` zusammen mit den mikrobiologiespezifischen Festlegungen für jede Untersuchung vorsieht: Identifikation, Status, Patient, Probenmaterial, Zeitpunkte, interpretationsbeeinflussende Eigenschaften und die auslösende Untersuchung.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 
 ### Untersuchungsarten
 
 Die fachlichen Ausprägungen einer mikrobiologischen Untersuchung. Dieses Modell leitet von **Untersuchung** ab und erbt damit alle dort beschriebenen gemeinsamen Angaben; die folgende Tabelle listet nur die Attribute, die die jeweilige Ausprägung zusätzlich festlegt.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 

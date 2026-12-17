@@ -1,9 +1,5 @@
 # Profilauswahl und Abgrenzung - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Profilauswahl und Abgrenzung**
-
 ## Profilauswahl und Abgrenzung
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -137,6 +133,8 @@ Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in `component[
 | Giardia, gezielt mikroskopisch gesucht | Spezifische Mikroskopie | `104404-9`(Zysten),`104405-6`(Trophozoiten) | `260373001 \|Detected\|` | optional |
 | Giardia, offene Untersuchung | Allgemeine Bestimmung | `41852-5` | `78181009 \|Giardia duodenalis\|`, Methode Mikroskopie | – |
 | **P. falciparum**im Blutausstrich, ++ | Allgemeine Bestimmung | `41852-5` | `30020004 \|Plasmodium falciparum\|`, Methode Mikroskopie | `441517005 \|Present two plus out of three plus\|` |
+| keine Bakterien | Allgemeine Bestimmung | `23667-9` | `260415000 \|Not detected\|`, Methode Mikroskopie | – |
+| keine Hefen, Gramfärbung | Spezifische Mikroskopie | `74759-2` | `260415000 \|Not detected\|` | – |
 
 ### Abgrenzung der drei Aussagetypen
 
@@ -350,4 +348,18 @@ Beispielkette, Urinkultur mit **Escherichia coli**:
 1. [Keimzahl](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.md)
 1. Empfindlichkeit:[Piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.md),[Cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md),[Ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md),[Meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md)
 1. [MRGN-Klasse](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.md)
+
+### Normalflora
+
+Normalflora meldet die Identifizierung, nicht die Kultur, wie im Modell der HL7 EU Lab Semantic Workgroup. Der Wert ist `23506009 |Normal flora|` oder ein spezifischeres Kind, z. B. `1003772006 |Normal flora of pharynx|`; `interpretation` trägt immer `23506009`. An der Kultur steht keine `interpretation`.
+
+| | | |
+| :--- | :--- | :--- |
+| nur Normalflora, z. B. Urethralflora im Urin | `365698005 \|Organism growth\|` | `value``31021000087105 \|Normal urogenital microbiota\|`,`interpretation``23506009` |
+| **S. aureus**, daneben Normalflora | `365698005 \|Organism growth\|` | je Bestandteil eine:**S. aureus**; Normalflora wie oben |
+| Erreger, als Normalflora bewertet, z. B.**S. epidermidis**im Wundabstrich | `365698005 \|Organism growth\|` | `value`der Erreger,`interpretation``23506009` |
+
+`23506009` liegt nicht in der Organismus-Hierarchie; eine Abfrage auf `interpretation` `23506009` findet alles, was als Normalflora bewertet ist.
+
+Beispiel: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md)
 

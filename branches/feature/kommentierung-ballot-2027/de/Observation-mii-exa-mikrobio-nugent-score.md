@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Nugent Score - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Nugent Score**
-
 ## Beispiel Observation: MII EXA Mikrobio Nugent Score
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Nugent Score](StructureDefinition-mii-pr-mikrobio-nugent-score.md)
+Profil: [MII PR Mikrobio Nugent Score](StructureDefinition-mii-pr-mikrobio-nugent-score.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/nugent-1
 
@@ -26,7 +24,7 @@ Profile: [MII PR Mikrobio Nugent Score](StructureDefinition-mii-pr-mikrobio-nuge
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: 7 1 (Details: UCUM code1 = '1')
 
@@ -43,7 +41,12 @@ Profile: [MII PR Mikrobio Nugent Score](StructureDefinition-mii-pr-mikrobio-nuge
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-nugent-score",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {

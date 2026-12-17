@@ -1,17 +1,6 @@
 # R5: Triggering observation(s) (new) - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **R5: Triggering observation(s) (new)**
-
 ## Extension: R5: Triggering observation(s) (new) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:ExtensionObservation_TriggeredBy |
-
-R5: `Observation.triggeredBy` (new:BackboneElement)
 
 **Context of Use**
 
@@ -27,7 +16,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -51,7 +40,7 @@ Other representations of profile: [CSV](../StructureDefinition-ext-R5-Observatio
   "title" : "R5: Triggering observation(s) (new)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

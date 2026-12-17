@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Resistenzmechanismen Determinanten - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Resistenzmechanismen Determinanten**
-
 ## Example Observation: MII EXA Mikrobio Resistenzmechanismen Determinanten
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md)
+Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/res-mech-1
 
@@ -26,7 +24,7 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: Detected (qualifier value)
 
@@ -43,7 +41,12 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-resistenzmechanismen-determinanten",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {

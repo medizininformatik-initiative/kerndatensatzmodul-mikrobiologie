@@ -1,18 +1,6 @@
 # MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC]**
-
 ## ValueSet: MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Allgemeine_Bestimmung_Tests_LOINC |
-
- 
-Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete Identifizierung eines Mikroorganismus. Bevorzugt wird 41852-5; die übrigen Codes sind gleichwertig zulässig, wo das Labor die Erregergruppe oder das Sequenzierziel im Code benennt. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete
   "title" : "MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

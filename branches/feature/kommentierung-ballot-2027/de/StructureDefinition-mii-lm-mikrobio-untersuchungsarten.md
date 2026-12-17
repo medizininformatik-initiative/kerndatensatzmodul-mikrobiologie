@@ -1,18 +1,6 @@
 # MII LM Mikrobio Untersuchungsarten - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Mikrobio Untersuchungsarten**
-
 ## Logisches Modell: MII LM Mikrobio Untersuchungsarten 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchungsarten | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_LM_Mikrobio_Untersuchungsarten |
-
- 
-Fachliche Ausprägungen der mikrobiologischen Untersuchung für die grafische Darstellung des Mikrobiologie-Datenmodells 2027 [DE] 
 
 **Usages:**
 
@@ -24,33 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [MII_LM_Mikrobio_Untersuchung](StructureDefinition-mii-lm-mikrobio-untersuchung.md) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_LM_Mikrobio_Untersuchung](StructureDefinition-mii-lm-mikrobio-untersuchung.md) 
-
-** Summary **
-
-Mandatory: 0 element(21 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII LM Mikrobio Untersuchung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung)](StructureDefinition-mii-lm-mikrobio-untersuchung.md)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -61,16 +32,6 @@ Diese Struktur ist abgeleitet von [MII_LM_Mikrobio_Untersuchung](StructureDefini
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_LM_Mikrobio_Untersuchung](StructureDefinition-mii-lm-mikrobio-untersuchung.md) 
-
-** Summary **
-
-Mandatory: 0 element(21 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII LM Mikrobio Untersuchung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung)](StructureDefinition-mii-lm-mikrobio-untersuchung.md)
 
  
 
@@ -94,7 +55,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
   "title" : "MII LM Mikrobio Untersuchungsarten",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -190,6 +151,28 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+      "short" : "Bebrütungsdauer",
+      "definition" : "Wie lange die Kultur bebrütet wurde (UCUM); bei kein Wachstum die Dauer, nach der nichts gewachsen ist.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+      "short" : "Bebrütungstemperatur",
+      "definition" : "Bei welcher Temperatur die Kultur bebrütet wurde, in Grad Celsius (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
       }]
     },
     {
@@ -599,7 +582,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Ergebnis",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Ergebnis",
       "short" : "Ergebnis",
-      "definition" : "Identifizierter Mikroorganismus bzw. identifiziertes Agens, oder nicht nachgewiesen (SNOMED CT).",
+      "definition" : "Identifizierter Mikroorganismus bzw. identifiziertes Agens, Normalflora, wenn nur sie gewachsen ist, oder nicht nachgewiesen (SNOMED CT).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -611,6 +594,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Untersuchungsmethode",
       "short" : "Untersuchungsmethode",
       "definition" : "Eingesetztes Nachweis- bzw. Identifikationsverfahren (SNOMED CT).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.BewertungNormalflora",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.BewertungNormalflora",
+      "short" : "Bewertung als Normalflora",
+      "definition" : "Normalflora (SNOMED CT 23506009), wenn das Labor das Ergebnis als Normalflora bewertet.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -699,6 +693,28 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+      "short" : "Bebrütungsdauer",
+      "definition" : "Nur bei kulturellem Nachweis: wie lange bebrütet wurde (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+      "short" : "Bebrütungstemperatur",
+      "definition" : "Nur bei kulturellem Nachweis: bei welcher Temperatur bebrütet wurde, in Grad Celsius (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
       }]
     },
     {

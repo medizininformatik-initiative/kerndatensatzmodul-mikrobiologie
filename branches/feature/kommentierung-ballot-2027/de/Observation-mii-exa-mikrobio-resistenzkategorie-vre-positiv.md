@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Resistenzkategorie VRE positiv - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Resistenzkategorie VRE positiv**
-
 ## Beispiel Observation: MII EXA Mikrobio Resistenzkategorie VRE positiv
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md)
+Profil: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/reskat-vre-pos
 
@@ -26,7 +24,7 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
 
 **effective**: 2026-04-03 15:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: Positive
 
@@ -46,7 +44,12 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-resistenzkategorie-vre-positiv",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {

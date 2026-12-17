@@ -1,8 +1,5 @@
 # Guidance - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 The **Microbiology** module covers the detection, characterisation and description of microorganisms — bacteria, viruses, fungi, prions and protozoa. Its information model describes the different investigations uniformly as FHIR Observations, with the aim of covering the microbiological laboratory procedures in common use.

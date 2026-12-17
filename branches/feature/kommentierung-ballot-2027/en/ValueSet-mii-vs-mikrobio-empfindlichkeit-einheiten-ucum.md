@@ -1,18 +1,6 @@
 # MII VS Mikrobio Empfindlichkeit Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Empfindlichkeit Einheiten [UCUM]**
-
 ## ValueSet: MII VS Mikrobio Empfindlichkeit Einheiten [UCUM] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum | *Version*:2027.0.0-ballot2 |
-| Active as of 2023-03-02 | *Computable Name*:MII_VS_Mikrobio_Empfindlichkeit_Einheiten_UCUM |
-
- 
-Einheiten-ValueSet für die phänotypische Empfindlichkeitstestung (UCUM): minimale Hemmkonzentration in mg/L oder Hemmhofdurchmesser in mm. 
 
  **References** 
 

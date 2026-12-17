@@ -1,35 +1,23 @@
 # MII PR Mikrobio Titer - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Titer**
-
 ## Resource Profile: MII PR Mikrobio Titer 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_PR_Mikrobio_Titer |
-
- 
-Titer beschreibt eine semiquantitative Messung aus seriellen Verdünnungsreihen, berichtet als Verhältnis (z. B. 1:160). 
 
 Titre describes a semi-quantitative measurement from serial dilution series, reported as a ratio (e.g. 1:160).
 
 ### Search
 
-The value is a `Ratio` with the numerator fixed at `1`; the dilution level is in the denominator. The base search parameter `value-quantity` does not apply here - its definition is `(Observation.value as Quantity) | (Observation.value as SampledData)` and does not include `Ratio`. The module-specific search parameter `titer` is therefore available for searching:
+The value is a `Ratio` with the numerator fixed at `1`; the dilution level is in the denominator. `value-quantity` does not cover `Ratio`; the search parameter `value-ratio-denominator` from the MII Meta module does, and the laboratory module lists it as well:
 
 | | |
 | :--- | :--- |
-| Canonical | `https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-titer` |
+| Canonical | `https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator` |
 | Type | `quantity` |
 | Expression | `Observation.value.ofType(Ratio).denominator` |
 
 Since the numerator is fixed at `1`, a larger denominator corresponds to a higher titre:
 
 ```
-GET Observation?code=http://loinc.org|22497-2&titer=gt160
+GET Observation?code=http://loinc.org|22497-2&value-ratio-denominator=gt160
 
 ```
 
@@ -51,7 +39,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -198,7 +186,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-t
   "title" : "MII PR Mikrobio Titer",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

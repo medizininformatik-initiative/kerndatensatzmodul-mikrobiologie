@@ -1,18 +1,6 @@
 # MII VS Mikrobio Morphologie Ergebnis [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Morphologie Ergebnis [SNOMED]**
-
 ## ValueSet: MII VS Mikrobio Morphologie Ergebnis [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-morphologie-ergebnis-snomed | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Morphologie_Ergebnis_SNOMED |
-
- 
-Ergebnis-ValueSet für die Mikroskopie: die mikroskopisch beobachtete morphologische Gruppe, etwa grampositive Kokken in Haufen oder gramnegative Stäbchen. Eine Speziesidentifizierung gehört nicht hierher, auch wenn sie mikroskopisch gestellt wurde. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Ergebnis-ValueSet für die Mikroskopie: die mikroskopisch beobachtete morphologi
   "title" : "MII VS Mikrobio Morphologie Ergebnis [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

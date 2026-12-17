@@ -1,9 +1,5 @@
 # Specimen - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Specimen**
-
 ## Specimen
 
 ### Report - Specimen
@@ -15,11 +11,21 @@ The following elements are particularly relevant for the microbiological use cas
 * **`Specimen.type[sct]`**
  Should be populated with the specimen type. This applies even where the material is already pre-coordinated in the LOINC code used, so that the specimen type is available in a structured form and independently of the Observation code.
 * **`Specimen.container.type`**
- Populated where the bottle or medium is known, e.g. `767385003 |Aerobic blood culture bottle|`. `Specimen.type` may be pre-coordinated, such as `866033003 |Blood specimen in aerobic blood culture bottle|`, but must then agree with `container.type`.
+ Populated where the container says something about the investigation, above all for blood culture bottles, e.g. `767385003 |Aerobic blood culture bottle|`; for swabs it stays empty. `Specimen.type` may be pre-coordinated, such as `866033003 |Blood specimen in aerobic blood culture bottle|`, but must then agree with `container.type`.
 * **`Specimen.collection.collected[x]`**
  Gives the time of specimen collection. If that is not known, the time of specimen receipt may be documented instead.
 * **`Specimen.parent`**
  Represents the relationship to the specimen from which another specimen was derived or taken, e.g. for further-processed materials or materials obtained from primary specimens.
+
+### Searching
+
+Each question has one element:
+
+| | | |
+| :--- | :--- | :--- |
+| Material (blood, pleural fluid, wound swab) | `Specimen.type`, with subsumption | everything below`119297000 \|Blood specimen\|`, which includes pre-coordinated codes such as`866033003` |
+| Container (blood culture bottle) | `Specimen.container.type` | everything below`878860002 \|Blood culture bottle\|` |
+| Aerobic / anaerobic | `Observation.method`of the culture | `703750006 \|Aerobic culture technique\|`,`703751005 \|Anaerobic culture technique\|` |
 
 ### Isolate as a specimen of its own
 
@@ -31,14 +37,10 @@ An isolate may be represented as a specimen of its own, as in the model of the H
 
 The investigations of one organism — identification, susceptibility, MRGN class, resistance category status, predicted susceptibility, and resistance mechanisms and virulence factors determined on the isolate — then reference the isolate. Culture and colony count stay with the original specimen. This makes the link to the organism unambiguous even without references; the [urine example](profilauswahl-und-abgrenzung.md#chain-general-culture) shows it.
 
-### Specimen.processing: staining
+### Staining and incubation: on the Observation
 
-The staining technique is **not** given under `Specimen.processing.procedure`, as the HL7 EU Lab Semantic Workgroup proposes, but in an extension on the Observation, [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.md), with the same codes — see [Microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#staining): one specimen is often stained several times without the laboratory creating sub-specimens, and only on the Observation does it remain clear which stain belongs to which finding.
+Neither goes into `Specimen.processing`. From one specimen the laboratory often prepares several slides and sets up several cultures (aerobic, anaerobic, fungal) without creating sub-specimens; only on the Observation does it remain clear which stain or which incubation belongs to which finding.
 
-### Incubation duration and temperature
-
-Both are optional. Where a site supplies them, they go into `Specimen.processing`:
-
-* **Duration** — `Specimen.processing.time[x]` as a `Period`. `Specimen.processing` has no `Duration` element of its own (`Specimen.collection.duration` refers to collection), so start and end are the FHIR-native form. That is precisely what the European data model asks for when it notes that its candidate LOINC code `80581-2` "mandates for start/enddate" — with a `Period` the requirement is met and no new LOINC code is needed.
-* **Temperature** — the extension `MII_EX_Biobank_Temperaturbedingungen`, whose context is `Specimen.processing` and whose value is a `Range`. The right element and the right datatype for "35-37 degrees C", and optional since the base profile's `2027.0.0-ballot`.
+* **Staining** — [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.md), with the codes the HL7 EU Lab Semantic Workgroup uses under `Specimen.processing.procedure`; see [Microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#staining).
+* **Incubation** — [`extension[bebruetung]`](StructureDefinition-mii-ex-mikrobio-bebruetung.md) on the [General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md) and, for a targeted culture, on the [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md): the duration as a `Duration`, the temperature as a `Range` in °C, both optional. With a negative result the duration is the time after which nothing grew. The HL7 EU Lab Semantic Workgroup does not code the incubation.
 

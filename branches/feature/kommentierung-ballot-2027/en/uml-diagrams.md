@@ -1,9 +1,5 @@
 # UML Diagrams - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **UML Diagrams**
-
 ## UML Diagrams
 
 UML overviews of the data models of the **Microbiology** module and their relationships. The editable sources are `input/images-source/*.plantuml`; the IG Publisher renders them to SVG during the build, so no rendered image is checked in.

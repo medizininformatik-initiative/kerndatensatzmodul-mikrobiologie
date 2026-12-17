@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code**
-
 ## Example Observation: MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code
 
 -------
@@ -12,7 +8,13 @@
 
 -------
 
-Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md)
+Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
+
+> **MII EX Mikrobio Bebrütung**
+* dauer: 48 hour (Details: UCUM codeh = 'h')
+* temperatur: 35-37 °C
 
 **identifier**: Observation Instance Identifier/allg-kultur-2
 
@@ -26,7 +28,7 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: No growth (qualifier value)
 
@@ -43,8 +45,42 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-allgemeine-kultur-methodenneutral",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
+  "extension" : [{
+    "extension" : [{
+      "url" : "dauer",
+      "valueDuration" : {
+        "value" : 48,
+        "unit" : "hour",
+        "system" : "http://unitsofmeasure.org",
+        "code" : "h"
+      }
+    },
+    {
+      "url" : "temperatur",
+      "valueRange" : {
+        "low" : {
+          "value" : 35,
+          "unit" : "°C",
+          "system" : "http://unitsofmeasure.org",
+          "code" : "Cel"
+        },
+        "high" : {
+          "value" : 37,
+          "unit" : "°C",
+          "system" : "http://unitsofmeasure.org",
+          "code" : "Cel"
+        }
+      }
+    }],
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung"
+  }],
   "identifier" : [{
     "type" : {
       "coding" : [{

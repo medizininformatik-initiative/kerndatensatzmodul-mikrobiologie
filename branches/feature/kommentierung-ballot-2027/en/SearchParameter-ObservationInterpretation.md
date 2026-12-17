@@ -1,18 +1,6 @@
 # ObservationInterpretation - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **ObservationInterpretation**
-
 ## SearchParameter: ObservationInterpretation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-interpretation | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:ObservationInterpretation |
-
- 
-Suche nach der Interpretation einer mikrobiologischen Observation. 
 
 
 
@@ -26,7 +14,7 @@ Suche nach der Interpretation einer mikrobiologischen Observation.
   "version" : "2027.0.0-ballot2",
   "name" : "ObservationInterpretation",
   "status" : "active",
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

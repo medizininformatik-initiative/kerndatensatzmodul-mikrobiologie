@@ -1,8 +1,5 @@
 # Value Sets - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* **Value Sets**
-
 ## Value Sets
 
 This page lists the ValueSets of the **Microbiology** module (naming convention `MII_VS_<Module>_<Name>`). Each row names what the set is for; follow the link for its codes and expansion. The code systems they draw from are described on the [Code Systems](code-systems.md) page; for general guidance on using codes see [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html).
@@ -12,7 +9,7 @@ This page lists the ValueSets of the **Microbiology** module (naming convention 
 | | |
 | :--- | :--- |
 | [MII VS Labor Laborergebnis Semiquantitativ](ValueSet-mii-vs-labor-laborergebnis-semiquantitativ.md) | Kodierung für semi-quantitative Laborergebnisse |
-| [MII VS Mikrobio Allgemeine Bestimmung Ergebnis SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.md) | Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus oder das negative Ergebnis, wenn kein Erreger identifiziert wurde. |
+| [MII VS Mikrobio Allgemeine Bestimmung Ergebnis SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.md) | Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus, die Normalflora, wenn nur sie gewachsen ist, oder das negative Ergebnis, wenn kein Erreger identifiziert wurde. |
 | [MII VS Mikrobio Allgemeine Bestimmung Methode SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed.md) | Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF. |
 | [MII VS Mikrobio Allgemeine Bestimmung Tests LOINC](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc.md) | Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete Identifizierung eines Mikroorganismus. Bevorzugt wird 41852-5; die übrigen Codes sind gleichwertig zulässig, wo das Labor die Erregergruppe oder das Sequenzierziel im Code benennt. |
 | [MII VS Mikrobio Allgemeine Kultur Methode SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-kultur-methode-snomed.md) | Methoden-ValueSet für die allgemeine Kultur: Kulturverfahren ohne Einschränkung auf einen vordefinierten Erreger, einschließlich aerober und anaerober Bebrütung. |

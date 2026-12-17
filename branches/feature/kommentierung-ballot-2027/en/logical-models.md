@@ -1,8 +1,5 @@
 # Logical Models - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* **Logical Models**
-
 ## Logical Models
 
 The logical data models of the **Microbiology** module describe the domain dataset independently of its concrete FHIR representation.
@@ -23,17 +20,17 @@ Note that the logical models aim solely at representing the data elements and th
 
 The microbiological report, derived from the profile `mii-pr-mikrobio-diagnostic-report`. It references the individual investigations it contains via **Investigation**.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 
 ### Investigation
 
 The abstract base class of all microbiological investigations. It carries the statements that the profile `mii-pr-labor-laboruntersuchung`, together with the microbiology-specific rules, prescribes for every investigation: identification, status, patient, specimen material, timings, properties influencing interpretation, and the triggering investigation.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 
 ### Investigation types
 
 The domain variants of a microbiological investigation. This model derives from **Investigation** and therefore inherits all the common statements described there; the table below lists only the attributes that the respective variant additionally specifies.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 

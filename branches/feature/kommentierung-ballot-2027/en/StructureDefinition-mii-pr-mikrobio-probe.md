@@ -1,18 +1,6 @@
 # MII PR Mikrobio Probe - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Probe**
-
 ## Resource Profile: MII PR Mikrobio Probe 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_PR_Mikrobio_Probe |
-
- 
-Probe beschreibt das mikrobiologisch untersuchte Material. Das Profil leitet vom Bioproben-Basisprofil der MII-Biobank ab und ergaenzt die Erwartungen der mikrobiologischen Diagnostik. 
 
 Specimen describes the material examined microbiologically. The profile derives from [MII_PR_Biobank_Specimen_Bioprobe_Core](https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core), a base profile written so that modules derive from it rather than implement it directly. `Observation.specimen` of every investigation profile in this module references it.
 
@@ -29,7 +17,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -85,7 +73,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-p
   "title" : "MII PR Mikrobio Probe",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -155,12 +143,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-p
     {
       "id" : "Specimen.processing",
       "path" : "Specimen.processing",
-      "comment" : "Bis 2027.0.0-ballot.rc2 verlangte der Parent hier verpflichtend die Extension 'temperaturbedingungen', eine Pflicht aus der Lagerung von Bioproben ohne Aussage fuer die mikrobiologische Aufarbeitung. Seit 2027.0.0-ballot ist sie 0..1 und auf den Lagerprozess-Slice begrenzt. Die Faerbetechnik wird trotzdem nicht hier, sondern in Observation.extension[faerbung] angegeben: Eine Probe wird oft mehrfach gefaerbt, ohne dass das Labor Unterproben anlegt, und nur an der Observation bleibt erkennbar, welche Faerbung zu welchem Befund gehoert."
+      "comment" : "Bis 2027.0.0-ballot.rc2 verlangte der Parent hier verpflichtend die Extension 'temperaturbedingungen', eine Pflicht aus der Lagerung von Bioproben ohne Aussage fuer die mikrobiologische Aufarbeitung. Seit 2027.0.0-ballot ist sie 0..1 und auf den Lagerprozess-Slice begrenzt. Faerbetechnik und Bebruetung werden trotzdem nicht hier angegeben, sondern in Observation.extension[faerbung] und Observation.extension[bebruetung]: Aus einer Probe entstehen oft mehrere Praeparate und Kulturen, ohne dass das Labor Unterproben anlegt, und nur an der Observation bleibt erkennbar, was zu welchem Befund gehoert."
     },
     {
       "id" : "Specimen.container.type",
       "path" : "Specimen.container.type",
-      "short" : "Gefaess, z. B. Blutkulturflasche. Befuellen, wenn Flasche oder Medium bekannt sind; ein praekoordinierter Specimen.type muss dazu passen."
+      "short" : "Gefaess, z. B. Blutkulturflasche. Befuellen, wenn das Gefaess etwas zur Untersuchung aussagt, vor allem bei Blutkulturflaschen; bei Abstrichen leer lassen. Ein praekoordinierter Specimen.type muss dazu passen."
     }]
   }
 }

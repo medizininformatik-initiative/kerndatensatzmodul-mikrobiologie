@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.7"}
     h3,h4,h5,h6{--heading-prefix:"2.7"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Microbiology</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot2 - 
+            <span style="display:inline-block;">2027.0.0-ballot2 - ballot
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -281,7 +283,7 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -302,7 +304,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Specimen</b></li>
@@ -340,17 +342,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#report---specimen" id="markdown-toc-report---specimen">Report - Specimen</a></li>
+  <li><a href="#searching" id="markdown-toc-searching">Searching</a></li>
   <li><a href="#isolate-as-a-specimen-of-its-own" id="markdown-toc-isolate-as-a-specimen-of-its-own">Isolate as a specimen of its own</a></li>
-  <li><a href="#specimenprocessing-staining" id="markdown-toc-specimenprocessing-staining"><code class="language-plaintext highlighter-rouge">Specimen.processing</code>: staining</a></li>
-  <li><a href="#incubation-duration-and-temperature" id="markdown-toc-incubation-duration-and-temperature">Incubation duration and temperature</a></li>
+  <li><a href="#staining-and-incubation-on-the-observation" id="markdown-toc-staining-and-incubation-on-the-observation">Staining and incubation: on the Observation</a></li>
 </ul>
 
 </div>
-
 <h3 id="report---specimen">Report - Specimen</h3>
 
 <p>Specimens are represented by <a href="StructureDefinition-mii-pr-mikrobio-probe.html">Specimen</a>,
@@ -372,7 +374,8 @@ form and independently of the Observation code.</p>
   </li>
   <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.container.type</code></strong><br />
-Populated where the bottle or medium is known, e.g. <code class="language-plaintext highlighter-rouge">767385003 |Aerobic blood culture bottle|</code>.
+Populated where the container says something about the investigation, above all for blood
+culture bottles, e.g. <code class="language-plaintext highlighter-rouge">767385003 |Aerobic blood culture bottle|</code>; for swabs it stays empty.
 <code class="language-plaintext highlighter-rouge">Specimen.type</code> may be pre-coordinated, such as <code class="language-plaintext highlighter-rouge">866033003 |Blood specimen in aerobic blood
 culture bottle|</code>, but must then agree with <code class="language-plaintext highlighter-rouge">container.type</code>.</p>
   </li>
@@ -387,6 +390,37 @@ Represents the relationship to the specimen from which another specimen was deri
 e.g. for further-processed materials or materials obtained from primary specimens.</p>
   </li>
 </ul>
+
+<h3 id="searching">Searching</h3>
+
+<p>Each question has one element:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Question</th>
+      <th>Element</th>
+      <th>Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Material (blood, pleural fluid, wound swab)</td>
+      <td><code class="language-plaintext highlighter-rouge">Specimen.type</code>, with subsumption</td>
+      <td>everything below <code class="language-plaintext highlighter-rouge">119297000 \|Blood specimen\|</code>, which includes pre-coordinated codes such as <code class="language-plaintext highlighter-rouge">866033003</code></td>
+    </tr>
+    <tr>
+      <td>Container (blood culture bottle)</td>
+      <td><code class="language-plaintext highlighter-rouge">Specimen.container.type</code></td>
+      <td>everything below <code class="language-plaintext highlighter-rouge">878860002 \|Blood culture bottle\|</code></td>
+    </tr>
+    <tr>
+      <td>Aerobic / anaerobic</td>
+      <td><code class="language-plaintext highlighter-rouge">Observation.method</code> of the culture</td>
+      <td><code class="language-plaintext highlighter-rouge">703750006 \|Aerobic culture technique\|</code>, <code class="language-plaintext highlighter-rouge">703751005 \|Anaerobic culture technique\|</code></td>
+    </tr>
+  </tbody>
+</table>
 
 <h3 id="isolate-as-a-specimen-of-its-own">Isolate as a specimen of its own</h3>
 
@@ -409,33 +443,27 @@ the link to the organism unambiguous even without references; the
 <a href="profilauswahl-und-abgrenzung.html#chain-general-culture">urine example</a>
 shows it.</p>
 
-<h3 id="specimenprocessing-staining"><code class="language-plaintext highlighter-rouge">Specimen.processing</code>: staining</h3>
+<h3 id="staining-and-incubation-on-the-observation">Staining and incubation: on the Observation</h3>
 
-<p>The staining technique is <strong>not</strong> given under
-<code class="language-plaintext highlighter-rouge">Specimen.processing.procedure</code>, as the HL7 EU Lab Semantic Workgroup proposes,
-but in an extension on the Observation,
-<a href="StructureDefinition-mii-ex-mikrobio-faerbung.html"><code class="language-plaintext highlighter-rouge">extension[faerbung]</code></a>, with
-the same codes — see
-<a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining">Microscopy</a>:
-one specimen is often stained several times without the laboratory creating
-sub-specimens, and only on the Observation does it remain clear which stain
-belongs to which finding.</p>
-
-<h3 id="incubation-duration-and-temperature">Incubation duration and temperature</h3>
-
-<p>Both are optional. Where a site supplies them, they go into <code class="language-plaintext highlighter-rouge">Specimen.processing</code>:</p>
+<p>Neither goes into <code class="language-plaintext highlighter-rouge">Specimen.processing</code>. From one specimen the laboratory often
+prepares several slides and sets up several cultures (aerobic, anaerobic,
+fungal) without creating sub-specimens; only on the Observation does it remain
+clear which stain or which incubation belongs to which finding.</p>
 
 <ul>
-  <li><strong>Duration</strong> — <code class="language-plaintext highlighter-rouge">Specimen.processing.time[x]</code> as a <code class="language-plaintext highlighter-rouge">Period</code>. <code class="language-plaintext highlighter-rouge">Specimen.processing</code>
-has no <code class="language-plaintext highlighter-rouge">Duration</code> element of its own (<code class="language-plaintext highlighter-rouge">Specimen.collection.duration</code> refers to
-collection), so start and end are the FHIR-native form. That is precisely what
-the European data model asks for when it notes that its candidate LOINC code
-<code class="language-plaintext highlighter-rouge">80581-2</code> "mandates for start/enddate" — with a <code class="language-plaintext highlighter-rouge">Period</code> the requirement is met
-and no new LOINC code is needed.</li>
-  <li><strong>Temperature</strong> — the extension <code class="language-plaintext highlighter-rouge">MII_EX_Biobank_Temperaturbedingungen</code>, whose
-context is <code class="language-plaintext highlighter-rouge">Specimen.processing</code> and whose value is a <code class="language-plaintext highlighter-rouge">Range</code>. The right element
-and the right datatype for "35-37 degrees C", and optional since the base
-profile's <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>.</li>
+  <li><strong>Staining</strong> —
+<a href="StructureDefinition-mii-ex-mikrobio-faerbung.html"><code class="language-plaintext highlighter-rouge">extension[faerbung]</code></a>,
+with the codes the HL7 EU Lab Semantic Workgroup uses under
+<code class="language-plaintext highlighter-rouge">Specimen.processing.procedure</code>; see
+<a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining">Microscopy</a>.</li>
+  <li><strong>Incubation</strong> —
+<a href="StructureDefinition-mii-ex-mikrobio-bebruetung.html"><code class="language-plaintext highlighter-rouge">extension[bebruetung]</code></a>
+on the <a href="StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html">General culture</a>
+and, for a targeted culture, on the
+<a href="StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html">Specific determination</a>:
+the duration as a <code class="language-plaintext highlighter-rouge">Duration</code>, the temperature as a <code class="language-plaintext highlighter-rouge">Range</code> in °C, both
+optional. With a negative result the duration is the time after which nothing
+grew. The HL7 EU Lab Semantic Workgroup does not code the incubation.</li>
 </ul>
 
 
@@ -452,9 +480,11 @@ profile's <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</co
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -463,7 +493,11 @@ profile's <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</co
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 18:28+0000">2026-11-30</span>
+          Generated 
+  <span title="2026-12-17 07:50:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -473,9 +507,8 @@ profile's <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</co
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -497,7 +530,9 @@ profile's <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</co
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

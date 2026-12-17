@@ -1,9 +1,5 @@
 # Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Profile Selection and Delimitation**
-
 ## Profile Selection and Delimitation
 
 Detection, susceptibility testing and classification are different diagnostic statements and are represented in this module by different profiles. This page describes the delimitation, the representation of negative results, and the linking of investigations into a diagnostic chain.
@@ -135,6 +131,8 @@ Whether an amount is present does not change the profile; the amount always goes
 | Giardia, sought specifically under the microscope | Specific microscopy | `104404-9`(cysts),`104405-6`(trophozoites) | `260373001 \|Detected\|` | optional |
 | Giardia, open investigation | General determination | `41852-5` | `78181009 \|Giardia duodenalis\|`, method microscopy | – |
 | **P. falciparum**in a blood smear, ++ | General determination | `41852-5` | `30020004 \|Plasmodium falciparum\|`, method microscopy | `441517005 \|Present two plus out of three plus\|` |
+| no bacteria | General determination | `23667-9` | `260415000 \|Not detected\|`, method microscopy | – |
+| no yeasts, Gram stain | Specific microscopy | `74759-2` | `260415000 \|Not detected\|` | – |
 
 ### Delimitation of the three statement types
 
@@ -348,4 +346,18 @@ Example chain, urine culture with **Escherichia coli**:
 1. [Colony count](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.md)
 1. Susceptibility:[piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.md),[cefotaxime](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md),[ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md),[meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md)
 1. [MRGN class](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.md)
+
+### Normal flora
+
+Normal flora is reported by the identification, not by the culture, as in the model of the HL7 EU Lab Semantic Workgroup. The value is `23506009 |Normal flora|` or a more specific child, e.g. `1003772006 |Normal flora of pharynx|`; `interpretation` always carries `23506009`. The culture has no `interpretation`.
+
+| | | |
+| :--- | :--- | :--- |
+| only normal flora, e.g. urethral flora in urine | `365698005 \|Organism growth\|` | `value``31021000087105 \|Normal urogenital microbiota\|`,`interpretation``23506009` |
+| **S. aureus**, besides normal flora | `365698005 \|Organism growth\|` | one per component:**S. aureus**; normal flora as above |
+| organism assessed as normal flora, e.g.**S. epidermidis**in a wound swab | `365698005 \|Organism growth\|` | `value`the organism,`interpretation``23506009` |
+
+`23506009` is not in the organism hierarchy; a query on `interpretation` `23506009` finds everything assessed as normal flora.
+
+Example: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md)
 

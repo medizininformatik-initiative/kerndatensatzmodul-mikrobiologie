@@ -1,18 +1,6 @@
 # MII VS Mikrobio Bartlett Score [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Bartlett Score [LOINC]**
-
 ## ValueSet: MII VS Mikrobio Bartlett Score [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-bartlett-score-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2023-03-02 | *Computable Name*:MII_VS_Mikrobio_Bartlett_Score_LOINC |
-
- 
-Ergebnis-ValueSet für den Bartlett-Score: Punktkategorien von +3 bis -1, die das Verhältnis von Entzündungs- zu Epithelzellen und damit die Eignung einer Sputumprobe für die Kultur bewerten. 
 
  **References** 
 

@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken**
-
 ## Beispiel Observation: MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.md)
+Profil: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 **MII EX Mikrobio Färbung**: Gram stain method
 
@@ -28,7 +26,7 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: Gram-positive cocci in clusters (finding)
 
@@ -50,7 +48,12 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-mikroskopie-gram-kokken-wenig",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung",

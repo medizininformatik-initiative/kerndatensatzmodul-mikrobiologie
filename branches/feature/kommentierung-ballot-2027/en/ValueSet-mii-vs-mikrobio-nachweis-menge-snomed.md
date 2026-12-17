@@ -1,18 +1,6 @@
 # MII VS Mikrobio Nachweis Menge [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Nachweis Menge [SNOMED]**
-
 ## ValueSet: MII VS Mikrobio Nachweis Menge [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-nachweis-menge-snomed | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Nachweis_Menge_SNOMED |
-
- 
-Semiquantitativer Wert eines Nachweises als geordnete Skala: gering, mäßig, hoch. Schwach positiv ist gering. 
 
  **References** 
 
@@ -43,7 +31,7 @@ Semiquantitativer Wert eines Nachweises als geordnete Skala: gering, mäßig, ho
   "title" : "MII VS Mikrobio Nachweis Menge [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

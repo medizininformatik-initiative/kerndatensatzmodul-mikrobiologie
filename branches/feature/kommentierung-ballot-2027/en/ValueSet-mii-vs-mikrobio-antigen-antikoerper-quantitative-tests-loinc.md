@@ -1,18 +1,6 @@
 # MII VS Mikrobio Antigen Antikoerper Quantitative Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Antigen Antikoerper Quantitative Tests [LOINC]**
-
 ## ValueSet: MII VS Mikrobio Antigen Antikoerper Quantitative Tests [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitative-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Antigen_Antikoerper_Quantitative_Tests_LOINC |
-
- 
-Tests-ValueSet für quantitative Antigen- und Antikörpertests: LOINC-Codes für die Messung erregerspezifischer Antigene oder Antikörper. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Tests-ValueSet für quantitative Antigen- und Antikörpertests: LOINC-Codes für
   "title" : "MII VS Mikrobio Antigen Antikoerper Quantitative Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

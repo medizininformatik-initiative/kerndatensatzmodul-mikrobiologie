@@ -1,18 +1,6 @@
 # MII LM Mikrobio Untersuchungsarten - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Mikrobio Untersuchungsarten**
-
 ## Logical Model: MII LM Mikrobio Untersuchungsarten 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchungsarten | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_LM_Mikrobio_Untersuchungsarten |
-
- 
-Fachliche Ausprägungen der mikrobiologischen Untersuchung für die grafische Darstellung des Mikrobiologie-Datenmodells 2027 [DE] 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -46,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
   "title" : "MII LM Mikrobio Untersuchungsarten",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -142,6 +130,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+      "short" : "Bebrütungsdauer",
+      "definition" : "Wie lange die Kultur bebrütet wurde (UCUM); bei kein Wachstum die Dauer, nach der nichts gewachsen ist.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+      "short" : "Bebrütungstemperatur",
+      "definition" : "Bei welcher Temperatur die Kultur bebrütet wurde, in Grad Celsius (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
       }]
     },
     {
@@ -551,7 +561,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Ergebnis",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Ergebnis",
       "short" : "Ergebnis",
-      "definition" : "Identifizierter Mikroorganismus bzw. identifiziertes Agens, oder nicht nachgewiesen (SNOMED CT).",
+      "definition" : "Identifizierter Mikroorganismus bzw. identifiziertes Agens, Normalflora, wenn nur sie gewachsen ist, oder nicht nachgewiesen (SNOMED CT).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -563,6 +573,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Untersuchungsmethode",
       "short" : "Untersuchungsmethode",
       "definition" : "Eingesetztes Nachweis- bzw. Identifikationsverfahren (SNOMED CT).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.BewertungNormalflora",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.BewertungNormalflora",
+      "short" : "Bewertung als Normalflora",
+      "definition" : "Normalflora (SNOMED CT 23506009), wenn das Labor das Ergebnis als Normalflora bewertet.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -651,6 +672,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+      "short" : "Bebrütungsdauer",
+      "definition" : "Nur bei kulturellem Nachweis: wie lange bebrütet wurde (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+      "short" : "Bebrütungstemperatur",
+      "definition" : "Nur bei kulturellem Nachweis: bei welcher Temperatur bebrütet wurde, in Grad Celsius (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
       }]
     },
     {

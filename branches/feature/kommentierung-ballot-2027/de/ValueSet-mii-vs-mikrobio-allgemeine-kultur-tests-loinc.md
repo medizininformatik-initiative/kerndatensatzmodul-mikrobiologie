@@ -1,18 +1,6 @@
 # MII VS Mikrobio Allgemeine Kultur Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Allgemeine Kultur Tests [LOINC]**
-
 ## ValueSet: MII VS Mikrobio Allgemeine Kultur Tests [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-kultur-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Allgemeine_Kultur_Tests_LOINC |
-
- 
-Tests-ValueSet für die allgemeine Kultur: LOINC-Codes für die ungerichtete kulturelle Untersuchung. Bevorzugt wird 11475-1, weil der Code das Verfahren selbst benennt; 41852-5 ist gleichwertig zulässig. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Tests-ValueSet für die allgemeine Kultur: LOINC-Codes für die ungerichtete kul
   "title" : "MII VS Mikrobio Allgemeine Kultur Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

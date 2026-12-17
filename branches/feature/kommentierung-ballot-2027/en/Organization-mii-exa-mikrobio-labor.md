@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Labor - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Labor**
-
 ## Example Organization: MII EXA Mikrobio Labor
 
 -------
@@ -12,11 +8,15 @@
 
 -------
 
-**identifier**: `https://example.org/fhir/sid/test-organizations`/mibi-labor-1
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
-**active**: true
+Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)
 
-**name**: Universitätsklinikum Musterstadt
+-------
+
+| | |
+| :--- | :--- |
+| Active: | true |
 
 
 
@@ -26,6 +26,13 @@
 {
   "resourceType" : "Organization",
   "id" : "mii-exa-mikrobio-labor",
+  "meta" : {
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
+  },
   "identifier" : [{
     "system" : "https://example.org/fhir/sid/test-organizations",
     "value" : "mibi-labor-1"

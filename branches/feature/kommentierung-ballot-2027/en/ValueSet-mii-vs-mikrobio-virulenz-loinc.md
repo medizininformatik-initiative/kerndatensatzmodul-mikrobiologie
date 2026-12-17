@@ -1,18 +1,6 @@
 # MII VS Mikrobio Virulenz [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Virulenz [LOINC]**
-
 ## ValueSet: MII VS Mikrobio Virulenz [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-virulenz-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Virulenz_LOINC |
-
- 
-Tests-ValueSet für Virulenzfaktoren: LOINC-Codes für den Nachweis oder Ausschluss von Virulenzdeterminanten. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Tests-ValueSet für Virulenzfaktoren: LOINC-Codes für den Nachweis oder Ausschl
   "title" : "MII VS Mikrobio Virulenz [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

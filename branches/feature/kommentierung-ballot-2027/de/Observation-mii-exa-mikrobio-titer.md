@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Titer - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Titer**
-
 ## Beispiel Observation: MII EXA Mikrobio Titer
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Titer](StructureDefinition-mii-pr-mikrobio-titer.md)
+Profil: [MII PR Mikrobio Titer](StructureDefinition-mii-pr-mikrobio-titer.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/titer-1
 
@@ -26,7 +24,7 @@ Profile: [MII PR Mikrobio Titer](StructureDefinition-mii-pr-mikrobio-titer.md)
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: 1/160
 
@@ -43,7 +41,12 @@ Profile: [MII PR Mikrobio Titer](StructureDefinition-mii-pr-mikrobio-titer.md)
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-titer",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {

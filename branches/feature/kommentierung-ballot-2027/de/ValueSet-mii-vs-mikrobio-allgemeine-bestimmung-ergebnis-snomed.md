@@ -1,18 +1,6 @@
 # MII VS Mikrobio Allgemeine Bestimmung Ergebnis [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Allgemeine Bestimmung Ergebnis [SNOMED]**
-
 ## ValueSet: MII VS Mikrobio Allgemeine Bestimmung Ergebnis [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Allgemeine_Bestimmung_Ergebnis_SNOMED |
-
- 
-Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus oder das negative Ergebnis, wenn kein Erreger identifiziert wurde. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorgani
   "title" : "MII VS Mikrobio Allgemeine Bestimmung Ergebnis [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +52,7 @@ Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorgani
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus oder das negative Ergebnis, wenn kein Erreger identifiziert wurde.",
+  "description" : "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus, die Normalflora, wenn nur sie gewachsen ist, oder das negative Ergebnis, wenn kein Erreger identifiziert wurde.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -82,6 +70,15 @@ Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorgani
       "concept" : [{
         "code" : "260415000",
         "display" : "Not detected (qualifier value)"
+      }]
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "23506009"
       }]
     }]
   }

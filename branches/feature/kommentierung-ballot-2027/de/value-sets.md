@@ -1,8 +1,5 @@
 # ValueSets - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **ValueSets**
-
 ## ValueSets
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -14,7 +11,7 @@ Diese Seite listet die ValueSets des Moduls **Mikrobiologie** (Namenskonvention 
 | | |
 | :--- | :--- |
 | [MII VS Labor Laborergebnis Semiquantitativ](ValueSet-mii-vs-labor-laborergebnis-semiquantitativ.md) | Kodierung für semi-quantitative Laborergebnisse |
-| [MII VS Mikrobio Allgemeine Bestimmung Ergebnis SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.md) | Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus oder das negative Ergebnis, wenn kein Erreger identifiziert wurde. |
+| [MII VS Mikrobio Allgemeine Bestimmung Ergebnis SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.md) | Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus, die Normalflora, wenn nur sie gewachsen ist, oder das negative Ergebnis, wenn kein Erreger identifiziert wurde. |
 | [MII VS Mikrobio Allgemeine Bestimmung Methode SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed.md) | Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF. |
 | [MII VS Mikrobio Allgemeine Bestimmung Tests LOINC](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc.md) | Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete Identifizierung eines Mikroorganismus. Bevorzugt wird 41852-5; die übrigen Codes sind gleichwertig zulässig, wo das Labor die Erregergruppe oder das Sequenzierziel im Code benennt. |
 | [MII VS Mikrobio Allgemeine Kultur Methode SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-kultur-methode-snomed.md) | Methoden-ValueSet für die allgemeine Kultur: Kulturverfahren ohne Einschränkung auf einen vordefinierten Erreger, einschließlich aerober und anaerober Bebrütung. |

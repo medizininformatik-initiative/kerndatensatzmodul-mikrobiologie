@@ -1,18 +1,6 @@
 # MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM]**
-
 ## ValueSet: MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Mikroskopie_Gesichtsfeld_Einheiten_UCUM |
-
- 
-Einheiten für die Zählung je Gesichtsfeld in der Mengenkomponente der Mikroskopie. 
 
  **References** 
 
@@ -46,7 +34,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

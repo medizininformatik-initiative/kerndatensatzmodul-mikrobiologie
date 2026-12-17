@@ -1,9 +1,5 @@
 # Guidance for Researchers - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Researchers**
-
 ## Guidance for Researchers
 
 Microbiological findings are the basis of infection diagnostics and of every statement about antimicrobial resistance. The central document this module represents is the microbiological report a medical laboratory produces: the detection, identification and characterisation of microorganisms and their properties. Because the module is broadly applicable, it does not prescribe consortium-specific scenarios.

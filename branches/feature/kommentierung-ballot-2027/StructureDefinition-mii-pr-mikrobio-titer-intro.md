@@ -2,18 +2,18 @@ Titre describes a semi-quantitative measurement from serial dilution series, rep
 
 ### Search
 
-The value is a `Ratio` with the numerator fixed at `1`; the dilution level is in the denominator. The base search parameter `value-quantity` does not apply here - its definition is `(Observation.value as Quantity) | (Observation.value as SampledData)` and does not include `Ratio`. The module-specific search parameter `titer` is therefore available for searching:
+The value is a `Ratio` with the numerator fixed at `1`; the dilution level is in the denominator. `value-quantity` does not cover `Ratio`; the search parameter `value-ratio-denominator` from the MII Meta module does, and the laboratory module lists it as well:
 
 | | |
 |---|---|
-| Canonical | `https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-titer` |
+| Canonical | `https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator` |
 | Type | `quantity` |
 | Expression | `Observation.value.ofType(Ratio).denominator` |
 
 Since the numerator is fixed at `1`, a larger denominator corresponds to a higher titre:
 
 ```
-GET Observation?code=http://loinc.org|22497-2&titer=gt160
+GET Observation?code=http://loinc.org|22497-2&value-ratio-denominator=gt160
 ```
 
 returns all findings with a titre above 1:160.

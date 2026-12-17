@@ -1,8 +1,5 @@
 # Capability Statements - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* **Capability Statements**
-
 ## Capability Statements
 
 The CapabilityStatements of the **Microbiology** module describe the expected server/client capabilities (supported resources and interactions).

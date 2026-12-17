@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 This page collects what is needed to implement the **Microbiology** module in FHIR-based systems (ETL from primary systems, FHIR API, validation).

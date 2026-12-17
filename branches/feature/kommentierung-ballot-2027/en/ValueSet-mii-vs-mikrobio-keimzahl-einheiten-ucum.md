@@ -1,18 +1,6 @@
 # MII VS Mikrobio Keimzahl Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Keimzahl Einheiten [UCUM]**
-
 ## ValueSet: MII VS Mikrobio Keimzahl Einheiten [UCUM] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum | *Version*:2027.0.0-ballot2 |
-| Active as of 2023-03-02 | *Computable Name*:MII_VS_Mikrobio_Keimzahl_Einheiten_UCUM |
-
- 
-Einheiten-ValueSet für die Keimzahlbestimmung (UCUM): koloniebildende Einheiten je Volumen, je Masse oder als Anzahl je Probe. 
 
  **References** 
 

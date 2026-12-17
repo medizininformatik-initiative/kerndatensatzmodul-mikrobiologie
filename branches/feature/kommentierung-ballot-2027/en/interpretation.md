@@ -1,9 +1,5 @@
 # Interpretation - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Interpretation**
-
 ## Interpretation
 
 A susceptibility result carries two different statements: what was **measured**, and how that measurement is **assessed**. The module keeps them apart.

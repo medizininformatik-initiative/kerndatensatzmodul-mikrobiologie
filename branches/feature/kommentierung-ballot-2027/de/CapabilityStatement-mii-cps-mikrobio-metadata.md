@@ -1,18 +1,6 @@
 # MII CPS Mikrobio Metadata - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Mikrobio Metadata**
-
 ## CapabilityStatement: MII CPS Mikrobio Metadata 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/CapabilityStatement/metadata | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2027-04-02 | *Maschinenlesbarer Name*:MII_CPS_Mikrobio_Metadata |
-
- 
-CapabilityStatement für das MII Mikrobiologie Modul 2027. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-mikrobio-metadata.openapi.json) | [Download](../mii-cps-mikrobio-metadata.openapi.json) 
 
@@ -30,7 +18,7 @@ CapabilityStatement für das MII Mikrobiologie Modul 2027.
   "title" : "MII CPS Mikrobio Metadata",
   "status" : "active",
   "experimental" : false,
-  "date" : "2027-04-02",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -213,8 +201,8 @@ CapabilityStatement für das MII Mikrobiologie Modul 2027.
         "type" : "quantity"
       },
       {
-        "name" : "titer",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-titer",
+        "name" : "value-ratio-denominator",
+        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator",
         "type" : "quantity"
       }]
     },

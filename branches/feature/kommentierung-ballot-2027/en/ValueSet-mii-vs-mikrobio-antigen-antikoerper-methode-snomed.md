@@ -1,18 +1,6 @@
 # MII VS Mikrobio Antigen Antikoerper Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Antigen Antikoerper Methode [SNOMED]**
-
 ## ValueSet: MII VS Mikrobio Antigen Antikoerper Methode [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-antigen-antikoerper-methode-snomed | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Mikrobio_Antigen_Antikoerper_Methode_SNOMED |
-
- 
-Methoden-ValueSet für quantitative Antigen- und Antikörpertests sowie für die Aviditätsbestimmung: immunologische Nachweisverfahren. 
 
  **References** 
 
@@ -43,7 +31,7 @@ Methoden-ValueSet für quantitative Antigen- und Antikörpertests sowie für die
   "title" : "MII VS Mikrobio Antigen Antikoerper Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

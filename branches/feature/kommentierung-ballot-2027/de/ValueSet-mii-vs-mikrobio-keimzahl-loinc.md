@@ -1,18 +1,6 @@
 # MII VS Mikrobio Keimzahl [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Keimzahl [LOINC]**
-
 ## ValueSet: MII VS Mikrobio Keimzahl [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-keimzahl-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Keimzahl_LOINC |
-
- 
-Tests-ValueSet für die Keimzahlbestimmung: LOINC-Codes für die quantitative Bestimmung lebensfähiger Mikroorganismen. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Tests-ValueSet für die Keimzahlbestimmung: LOINC-Codes für die quantitative Be
   "title" : "MII VS Mikrobio Keimzahl [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:28:19+00:00",
+  "date" : "2026-12-17T07:50:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

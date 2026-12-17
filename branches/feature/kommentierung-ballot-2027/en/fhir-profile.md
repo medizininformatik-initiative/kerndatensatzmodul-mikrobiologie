@@ -1,9 +1,5 @@
 # FHIR Profiles - Modelling Notes - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **FHIR Profiles - Modelling Notes**
-
 ## FHIR Profiles - Modelling Notes
 
 The model is based on conventions agreed with the RKI, MIO42 and HL7 Europe and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).

@@ -1,9 +1,5 @@
 # MII EXA Mikrobio Workflow Urin 2 Identifikation - MII Implementation Guide Microbiology v2027.0.0-ballot2
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Workflow Urin 2 Identifikation**
-
 ## Beispiel Observation: MII EXA Mikrobio Workflow Urin 2 Identifikation
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md)
+Profil: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md) version: 2027.0.0-ballot2
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
 > **R5: Triggering observation(s) (new)**
 * observation: [Observation Microorganism identified in Specimen by Culture](Observation-mii-exa-mikrobio-workflow-urin-01-kultur.md)
@@ -30,7 +28,7 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
 
 **effective**: 2026-05-05 09:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: Escherichia coli
 
@@ -49,7 +47,12 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-workflow-urin-02-identifikation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung|2027.0.0-ballot2"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "extension" : [{
     "extension" : [{
