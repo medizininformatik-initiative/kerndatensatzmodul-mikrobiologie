@@ -133,4 +133,3 @@
 [MII_VS_Mikrobio_Voraussichtliche_Empfindlichkeit]: ValueSet-mii-vs-mikrobio-voraussichtliche-empfindlichkeit.html
 [mii-sp-mikrobio-interpretation]: SearchParameter-mii-sp-mikrobio-interpretation.html
 [mii-sp-mikrobio-observation-triggered-by]: SearchParameter-mii-sp-mikrobio-observation-triggered-by.html
-[ObservationInterpretation]: SearchParameter-ObservationInterpretation.html
