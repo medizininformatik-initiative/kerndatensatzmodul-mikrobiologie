@@ -1,11 +1,11 @@
 MII_IG_Mikrobiologie : Validation Results
 =========================================
 
-err = 0, warn = 568, info = 5195, broken links = 0
+err = 0, warn = 568, info = 5206, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.mikrobiologie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-mikrobio)
  Build Errors : 0 / 4 / 0
- /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CapabilityStatement-mii-cps-mikrobio-metadata : 0 / 1 / 48
+ /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CapabilityStatement-mii-cps-mikrobio-metadata : 0 / 1 / 59
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CodeSystem-mii-cs-mikrobio-mrgn-ergebnis : 0 / 2 / 2
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CodeSystem-mii-cs-mikrobio-resistenzkategorie : 0 / 2 / 2
  /home/runner/work/kerndatensatzmodul-mikrobiologie/kerndatensatzmodul-mikrobiologie/fsh-generated/resources/CodeSystem-mii-cs-mikrobio-susceptibility-norm : 0 / 2 / 2
@@ -185,6 +185,9 @@ INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[22].definition:
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[23].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-based-on to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[24].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[25].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-device to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[26].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[27].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-value-concept to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[28].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[2].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-profile to 4.0.1
@@ -199,11 +202,19 @@ INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[10].definition:
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[13].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[14].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[2].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-profile to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[3].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-patient to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[4].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-type to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[5].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-identifier to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[6].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-status to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-subject to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-collected to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-container to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-parent to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Specimen-bodysite to 4.0.1
 INFORMATION: CapabilityStatement/mii-cps-mikrobio-metadata: CapabilityStatement.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: CapabilityStatement/mii-cps-mikrobio-metadata: CapabilityStatement.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource CapabilityStatement/mii-cps-mikrobio-metadata could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
@@ -6055,9 +6066,9 @@ INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-
 INFORMATION: ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum: ValueSet.compose.include[0].concept[9]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: c22a8866-8126-4c2e-a122-447ed7280860
+Information: X-Request-Id: 659a1a1c-2142-4fc6-a681-b38c999833c4
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-antigen-antikoerper-quantitativ-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 767fea0d-4d33-4fe4-9bb7-7f489c026c37
+Information: X-Request-Id: 1119eda6-e6e9-4d4e-94d6-6405a7e61815
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-antigen-antikoerper-quantitative-tests-loinc.json ==
@@ -6126,9 +6137,9 @@ INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.c
 INFORMATION: ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum: ValueSet.compose.include[0].concept[4]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-mikrobio-empfindlichkeit-einheiten-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-empfindlichkeit-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 5c0ed359-da5a-4160-8ea8-1d1c00a2574f
+Information: X-Request-Id: ae8a9c50-e356-4640-bed5-a635ef778860
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-empfindlichkeit-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 288f0931-9f53-443b-8910-86eb74e233b8
+Information: X-Request-Id: 04be4ac2-6f5e-46d1-bc8c-2ed121b21d4a
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-empfindlichkeit-genotyp-loinc.json ==
@@ -6169,9 +6180,9 @@ INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.
 INFORMATION: ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum: ValueSet.compose.include[0].concept[6]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-keimzahl-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: d7afec43-c054-438b-aca2-d554daaddc34
+Information: X-Request-Id: b414aadb-2837-4e73-85a6-fad7e5289da2
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-keimzahl-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: c1fda064-a0ae-402f-8218-6bc739a7e3b2
+Information: X-Request-Id: 128a1f7f-84c1-4780-8abe-c76b508e80ab
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-keimzahl-loinc.json ==
@@ -6194,9 +6205,9 @@ INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: V
 INFORMATION: ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 59f6b69b-1150-4193-83a4-42980268d205
+Information: X-Request-Id: 9e214598-b96e-4f00-8cd3-a52ad4e43aee
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 148e7367-44fa-4018-adff-0ae78ec9ce1b
+Information: X-Request-Id: e227140d-a0cf-4d14-a237-eade7594a313
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed.json ==
@@ -6217,9 +6228,9 @@ INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: Valu
 INFORMATION: ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum: ValueSet.compose.include[0].concept[5]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 9fb7ea58-99e8-42fe-a137-faf937bb28c0
+Information: X-Request-Id: 13ce7755-eb01-4e35-9ce6-073803fa7058
 WARNING: ValueSet.where(id = 'mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: fcdf85fa-7cad-4cd8-9b5d-01c0bb6cdaa6
+Information: X-Request-Id: b5288870-f4c1-4bdd-ab19-b026e70b5d6d
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mikrobio-molekulare-pathogenlast-methode-snomed.json ==

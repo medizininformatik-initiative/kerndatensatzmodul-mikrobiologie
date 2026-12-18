@@ -152,6 +152,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1)
 * Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-code|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-code|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity|4.0.1)
+* Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1)
@@ -171,6 +177,20 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   * Value: [http://hl7.org/fhir/SearchParameter/Specimen-patient|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-patient|4.0.1)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/Specimen-type|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-type|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-identifier|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-identifier|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-status|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-subject|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-collected|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-collected|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-container|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-container|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-parent|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-parent|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Specimen-bodysite|4.0.1](http://hl7.org/fhir/SearchParameter/Specimen-bodysite|4.0.1)
 * Parameter: default-canonical-version
   * Value: [CRMI Shareable ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html)
 * Parameter: default-canonical-version

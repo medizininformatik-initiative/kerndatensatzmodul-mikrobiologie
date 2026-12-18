@@ -18,7 +18,7 @@
 </head>
 <body style="margin: 20px; background-color: #ffffff">
  <h1>Validation Results for MII_IG_Mikrobiologie</h1>
- <p>Generated Fri Dec 18 13:25:55 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio">https://www.medizininformatik-initiative.de/fhir/modul-mikrobio</a> (<a href="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html">history</a>)). See <a href="qa.html">Full QA Report</a> &amp; <a href="qa-ipreview.html">IP</a></p>
+ <p>Generated Fri Dec 18 14:06:44 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio">https://www.medizininformatik-initiative.de/fhir/modul-mikrobio</a> (<a href="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html">history</a>)). See <a href="qa.html">Full QA Report</a> &amp; <a href="qa-ipreview.html">IP</a></p>
 <table class="grid"> <tr><td colspan=2><b>Quality Checks</b></td></tr>
  <tr><td>Publisher Version:</td><td><span>IG Publisher Version: v3.0.11</span></td></tr>
  <tr><td>Publication Code:</td><td>n/a<span style="color: maroon; font-weight: bold"> </span>. PackageId = de.medizininformatikinitiative.kerndatensatz.mikrobiologie, Canonical = https://www.medizininformatik-initiative.de/fhir/modul-mikrobio</td></tr>
@@ -118,7 +118,7 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  (4 uses),     <code>_lastUpdated</code>
  (4 uses),     <code>_profile</code>
  (4 uses),     <code>identifier</code>
- (2 uses),     <code>patient</code>
+ (3 uses),     <code>patient</code>
  (2 uses),     <code>subject</code>
  (2 uses),     <code>status</code>
  (2 uses),     <code>category</code>
@@ -136,6 +136,9 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  (2 uses),     <code>based-on</code>
  (2 uses),     <code>encounter</code>
  (3 uses),     <code>device</code>
+ (2 uses),     <code>component-code</code>
+ (2 uses),     <code>component-value-concept</code>
+ (2 uses),     <code>component-value-quantity</code>
  (2 uses),     <code>status</code>
  (2 uses),     <code>category</code>
  (2 uses),     <code>subject</code>
@@ -146,6 +149,13 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  (2 uses),     <code>performer</code>
  (2 uses),     <code>patient</code>
  (2 uses),     <code>type</code>
+ (2 uses),     <code>identifier</code>
+ (2 uses),     <code>status</code>
+ (2 uses),     <code>subject</code>
+ (2 uses),     <code>collected</code>
+ (2 uses),     <code>container</code>
+ (2 uses),     <code>parent</code>
+ (2 uses),     <code>bodysite</code>
  (2 uses),     <a href="http://hl7.org/fhir/R4/servicerequest.html">ServiceRequest</a>
  (24 uses),     <a href="http://hl7.org/fhir/R4/practitioner.html">Practitioner</a>
  (25 uses),     <a href="http://hl7.org/fhir/R4/specimen.html">Specimen</a>
@@ -199,7 +209,7 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  <tr><td>IPA Comparison:</td><td> n/a</td></tr>
  <tr><td>IPS Comparison:</td><td> n/a</td></tr>
  <tr><td>Validation Flags:</td><td> On: autoLoad; Off: hintAboutNonMustSupport, anyExtensionsAllowed, checkAggregation, showReferenceMessages, noExperimentalContent, displayWarnings</td></tr>
- <tr><td>Summary:</td><td> errors = 0, warn = 0, info = 134, broken links = 0, pinned = 4685 (all) (in manifest Parameters/mii-param-mikrobio-manifest).  <button data-fhir-action="qa-codes">Show Message Ids</button></td></tr>
+ <tr><td>Summary:</td><td> errors = 0, warn = 0, info = 134, broken links = 0, pinned = 4696 (all) (in manifest Parameters/mii-param-mikrobio-manifest).  <button data-fhir-action="qa-codes">Show Message Ids</button></td></tr>
 </table>
  <table class="grid">
    <tr>
@@ -268,7 +278,7 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  <li>%should have an OID assigned% <span style="color: navy">(52 uses)</span></li>
 </ul>
 <p><b>Quittung fuer pin-canonicals: pin-all in sushi-config.yaml — der Publisher meldet jede Referenz, die er auf eine Version festlegt.</b></p><ul>
- <li>%Pinned the version of% <span style="color: navy">(4685 uses)</span></li>
+ <li>%Pinned the version of% <span style="color: navy">(4696 uses)</span></li>
 </ul>
 <p><b>UCUM liegt auf dem Terminologieserver nur ohne Codeliste vor; 'null' ist die Publisher-Darstellung eines nicht aufloesbaren Systems, und der Code '1' (Einheit eins) ist gueltiges UCUM.</b></p><ul>
  <li>%A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found% <span style="color: navy">(15 uses)</span></li>

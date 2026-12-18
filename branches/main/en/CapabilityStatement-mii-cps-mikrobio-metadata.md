@@ -363,7 +363,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "value-quantity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-value-quantity",
@@ -372,7 +372,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "code-value-quantity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity",
@@ -426,7 +426,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "based-on",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-based-on",
@@ -435,7 +435,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "encounter",
         "definition" : "http://hl7.org/fhir/SearchParameter/clinical-encounter",
@@ -444,11 +444,38 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "device",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-device",
         "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "component-code",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-code",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "component-value-concept",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-value-concept",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "component-value-quantity",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity",
+        "type" : "quantity"
       }]
     },
     {
@@ -589,7 +616,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "encounter",
         "definition" : "http://hl7.org/fhir/SearchParameter/clinical-encounter",
@@ -598,11 +625,20 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHOULD"
+          "valueCode" : "SHALL"
         }],
         "name" : "performer",
         "definition" : "http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer",
         "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "identifier",
+        "definition" : "http://hl7.org/fhir/SearchParameter/clinical-identifier",
+        "type" : "token"
       }]
     },
     {
@@ -675,6 +711,69 @@
         }],
         "name" : "type",
         "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-type",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "identifier",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-identifier",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "status",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-status",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "subject",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-subject",
+        "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "collected",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-collected",
+        "type" : "date"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "container",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-container",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "parent",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-parent",
+        "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "bodysite",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Specimen-bodysite",
         "type" : "token"
       }]
     }]

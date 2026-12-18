@@ -95,7 +95,7 @@ Datum: 2026-12-18
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `mii-cps-mikrobio-metadata` | inhaltlich aktualisiert | Verbindlichkeit nur an den Ressourcen; unversionierte Profile;`implementationGuide`zeigte auf`…/ImplementationGuide\|2027.0.0-alpha.5`und löste nicht auf; eigene Suchparameter`interpretation`und`titer`; DiagnosticReport`conclusion` | jede Ressource, jedes Profil, jede Interaktion und jeder Suchparameter trägt eine Verbindlichkeit: SHALL für die Hauptwege mikrobiologischer Abfragen (Patient, Zeitraum, Code, Erreger und Ergebnis, Probe, Methode, Bewertung), SHOULD für die Navigation zwischen Ressourcen und für modulspezifische Parameter; Profile versioniert (`\|2027.0.0`); kein`implementationGuide`;`interpretation`und`value-ratio-denominator`aus Meta;`has-member`und`norm-kategorie`ergänzt; DiagnosticReport`conclusion`entfernt, weil der R4-Parameter`conclusionCode`durchsucht, das das Befundprofil nicht verwendet;`Specimen`mit`mii-pr-mikrobio-probe`ergänzt (`read`, Suche über`_id`,`_lastUpdated`,`_profile`,`patient`,`type`) | Server sehen, welche Fähigkeiten verpflichtend sind; zusätzlich unterstützen sie die Probe, auf die jedes Ergebnis verweist | Titer mit`value-ratio-denominator`statt`titer`suchen;`interpretation`behält seinen Code |
+| `mii-cps-mikrobio-metadata` | inhaltlich aktualisiert | Verbindlichkeit nur an den Ressourcen; unversionierte Profile;`implementationGuide`zeigte auf`…/ImplementationGuide\|2027.0.0-alpha.5`und löste nicht auf; eigene Suchparameter`interpretation`und`titer`; DiagnosticReport`conclusion` | jede Ressource, jedes Profil, jede Interaktion und jeder Suchparameter trägt eine Verbindlichkeit: für Observation und DiagnosticReport die Verbindlichkeiten des Labormoduls 2027.0.1, SHALL für die Hauptwege mikrobiologischer Abfragen (Patient, Zeitraum, Code, Erreger und Ergebnis, Probe, Methode, Bewertung), SHOULD für modulspezifische Parameter und für Must-Support-Elemente, die keinen Suchparameter hatten; Profile versioniert (`\|2027.0.0`); kein`implementationGuide`;`interpretation`und`value-ratio-denominator`aus Meta; kein`value-ratio`und`value-ratio-numerator`, weil der Zähler des Titers, des einzigen Ratio-Werts, fest 1 ist;`has-member`,`norm-kategorie`sowie`component-code`,`component-value-concept`,`component-value-quantity`ergänzt; DiagnosticReport`identifier`ergänzt; DiagnosticReport`conclusion`entfernt, weil der R4-Parameter`conclusionCode`durchsucht, das das Befundprofil nicht verwendet;`Specimen`mit`mii-pr-mikrobio-probe`ergänzt (`read`; Suche SHALL über`_id`,`_lastUpdated`,`_profile`,`patient`,`type`, SHOULD über`identifier`,`status`,`subject`,`collected`,`container`,`parent`,`bodysite`) | Server sehen, welche Fähigkeiten verpflichtend sind; zusätzlich unterstützen sie die Probe, auf die jedes Ergebnis verweist | Titer mit`value-ratio-denominator`statt`titer`suchen;`interpretation`behält seinen Code |
 
 ##### SearchParameter
 
@@ -107,9 +107,10 @@ Datum: 2026-12-18
 
 ##### Unterstützte Suchparameter
 
-* `Observation` SHALL: `_id`, `_lastUpdated`, `_profile`, `identifier`, `patient`, `subject`, `status`, `category`, `code`, `date`, `specimen`, `value-concept`, `code-value-concept`, `interpretation`, `method`, `data-absent-reason`.
-* `Observation` SHOULD: `value-quantity`, `code-value-quantity`, `value-ratio-denominator`, `derived-from`, `has-member`, `triggered-by`, `norm-kategorie`, `based-on`, `encounter`, `device`.
-* `DiagnosticReport` SHALL: `_id`, `_lastUpdated`, `_profile`, `status`, `category`, `code`, `subject`, `date`, `issued`, `specimen`, `result`; SHOULD: `based-on`, `encounter`, `performer`.
+* `Observation` SHALL: `_id`, `_lastUpdated`, `_profile`, `identifier`, `patient`, `subject`, `status`, `category`, `code`, `date`, `specimen`, `value-concept`, `code-value-concept`, `interpretation`, `method`, `data-absent-reason`, `value-quantity`, `code-value-quantity`, `based-on`, `encounter`, `device`.
+* `Observation` SHOULD: `value-ratio-denominator`, `derived-from`, `has-member`, `triggered-by`, `norm-kategorie`, `component-code`, `component-value-concept`, `component-value-quantity`.
+* `DiagnosticReport` SHALL: `_id`, `_lastUpdated`, `_profile`, `status`, `category`, `code`, `subject`, `date`, `issued`, `specimen`, `result`, `encounter`, `performer`; SHOULD: `based-on`, `identifier`.
+* `Specimen` SHALL: `_id`, `_lastUpdated`, `_profile`, `patient`, `type`; SHOULD: `identifier`, `status`, `subject`, `collected`, `container`, `parent`, `bodysite`.
 
 ##### Generell
 
