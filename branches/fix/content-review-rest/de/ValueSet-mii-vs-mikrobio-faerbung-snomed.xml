@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="mii-vs-mikrobio-faerbung-snomed"/>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-faerbung-snomed</b></p><a name="de-mii-vs-mikrobio-faerbung-snomed"> </a><a name="de-hcmii-vs-mikrobio-faerbung-snomed"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> wo concept  descends from 37926009 (Microbial stain method)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> wo concept  is-a 20543007 (Fungus stain method)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> wo concept  is-a 406800009 (Auramine stain method)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> wo concept  is-a 406857004 (Flagellar stain method)</li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/406979008">406979008</a></td><td>Ziehl-Neelsen stain method</td></tr><tr><td><a href="http://snomed.info/id/406810000">406810000</a></td><td>Auramine O stain method</td></tr><tr><td><a href="http://snomed.info/id/406809005">406809005</a></td><td>Auramine G stain method</td></tr><tr><td><a href="http://snomed.info/id/77281003">77281003</a></td><td>Calcofluor white stain</td></tr><tr><td><a href="http://snomed.info/id/406896005">406896005</a></td><td>Methylene blue stain method</td></tr><tr><td><a href="http://snomed.info/id/116997007">116997007</a></td><td>Acridine orange stain method</td></tr><tr><td><a href="http://snomed.info/id/406932008">406932008</a></td><td>Spore stain method</td></tr><tr><td><a href="http://snomed.info/id/406793006">406793006</a></td><td>Albert's stain method</td></tr><tr><td><a href="http://snomed.info/id/406794000">406794000</a></td><td>Alcohol soluble nigrosine stain method</td></tr><tr><td><a href="http://snomed.info/id/406947004">406947004</a></td><td>Water soluble nigrosine stain method</td></tr><tr><td><a href="http://snomed.info/id/117304008">117304008</a></td><td>Iron hematoxylin stain method</td></tr></table></li></ul></div>
+  </text>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://hl7.org/fhir/spdx-license"/>
+        <code value="CC-BY-4.0"/>
+        <display value="Creative Commons Attribution 4.0 International"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <url value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-faerbung-snomed"/>
+  <version value="2027.0.0"/>
+  <name value="MII_VS_Mikrobio_Faerbung_SNOMED"/>
+  <title value="MII VS Mikrobio Färbung [SNOMED]"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-18"/>
+  <publisher value="Medizininformatik Initiative"/>
+  <contact>
+    <name value="Medizininformatik Initiative"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de"/>
+    </telecom>
+  </contact>
+  <description value="Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung, Ziehl-Neelsen- oder Auraminfärbung: die mikrobiologischen Färbungen unter 37926009 und weitere, die SNOMED CT nur unter 127790008 |Staining method| führt."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
+      <filter>
+        <property value="concept"/>
+        <op value="descendent-of"/>
+        <value value="37926009"/>
+      </filter>
+    </include>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
+      <filter>
+        <property value="concept"/>
+        <op value="is-a"/>
+        <value value="20543007"/>
+      </filter>
+    </include>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
+      <filter>
+        <property value="concept"/>
+        <op value="is-a"/>
+        <value value="406800009"/>
+      </filter>
+    </include>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
+      <filter>
+        <property value="concept"/>
+        <op value="is-a"/>
+        <value value="406857004"/>
+      </filter>
+    </include>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
+      <concept>
+        <code value="406979008"/>
+        <display value="Ziehl-Neelsen stain method"/>
+      </concept>
+      <concept>
+        <code value="406810000"/>
+        <display value="Auramine O stain method"/>
+      </concept>
+      <concept>
+        <code value="406809005"/>
+        <display value="Auramine G stain method"/>
+      </concept>
+      <concept>
+        <code value="77281003"/>
+        <display value="Calcofluor white stain"/>
+      </concept>
+      <concept>
+        <code value="406896005"/>
+        <display value="Methylene blue stain method"/>
+      </concept>
+      <concept>
+        <code value="116997007"/>
+        <display value="Acridine orange stain method"/>
+      </concept>
+      <concept>
+        <code value="406932008"/>
+        <display value="Spore stain method"/>
+      </concept>
+      <concept>
+        <code value="406793006"/>
+        <display value="Albert's stain method"/>
+      </concept>
+      <concept>
+        <code value="406794000"/>
+        <display value="Alcohol soluble nigrosine stain method"/>
+      </concept>
+      <concept>
+        <code value="406947004"/>
+        <display value="Water soluble nigrosine stain method"/>
+      </concept>
+      <concept>
+        <code value="117304008"/>
+        <display value="Iron hematoxylin stain method"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>
