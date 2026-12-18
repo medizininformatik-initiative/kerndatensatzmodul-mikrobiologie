@@ -83,7 +83,7 @@ dependencies are described at
 [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
 This module builds on the
-[KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/); the
+[KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/); the
 formal dependency is declared as `de.medizininformatikinitiative.kerndatensatz.laborbefund` in
 `sushi-config.yaml`. The relations to the Laboratory report, Molecular genetic report, Base and Structural data
 modules are described on [Guidance for Implementers](implementer-guidance.html).

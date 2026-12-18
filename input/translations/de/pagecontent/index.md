@@ -93,7 +93,7 @@ Abhängigkeiten sind unter
 beschrieben.
 
 Dieses Modul baut auf dem
-[KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/)
+[KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/)
 auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund`
 in `sushi-config.yaml`. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer
 Befundbericht, Basis und Strukturdaten beschreibt die Seite
