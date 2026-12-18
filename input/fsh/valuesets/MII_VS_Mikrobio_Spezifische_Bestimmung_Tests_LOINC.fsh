@@ -4,7 +4,7 @@ Title: "MII VS Mikrobio Spezifische Bestimmung Tests [LOINC]"
 Description: "Tests-ValueSet für die spezifische Bestimmung. Codes mit den Platzhaltern {Specimen} und {Molgen} (ab LOINC 2.83) werden postkoordiniert: das Material über Observation.specimen, die Methode über Observation.method."
 * insert PR_CS_VS_Version
 * insert Publisher
-* ^date = "2026-11-27"
+* ^date = "2026-12-18"
 * ^status = #active
 // PROPERTY = LP6850-4 (Prid) liefert die "[Identifier]"-Terme (Scale Nom),
 // PROPERTY = LP217195-9 (PrThr) die "[Presence]"-Terme (Scale Ord). Beide Varianten sind
@@ -113,6 +113,16 @@ Description: "Tests-ValueSet für die spezifische Bestimmung. Codes mit den Plat
 * include codes from system $loinc
     where PROPERTY = "LP217195-9" and
       METHOD_TYP = "LP6106-1" and
+      CLASS = "LP7819-8" and
+      STATUS = "ACTIVE"
+// LATEXAGGLUTINATION (LP6360-4 "LA"), am 2026-12-18 ergaenzt: eine eigene
+// Methodenachse neben "Aggl", z. B. Antigene im Liquor, PBP2a am Isolat.
+// Nur PrThr: Der einzige aktive Prid-Code mit LA in der Klasse MICRO ist
+// 75518-1 "Bacteria identified ... by Latex agglutination", eine ungerichtete
+// Identifizierung und damit allgemeine Bestimmung.
+* include codes from system $loinc
+    where PROPERTY = "LP217195-9" and
+      METHOD_TYP = "LP6360-4" and
       CLASS = "LP7819-8" and
       STATUS = "ACTIVE"
 // ERREGERSPEZIFISCHE KULTUR, am 2026-09-11 hierher zurueckgeholt. Bis dahin lag

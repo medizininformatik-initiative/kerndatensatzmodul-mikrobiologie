@@ -4,7 +4,7 @@ Title: "MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED]"
 Description: "Methoden-ValueSet für die spezifische Bestimmung: Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay, Agglutination oder erregerspezifische Kultur."
 * insert PR_CS_VS_Version
 * insert Publisher
-* ^date = "2026-12-17"
+* ^date = "2026-12-18"
 * ^status = #active
 // Sondenbasierte Zielamplifikation — die Lucke, die beide Quellen nennen und
 // die dieses ValueSet bis 2026-09-10 hatte. Das Whitepaper benutzt den Code in
@@ -28,6 +28,7 @@ Description: "Methoden-ValueSet für die spezifische Bestimmung: Verfahren des z
 * $sct#1303998006 "Multiplex polymerase chain reaction technique"
 * $sct#1304048000 "Transcription mediated amplification technique"
 * $sct#708104000 "Agglutination technique"
+* $sct#703448004 "Latex agglutination test"
 * $sct#726449005 "Immunoassay technique"
 * $sct#703444002 "Immunofluorescence technique"
 // 703752003 (mikroorganismusspezifische Kulturtechnik) steht oben in diesem

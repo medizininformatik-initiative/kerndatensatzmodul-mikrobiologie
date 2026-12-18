@@ -56,7 +56,7 @@ Components of Observations were moved into separate profiles in this version.
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-12-17    |
+| Date        | 2026-12-18    |
 | Version     | 2027.0.0 (CalVer `YYYY.n.n`) |
 | Status      | active        |
 | Realm       | DE            |
