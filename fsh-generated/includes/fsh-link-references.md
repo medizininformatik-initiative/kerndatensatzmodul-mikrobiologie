@@ -8,6 +8,7 @@
 [MII_EX_Mikrobio_Faerbung]: StructureDefinition-mii-ex-mikrobio-faerbung.html
 [mii-exa-mikrobio-allgemeine-bestimmung]: Observation-mii-exa-mikrobio-allgemeine-bestimmung.html
 [mii-exa-mikrobio-allgemeine-bestimmung-normalflora]: Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html
+[mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger]: Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html
 [mii-exa-mikrobio-allgemeine-kultur]: Observation-mii-exa-mikrobio-allgemeine-kultur.html
 [mii-exa-mikrobio-allgemeine-kultur-methodenneutral]: Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html
 [mii-exa-mikrobio-mikroskopie]: Observation-mii-exa-mikrobio-mikroskopie.html
@@ -32,6 +33,7 @@
 [mii-exa-mikrobio-probe-katheterspitze]: Specimen-mii-exa-mikrobio-probe-katheterspitze.html
 [mii-exa-mikrobio-probe-urin]: Specimen-mii-exa-mikrobio-probe-urin.html
 [mii-exa-mikrobio-probe-urin-isolat]: Specimen-mii-exa-mikrobio-probe-urin-isolat.html
+[mii-exa-mikrobio-probe-wundabstrich]: Specimen-mii-exa-mikrobio-probe-wundabstrich.html
 [mii-exa-mikrobio-resistenzkategorie-vre-negativ]: Observation-mii-exa-mikrobio-resistenzkategorie-vre-negativ.html
 [mii-exa-mikrobio-resistenzkategorie-vre-positiv]: Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.html
 [mii-exa-mikrobio-resistenzmechanismen-determinanten]: Observation-mii-exa-mikrobio-resistenzmechanismen-determinanten.html
@@ -81,7 +83,6 @@
 [MII_PR_Mikrobio_Titer]: StructureDefinition-mii-pr-mikrobio-titer.html
 [MII_PR_Mikrobio_Virulenzfaktor]: StructureDefinition-mii-pr-mikrobio-virulenzfaktor.html
 [MII_PR_Mikrobio_Voraussichtliche_Empfindlichkeit]: StructureDefinition-mii-pr-mikrobio-voraussichtliche-empfindlichkeit.html
-[MII_VS_Labor_Laborergebnis_Semiquantitativ]: ValueSet-mii-vs-labor-laborergebnis-semiquantitativ.html
 [MII_VS_Mikrobio_Allgemeine_Bestimmung_Ergebnis_SNOMED]: ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.html
 [MII_VS_Mikrobio_Allgemeine_Bestimmung_Methode_SNOMED]: ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed.html
 [MII_VS_Mikrobio_Allgemeine_Bestimmung_Tests_LOINC]: ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc.html

@@ -473,4 +473,4 @@ or a more specific child, e.g. `1003772006 |Normal flora of pharynx|`;
 `23506009` is not in the organism hierarchy; a query on `interpretation`
 `23506009` finds everything assessed as normal flora.
 
-Example: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)
+Examples: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html) (only normal flora), [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html) (*S. epidermidis* assessed as normal flora)

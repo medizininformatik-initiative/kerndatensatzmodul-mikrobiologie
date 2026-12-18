@@ -344,6 +344,14 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger"
+        },
+        "name": "MII EXA Mikrobio Allgemeine Bestimmung Normalflora Erreger",
+        "description": "Staphylococcus epidermidis im Wundabstrich, vom Labor als Normalflora bewertet: Der Wert ist der Erreger, interpretation trägt 23506009 |Normal flora|.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-mikrobio-allgemeine-kultur"
         },
         "name": "MII EXA Mikrobio Allgemeine Kultur",
@@ -532,6 +540,14 @@
         },
         "name": "MII EXA Mikrobio Probe Urin Isolat",
         "description": "Isolat des Escherichia coli aus der Urinkultur, parent: Urinprobe.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe"
+      },
+      {
+        "reference": {
+          "reference": "Specimen/mii-exa-mikrobio-probe-wundabstrich"
+        },
+        "name": "MII EXA Mikrobio Probe Wundabstrich",
+        "description": "Wundabstrich, Probe des Beispiels für einen als Normalflora bewerteten Erreger.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe"
       },
       {
@@ -924,14 +940,6 @@
         },
         "name": "MII PR Mikrobio Voraussichtliche Empfindlichkeit",
         "description": "Voraussichtliche Empfindlichkeit beschreibt die aus dem Nachweis von Resistenzmechanismen, Genen oder Proteinen abgeleitete erwartete Suszeptibilität oder Resistenz gegenüber antimikrobiellen Substanzen.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-labor-laborergebnis-semiquantitativ"
-        },
-        "name": "MII VS Labor Laborergebnis Semiquantitativ",
-        "description": "Kodierung für semi-quantitative Laborergebnisse",
         "exampleBoolean": false
       },
       {
