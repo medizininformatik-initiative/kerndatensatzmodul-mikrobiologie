@@ -13,7 +13,7 @@ gemessenen MHK —, sitzt die Norm dort, `interpretation.extension[Norm]`, ebenf
 zu nennen, aus dem sie stammt, und sie muss nicht mehr doppelt geschrieben werden,
 nur damit die Norm einen Platz hat.
 
-Zwei Abweichungen von der europäischen Abstimmung seien hier benannt. Sie verlangt
+Zwei Abweichungen vom Modell der HL7 EU Lab Semantic Workgroup seien hier benannt. Es verlangt
 Untersuchungscodes ohne präkoordiniertes Verfahren, und dieser Leitfaden bevorzugt
 sie ebenfalls — `100044-7 |Cefcapene [Susceptibility]|` statt der Variante
 „… by Broth dilution", weil das Verfahren nach `Observation.method` gehört. Die

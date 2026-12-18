@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Resistenzkategorie Status Ergebnis"
 Description: "Ergebnis der Bewertung eines nachgewiesenen Erregers hinsichtlich der in Observation.code angegebenen Resistenzkategorie."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 // Positive: Der bewertete Erreger erfuellt die Kriterien der in Observation.code

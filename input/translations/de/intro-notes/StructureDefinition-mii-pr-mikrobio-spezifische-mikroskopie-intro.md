@@ -58,7 +58,7 @@ Die semiquantitativen Werte stammen aus dem realen Ergebniskatalog eines deutsch
 liegen auf zwei SNOMED-Achsen: `441614007` / `441517005` / `441521003` sind
 Präsenzbefunde unter `52101004 |Present|`, während `Few`, `Moderate number`,
 `Numerous` und `Scanty` Grad- und Zahl-Deskriptoren sind. Welche der beiden
-Familien zu bevorzugen ist, ist mit der europäischen Arbeitsgruppe noch offen.
+Familien zu bevorzugen ist, ist mit der HL7 EU Lab Semantic Workgroup noch offen.
 
 ### Beispiele
 

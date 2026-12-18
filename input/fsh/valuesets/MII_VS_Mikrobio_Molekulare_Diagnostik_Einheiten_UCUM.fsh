@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Molekulare Diagnostik Einheiten [UCUM]"
 Description: "Einheiten-ValueSet für die molekulare Pathogenlast (UCUM): Konzentrationsangaben wie Kopien pro Milliliter."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2023-03-02T00:00:00Z"
 * $ucum#ng/mL

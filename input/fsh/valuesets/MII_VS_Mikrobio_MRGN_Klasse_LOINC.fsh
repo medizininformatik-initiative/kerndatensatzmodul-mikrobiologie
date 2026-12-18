@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio MRGN Klasse [LOINC]"
 Description: "Ergebnis-ValueSet für die MRGN-Klassifikation: 2MRGN, 3MRGN und 4MRGN nach RKI-Kategorisierung. Die negative Einstufung steht im modul­eigenen CodeSystem, da die LOINC-AnswerList sie nicht führt."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-11-27"
 * $loinc#LA33214-0 "2MRGN"

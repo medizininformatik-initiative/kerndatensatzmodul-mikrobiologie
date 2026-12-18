@@ -71,7 +71,7 @@ Vier Themen sind für die Umsetzung gesondert beschrieben:
   verknüpft sind
 * [Interpretation](interpretation.html) — die Empfindlichkeitskategorien, die
   Norm, auf der sie beruhen, und das Verhältnis von Messwert und Bewertung
-* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.html) — die
+* [FHIR-Profile – Modellierungshinweise](fhir-profile.html) — die
   Abbildung diagnostischer Ketten
 * [Probe](probe.html) — die Abbildung des Probenmaterials über das Basismodul
 
@@ -82,12 +82,12 @@ Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://medizininformat
 
 Auch die genetischen Untersuchungen sind spezifisch für den mikrobiologischen Bereich und unterscheiden sich daher vom [KDS-Modul Molekulargenetischer Befundbericht](https://simplifier.net/medizininformatikinitiative-modulomics "KDS-Modul Molekulargenetischer Befundbericht").
 
-Für die Beschreibung des Präparats verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles wird auf [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) des KDS-Basismoduls, für die Organisation auf das [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten  "KDS-Modul Strukturdaten")  verwiesen.
+Für die Beschreibung des Probenmaterials verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles wird auf [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) des KDS-Basismoduls, für die Organisation auf das [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten  "KDS-Modul Strukturdaten")  verwiesen.
 
 ### Referenzen
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Referenzen.page.md  -->
-Das Modell basiert auf fachlich abgestimmten Konventionen mit dem RKI, MIO42 und HL7 Europe und berücksichtigt Entwicklungen im europäischen Kontext, insbesondere im Rahmen des European Health Data Space (EHDS).
+Das Modell basiert auf fachlich abgestimmten Konventionen mit dem RKI, MIO42 und der HL7 EU Lab Semantic Workgroup und berücksichtigt Entwicklungen im europäischen Kontext, insbesondere im Rahmen des European Health Data Space (EHDS).
 
  Die Erstellung erfolgte unter Einbeziehung von Fachvertreterinnen und Fachvertretern der Universitätsklinika und wurde mit einer Vertreterin der Deutschen Gesellschaft für Hygiene und Mikrobiologie diskutiert.
 

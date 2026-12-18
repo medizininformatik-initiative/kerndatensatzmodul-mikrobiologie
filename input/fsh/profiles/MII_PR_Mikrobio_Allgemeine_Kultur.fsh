@@ -9,7 +9,7 @@ Id: mii-pr-mikrobio-allgemeine-kultur
 Title: "MII PR Mikrobio Allgemeine Kultur"
 Description: "Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichteten mikrobiologischen Kultur, die prüft, ob in der Probe irgendein Mikroorganismus wächst, ohne die Analyse auf einen vordefinierten Erreger zu beschränken."
 * insert MIKRO_OBSERVATION_COMMON
-* ^date = "2026-12-17"
+* ^date = "2026-12-18"
 * ^purpose = "Dieses Profil beschreibt die allgemeine Kulturdiagnostik ohne vordefiniertes Ziel." 
 * obeys allgemeine-kultur-method-with-neutral-code
 * code from MII_VS_Mikrobio_Allgemeine_Kultur_Tests_LOINC (extensible)
@@ -18,7 +18,7 @@ Description: "Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichte
 * valueCodeableConcept
 * valueCodeableConcept from MII_VS_Mikrobio_Kultur_Ergebnis_SNOMED (required)
 * method from MII_VS_Mikrobio_Allgemeine_Kultur_Methode_SNOMED (extensible)
-* interpretation ^comment = "Die Kultur braucht keine Interpretation: Wachstum oder kein Wachstum ist selbst das Ergebnis. Normalflora meldet die folgende Allgemeine Bestimmung (Issue #135)."
+* interpretation ^comment = "Die Kultur braucht keine Interpretation: Wachstum oder kein Wachstum ist selbst das Ergebnis. Normalflora meldet die folgende Allgemeine Bestimmung."
 * extension contains MII_EX_Mikrobio_Bebruetung named bebruetung 0..1
 * extension[bebruetung] ^short = "Bebruetungsdauer und -temperatur dieser Kultur. Bei 'No growth' die Dauer, nach der kein Wachstum festgestellt wurde."
 

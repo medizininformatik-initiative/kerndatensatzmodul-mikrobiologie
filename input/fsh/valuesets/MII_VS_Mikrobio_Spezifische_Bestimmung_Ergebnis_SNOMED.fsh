@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Spezifische Bestimmung Ergebnis [SNOMED]"
 Description: "Ergebnis-ValueSet fuer die spezifische Bestimmung: Nachweis, Ausschluss oder nicht eindeutiger Befund für das Ziel, das bereits im Untersuchungscode benannt ist. Schwach positiv wird als Detected mit dem semiquantitativen Wert gering in component[menge] berichtet; 260408008 Weakly positive ist abgekündigt. Ein unbestimmbares Ergebnis wird nicht ueber value[x], sondern ueber Observation.dataAbsentReason abgebildet."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 * include codes from valueset MII_VS_Mikrobio_Detected_Not_Detected_Equivocal_SNOMED

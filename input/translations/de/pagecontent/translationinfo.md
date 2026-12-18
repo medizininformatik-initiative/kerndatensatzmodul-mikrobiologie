@@ -30,5 +30,5 @@ die Logical Models kennzeichnen ihre deutsche Beschreibung mit `[DE]`.
 Englische Beschreibungen über den `.po`-Weg nachzureichen, geht nur teilweise:
 Übersetzungseinheiten greifen für `StructureDefinition`- und
 `CodeSystem`-Beschreibungen, werden für `ValueSet`-Texte aber **stillschweigend
-ignoriert**. Die ValueSets liessen sich so also nicht übersetzen, selbst wenn
+ignoriert**. Die ValueSets ließen sich so also nicht übersetzen, selbst wenn
 die Texte vorlägen.

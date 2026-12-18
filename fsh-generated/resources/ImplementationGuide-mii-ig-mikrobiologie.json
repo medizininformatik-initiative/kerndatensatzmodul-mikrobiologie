@@ -323,7 +323,7 @@
           "reference": "StructureDefinition/mii-ex-mikrobio-faerbung"
         },
         "name": "MII EX Mikrobio Färbung",
-        "description": "Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination.",
+        "description": "Staining technique used for the microscopic examination: the SNOMED CT microbial stain methods below 37926009, as used by the HL7 EU Lab Semantic Workgroup, plus microbiological stains that SNOMED CT places only below 127790008 |Staining method|, such as Ziehl-Neelsen and auramine.",
         "exampleBoolean": false
       },
       {
@@ -496,6 +496,46 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-mikrobio-mrgn-negativ-cefotaxim"
+        },
+        "name": "MII EXA Mikrobio MRGN negativ Cefotaxim",
+        "description": "Cefotaxim-Empfindlichkeit des Escherichia coli, MHK 0,25 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mikrobio-mrgn-negativ-ciprofloxacin"
+        },
+        "name": "MII EXA Mikrobio MRGN negativ Ciprofloxacin",
+        "description": "Ciprofloxacin-Empfindlichkeit des Escherichia coli, MHK 0,06 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mikrobio-mrgn-negativ-identifikation"
+        },
+        "name": "MII EXA Mikrobio MRGN negativ Identifikation",
+        "description": "Identifizierung eines Escherichia coli per MALDI-TOF; Grundlage der Einstufung ohne MRGN-Klasse.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mikrobio-mrgn-negativ-meropenem"
+        },
+        "name": "MII EXA Mikrobio MRGN negativ Meropenem",
+        "description": "Meropenem-Empfindlichkeit des Escherichia coli, MHK ≤ 0,125 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mikrobio-mrgn-negativ-piperacillin"
+        },
+        "name": "MII EXA Mikrobio MRGN negativ Piperacillin",
+        "description": "Piperacillin-Empfindlichkeit des Escherichia coli, MHK 4 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-mikrobio-nugent-score"
         },
         "name": "MII EXA Mikrobio Nugent Score",
@@ -571,7 +611,7 @@
           "reference": "Observation/mii-exa-mikrobio-resistenzmechanismen-determinanten"
         },
         "name": "MII EXA Mikrobio Resistenzmechanismen Determinanten",
-        "description": "Molekularer Nachweis einer Resistenzdeterminante mittels PCR.",
+        "description": "Molekularer Nachweis des Resistenzgens mecA mittels PCR.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten"
       },
       {
@@ -635,7 +675,7 @@
           "reference": "Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld"
         },
         "name": "MII EXA Mikrobio Spezifische Mikroskopie Leukozyten je Gesichtsfeld",
-        "description": "Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählung je Gesichtsfeld — 10 bis 25 — statt als semiquantitativer Wert.",
+        "description": "Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählung je Gesichtsfeld bei kleiner Vergrößerung — 10 bis 25 — statt als semiquantitativer Wert.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie"
       },
       {
@@ -661,6 +701,22 @@
         "name": "MII EXA Mikrobio Voraussichtliche Empfindlichkeit",
         "description": "Aus dem Genotyp abgeleitete erwartete Empfindlichkeit gegenüber Rifampicin.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mikrobio-vre-negativ-identifikation"
+        },
+        "name": "MII EXA Mikrobio VRE negativ Identifikation",
+        "description": "Identifizierung eines Enterococcus faecalis per MALDI-TOF; Grundlage des VRE-Status Negative.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mikrobio-vre-negativ-vancomycin"
+        },
+        "name": "MII EXA Mikrobio VRE negativ Vancomycin",
+        "description": "Vancomycin-Empfindlichkeit des Enterococcus faecalis, MHK 1 mg/L, S nach EUCAST; Grundlage des VRE-Status Negative.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
       },
       {
         "reference": {
@@ -955,7 +1011,7 @@
           "reference": "ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed"
         },
         "name": "MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]",
-        "description": "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF.",
+        "description": "Methoden-ValueSet für die allgemeine Bestimmung: Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa MALDI-TOF, Mikroskopie oder Sequenzierung.",
         "exampleBoolean": false
       },
       {
@@ -1115,7 +1171,7 @@
           "reference": "ValueSet/mii-vs-mikrobio-faerbung-snomed"
         },
         "name": "MII VS Mikrobio Färbung [SNOMED]",
-        "description": "Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung oder Kinyounfärbung.",
+        "description": "Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung, Ziehl-Neelsen- oder Auraminfärbung: die mikrobiologischen Färbungen unter 37926009 und weitere, die SNOMED CT nur unter 127790008 |Staining method| führt.",
         "exampleBoolean": false
       },
       {
@@ -1339,7 +1395,7 @@
           "reference": "SearchParameter/mii-sp-mikrobio-interpretation"
         },
         "name": "mii-sp-mikrobio-interpretation",
-        "description": "Suchparameter für die Normkategorie der Empfindlichkeitsextension",
+        "description": "Norm (EUCAST, CLSI, andere), auf der die Empfindlichkeitskategorie beruht; an interpretation oder, wenn die Kategorie ohne Messwert in value steht, an valueCodeableConcept.",
         "exampleBoolean": false
       },
       {

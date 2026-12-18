@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Susceptibility"
 Description: "Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die EUCAST-Kategorien sensibel, sensibel bei erhöhter Exposition und resistent sowie die CLSI-Kategorien intermediär, sensibel dosisabhängig und nicht sensibel."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-12-17"
 // WARUM HIER EIN EINZELNER SNOMED-CODE ZWISCHEN DEN v3-CODES STEHT — und warum

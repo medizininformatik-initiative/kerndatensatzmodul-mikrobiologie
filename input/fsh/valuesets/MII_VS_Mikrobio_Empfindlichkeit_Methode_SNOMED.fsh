@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Empfindlichkeit Methode [SNOMED]"
 Description: "Methoden-ValueSet für die phänotypische Empfindlichkeitstestung: die Verfahren, mit denen eine minimale Hemmkonzentration oder ein Hemmhofdurchmesser gemessen wird."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 // Bis 2026-09-10 hatte MII_PR_Mikrobio_Empfindlichkeit GAR KEIN method-Binding —

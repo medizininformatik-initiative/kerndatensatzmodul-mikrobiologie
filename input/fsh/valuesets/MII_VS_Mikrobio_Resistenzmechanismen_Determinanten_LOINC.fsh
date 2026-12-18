@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Resistenzmechanismen Determinanten [LOINC]"
 Description: "Tests-ValueSet für Resistenzmechanismen und Determinanten: LOINC-Codes für den Nachweis von Resistenzgenen, Resistenzproteinen und funktionalen Resistenztests."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-27"
 * ^status = #active
 * include codes from system $loinc

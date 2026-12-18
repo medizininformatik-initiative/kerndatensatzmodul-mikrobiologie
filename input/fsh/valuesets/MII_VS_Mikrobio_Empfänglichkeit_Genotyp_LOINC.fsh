@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Empfänglichkeit Genotyp [LOINC]"
 Description: "Tests-ValueSet für die voraussichtliche Empfindlichkeit: LOINC-Codes für die aus dem Genotyp abgeleitete erwartete Wirksamkeit einer antimikrobiellen Substanz."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-11-27"
 // WARUM DER FILTER AUF GENOTYPING BEGRENZT BLEIBT — am 2026-09-10 gegen LOINC

@@ -2,8 +2,8 @@
 // Empfindlichkeitsbefunde wurden bewertet, es ist keiner MRGN-Klasse zuzuordnen.
 // Abzugrenzen vom negativen Ergebnis eines zielgerichteten Erregernachweises (siehe
 // mii-exa-mikrobio-spezifische-bestimmung-vre-negativ), bei dem gar kein Isolat vorliegt.
-// derivedFrom verweist auf die Empfindlichkeitsbefunde, aus denen die Einstufung
-// abgeleitet wurde.
+// derivedFrom verweist auf die Identifizierung und die Empfindlichkeiten der vier
+// Leitsubstanzgruppen, aus denen die Einstufung abgeleitet wurde.
 Instance: mii-exa-mikrobio-mrgn-klasse-negativ
 InstanceOf: MII_PR_Mikrobio_MRGN_Klasse
 Usage: #example
@@ -22,5 +22,9 @@ Description: "Identifiziertes gramnegatives Isolat, dessen Empfindlichkeitsbefun
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"
 * valueCodeableConcept = MII_CS_Mikrobio_MRGN_Ergebnis#keine-mrgn-klasse "Keine MRGN-Klasse"
-* derivedFrom.reference = "Observation/mii-exa-mikrobio-empfindlichkeit"
+* derivedFrom[+] = Reference(mii-exa-mikrobio-mrgn-negativ-identifikation)
+* derivedFrom[+] = Reference(mii-exa-mikrobio-mrgn-negativ-piperacillin)
+* derivedFrom[+] = Reference(mii-exa-mikrobio-mrgn-negativ-cefotaxim)
+* derivedFrom[+] = Reference(mii-exa-mikrobio-mrgn-negativ-ciprofloxacin)
+* derivedFrom[+] = Reference(mii-exa-mikrobio-mrgn-negativ-meropenem)
 * specimen = Reference(mii-exa-mikrobio-probe)

@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Antigen Antikoerper Quantitative Tests [LOINC]"
 Description: "Tests-ValueSet für quantitative Antigen- und Antikörpertests: LOINC-Codes für die Messung erregerspezifischer Antigene oder Antikörper."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-27"
 * ^status = #active
 * include codes from system $loinc

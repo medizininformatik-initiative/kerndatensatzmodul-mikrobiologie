@@ -2,12 +2,13 @@ Instance: MII-CPS-Metadata-Mikrobio
 InstanceOf: CapabilityStatement
 Usage: #definition
 * insert SP_Publisher
+* insert LicenseCodeableCCBY40Instance
 * insert Version
 * id = "mii-cps-mikrobio-metadata"
 * url = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/CapabilityStatement/metadata"
 * status = #active
 * experimental = false
-* date = "2026-12-17"
+* date = "2026-12-18"
 * name = "MII_CPS_Mikrobio_Metadata"
 * title = "MII CPS Mikrobio Metadata"
 * description = "CapabilityStatement für das MII Mikrobiologie Modul 2027."
@@ -99,3 +100,16 @@ Usage: #definition
 * insert SupportSearchParam(based-on, http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on, #reference, #SHOULD)
 * insert SupportSearchParam(encounter, http://hl7.org/fhir/SearchParameter/clinical-encounter, #reference, #SHOULD)
 * insert SupportSearchParam(performer, http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer, #reference, #SHOULD)
+// Specimen (2026-12-18): Jedes Untersuchungsprofil verlangt specimen 1..1 auf
+// mii-pr-mikrobio-probe; ohne die Probe ist ein Befund nicht lesbar. Die
+// Suchparameter decken Patient und Material ab, die Navigation von der
+// Observation zur Probe leistet der Parameter specimen dort.
+* insert SupportResource(Specimen, #SHALL)
+* insert SupportProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe, #SHALL)
+* insert SupportInteraction(#read, #SHALL)
+* insert SupportInteraction(#search-type, #SHALL)
+* insert SupportSearchParam(_id, http://hl7.org/fhir/SearchParameter/Resource-id, #token, #SHALL)
+* insert SupportSearchParam(_lastUpdated, http://hl7.org/fhir/SearchParameter/Resource-lastUpdated, #date, #SHALL)
+* insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
+* insert SupportSearchParam(patient, http://hl7.org/fhir/SearchParameter/Specimen-patient, #reference, #SHALL)
+* insert SupportSearchParam(type, http://hl7.org/fhir/SearchParameter/Specimen-type, #token, #SHALL)

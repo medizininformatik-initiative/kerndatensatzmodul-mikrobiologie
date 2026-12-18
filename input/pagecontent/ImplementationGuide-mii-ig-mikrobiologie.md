@@ -14,9 +14,9 @@ This IG contains the following dependencies on other IGs.
 
 {% lang-fragment dependency-table.xhtml %}
 
-> **Where the versions come from.** Every package in the table is pinned
-> directly in
-> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/sushi-config.yaml)
+> **Where the versions come from.** Every direct dependency in the table is
+> pinned in
+> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/sushi-config.yaml)
 > (`dependencies:`) — including `hl7.terminology.r4` (THO) and
 > `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG
 > Publisher's
@@ -49,11 +49,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet`
 full list of codes is generated from the ValueSet definition. The
 [IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html)
 used for this IG are declared in
-[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/sushi-config.yaml)
-(`parameters:`). A module that pins its expansion parameters through a CRMI
-manifest additionally links the generated `Parameters` resource from here (see
-the commented manifest blocks in `sushi-config.yaml` and the Metadata Overview
-page, if the module keeps it).
+[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/sushi-config.yaml)
+(`parameters:`). This guide pins its expansion parameters in
+[mii-param-mikrobio-manifest](Parameters-mii-param-mikrobio-manifest.html); see
+[Metadata Overview](metadata.html).
 
 {% lang-fragment expansion-params.xhtml %}
 

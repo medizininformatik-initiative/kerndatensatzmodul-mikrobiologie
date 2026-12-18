@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Resistenzkategorie Status"
 Description: "Untersuchungscodes fuer die Bewertung eines nachgewiesenen Erregers hinsichtlich einer definierten Resistenzkategorie."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 // Ausschliesslich MII-eigene Codes: Weder SNOMED CT noch LOINC enthalten geeignete
 // Observable-/Testkonzepte fuer diese Fragestellungen. Recherchestand und verworfene

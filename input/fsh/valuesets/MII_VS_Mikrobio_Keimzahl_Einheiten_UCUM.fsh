@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Keimzahl Einheiten [UCUM]"
 Description: "Einheiten-ValueSet für die Keimzahlbestimmung (UCUM): koloniebildende Einheiten je Volumen, je Masse oder als Anzahl je Probe."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2023-03-02T00:00:00Z"
 // Die drei Bezugsformen der Keimzahl, jeweils mit ihrem Gegenstück in

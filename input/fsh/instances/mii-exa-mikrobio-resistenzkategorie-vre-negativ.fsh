@@ -4,6 +4,9 @@
 // Abzugrenzen von mii-exa-mikrobio-spezifische-kultur-vre-negativ: Dort ist das Ergebnis
 // eines VRE-Nachweistests negativ, es liegt also gar kein Isolat vor. Hier liegt ein
 // Enterococcus vor, er ist nur kein VRE.
+//
+// derivedFrom: die Identifizierung des E. faecalis und seine Vancomycin-
+// Empfindlichkeit (S), aus denen der Status folgt.
 Instance: mii-exa-mikrobio-resistenzkategorie-vre-negativ
 InstanceOf: MII_PR_Mikrobio_Resistenzkategorie_Status
 Usage: #example
@@ -22,6 +25,6 @@ Description: "Identifizierter Enterococcus ohne Vancomycinresistenz: VRE-Status 
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-03T15:00:00+01:00"
 * valueCodeableConcept = $sct#260385009 "Negative"
-* derivedFrom[+].reference = "Observation/mii-exa-mikrobio-workflow-vre-02-identifikation"
-* derivedFrom[+].reference = "Observation/mii-exa-mikrobio-empfindlichkeit"
+* derivedFrom[+] = Reference(mii-exa-mikrobio-vre-negativ-identifikation)
+* derivedFrom[+] = Reference(mii-exa-mikrobio-vre-negativ-vancomycin)
 * specimen = Reference(mii-exa-mikrobio-probe)

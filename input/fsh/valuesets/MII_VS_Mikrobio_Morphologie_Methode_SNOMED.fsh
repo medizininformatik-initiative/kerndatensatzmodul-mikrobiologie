@@ -10,6 +10,7 @@ Title: "MII VS Mikrobio Morphologie Methode [SNOMED]"
 Description: "Methoden-ValueSet für die Mikroskopie: die eingesetzten mikroskopischen Verfahren. Die Färbung wird nicht hier, sondern in der Extension MII_EX_Mikrobio_Faerbung angegeben."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 * include codes from system $sct where concept is-a #278289002

@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Mikroskopie Semiquantitativ [SNOMED]"
 Description: "Mengen-ValueSet der Mikroskopie: der semiquantitative Wert, mit dem ein mikroskopischer Befund gesehen wurde."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 // Quelle ist der reale Ergebniskatalog eines deutschen Labors, abgebildet auf

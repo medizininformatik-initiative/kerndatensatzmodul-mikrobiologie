@@ -13,8 +13,8 @@
 
 This section addresses security and privacy experts. General requirements are in
 the FHIR core specification —
-[Security & Privacy Module](https://build.fhir.org/secpriv-module.html) and the
-[security checklist](https://build.fhir.org/security.html). This page does not
+[Security & Privacy Module](https://hl7.org/fhir/R4/secpriv-module.html) and the
+[security checklist](https://hl7.org/fhir/R4/security.html). This page does not
 repeat them; it links the overarching data protection framework and states what is
 **specific to this module**.
 
@@ -57,6 +57,6 @@ nothing in the resource marking that weight.
 
 **IfSG notification runs elsewhere.** Many of the pathogens representable here
 are notifiable under the German Infection Protection Act. That duty is
-discharged through demis; receiving these resources for research neither
+discharged through DEMIS; receiving these resources for research neither
 satisfies nor substitutes for it. This module defines no reporting workflow and
 no notification status.

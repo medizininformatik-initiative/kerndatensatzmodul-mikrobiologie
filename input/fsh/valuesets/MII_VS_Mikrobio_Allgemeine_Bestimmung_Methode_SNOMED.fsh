@@ -1,10 +1,11 @@
 ValueSet: MII_VS_Mikrobio_Allgemeine_Bestimmung_Methode_SNOMED
 Id: mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed
 Title: "MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]"
-Description: "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF."
+Description: "Methoden-ValueSet für die allgemeine Bestimmung: Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa MALDI-TOF, Mikroskopie oder Sequenzierung."
 * insert PR_CS_VS_Version
 * insert Publisher
-* ^date = "2026-12-17"
+* insert LicenseCodeableCCBY40
+* ^date = "2026-12-18"
 * ^status = #active
 * $sct#278289002 "Microscopy technique"
 * $sct#83581000052107 "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"

@@ -14,8 +14,8 @@ Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 
 {% lang-fragment dependency-table.xhtml %}
 
-> **Woher die Versionen kommen.** Jedes Paket der Tabelle ist direkt in
-> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/sushi-config.yaml)
+> **Woher die Versionen kommen.** Jede direkte Abhängigkeit der Tabelle ist in
+> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/sushi-config.yaml)
 > (`dependencies:`) gepinnt — auch `hl7.terminology.r4` (THO) und
 > `hl7.fhir.uv.extensions.r4`, und diese beiden mit Bedacht: Die
 > [Automatik des IG Publishers](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages)
@@ -48,12 +48,10 @@ expandiert wird — also wie die vollständige Liste der Codes aus der
 ValueSet-Definition erzeugt wird. Die für diesen IG verwendeten
 [IG-Parameter](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html)
 sind in
-[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/sushi-config.yaml)
-(`parameters:`) deklariert. Ein Modul, das seine Expansionsparameter über ein
-CRMI-Manifest pinnt, verlinkt hier zusätzlich die generierte
-`Parameters`-Ressource (siehe die auskommentierten Manifest-Blöcke in
-`sushi-config.yaml` und die Seite Metadata Overview, sofern das Modul sie
-behält).
+[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/sushi-config.yaml)
+(`parameters:`) deklariert. Dieser Leitfaden pinnt seine Expansionsparameter in
+[mii-param-mikrobio-manifest](Parameters-mii-param-mikrobio-manifest.html); siehe
+[Metadaten-Übersicht](metadata.html).
 
 {% lang-fragment expansion-params.xhtml %}
 

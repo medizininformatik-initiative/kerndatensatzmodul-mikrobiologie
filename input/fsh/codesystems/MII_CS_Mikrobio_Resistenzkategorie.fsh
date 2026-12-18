@@ -4,6 +4,7 @@ Title: "MII CS Mikrobio Resistenzkategorie"
 Description: "Untersuchungscodes (Observation.code) für die Bewertung eines nachgewiesenen Erregers hinsichtlich einer definierten Resistenzkategorie. Jeder Code benennt die bewertete Kategorie; das Ergebnis der Bewertung steht in Observation.value."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^caseSensitive = true
 // Terminologierecherche (tx.fhir.org, SNOMED CT International Edition 20250201, LOINC 2.82):

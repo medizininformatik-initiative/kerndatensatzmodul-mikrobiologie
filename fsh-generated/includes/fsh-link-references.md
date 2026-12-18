@@ -27,6 +27,11 @@
 [mii-exa-mikrobio-molekulare-pathogenlast]: Observation-mii-exa-mikrobio-molekulare-pathogenlast.html
 [mii-exa-mikrobio-mrgn-klasse]: Observation-mii-exa-mikrobio-mrgn-klasse.html
 [mii-exa-mikrobio-mrgn-klasse-negativ]: Observation-mii-exa-mikrobio-mrgn-klasse-negativ.html
+[mii-exa-mikrobio-mrgn-negativ-cefotaxim]: Observation-mii-exa-mikrobio-mrgn-negativ-cefotaxim.html
+[mii-exa-mikrobio-mrgn-negativ-ciprofloxacin]: Observation-mii-exa-mikrobio-mrgn-negativ-ciprofloxacin.html
+[mii-exa-mikrobio-mrgn-negativ-identifikation]: Observation-mii-exa-mikrobio-mrgn-negativ-identifikation.html
+[mii-exa-mikrobio-mrgn-negativ-meropenem]: Observation-mii-exa-mikrobio-mrgn-negativ-meropenem.html
+[mii-exa-mikrobio-mrgn-negativ-piperacillin]: Observation-mii-exa-mikrobio-mrgn-negativ-piperacillin.html
 [mii-exa-mikrobio-nugent-score]: Observation-mii-exa-mikrobio-nugent-score.html
 [mii-exa-mikrobio-patient]: Patient-mii-exa-mikrobio-patient.html
 [mii-exa-mikrobio-probe]: Specimen-mii-exa-mikrobio-probe.html
@@ -48,6 +53,8 @@
 [mii-exa-mikrobio-titer]: Observation-mii-exa-mikrobio-titer.html
 [mii-exa-mikrobio-virulenzfaktor]: Observation-mii-exa-mikrobio-virulenzfaktor.html
 [mii-exa-mikrobio-voraussichtliche-empfindlichkeit]: Observation-mii-exa-mikrobio-voraussichtliche-empfindlichkeit.html
+[mii-exa-mikrobio-vre-negativ-identifikation]: Observation-mii-exa-mikrobio-vre-negativ-identifikation.html
+[mii-exa-mikrobio-vre-negativ-vancomycin]: Observation-mii-exa-mikrobio-vre-negativ-vancomycin.html
 [mii-exa-mikrobio-workflow-urin-01-kultur]: Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html
 [mii-exa-mikrobio-workflow-urin-02-identifikation]: Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html
 [mii-exa-mikrobio-workflow-urin-03-keimzahl]: Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html

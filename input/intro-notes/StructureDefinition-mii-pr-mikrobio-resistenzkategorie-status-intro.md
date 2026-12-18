@@ -28,7 +28,7 @@ The categories are not mutually exclusive: a linezolid- and vancomycin-resistant
 | Value                 | Meaning |
 |-----------------------|---|
 | `10828004 - Positive` | The assessed pathogen meets the criteria of the category given in `code`. |
-| `260385009- Negative` | The pathogen was sufficiently assessed on the basis of the investigations relevant to this category and does not meet the criteria. |
+| `260385009 - Negative` | The pathogen was sufficiently assessed on the basis of the investigations relevant to this category and does not meet the criteria. |
 
 `Negative` explicitly does **not** mean: negative targeted pathogen detection, no resistance present, pathogen not detected, or insufficient diagnostics performed. If the category could not be assessed sufficiently, `Negative` is not given; `dataAbsentReason` is set instead.
 

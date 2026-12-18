@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC]"
 Description: "Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen das gesuchte Objekt und die Färbetechnik oder die Mikroskopie als Verfahren im Code benannt sind; das Ergebnis ist der Nachweis, die Menge steht in der Mengenkomponente."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-30"
 * ^status = #active
 // ABLEITUNG DES FILTERS — sie folgt NICHT dem Blatt "Microscopy", weil dessen

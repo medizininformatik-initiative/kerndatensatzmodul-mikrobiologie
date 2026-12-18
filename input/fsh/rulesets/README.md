@@ -23,7 +23,7 @@ same library, with basis's module-specific literals replaced by the repository's
 | `crmi.fsh` | `CRMIShareable…`/`CRMIPublishable…`/`CRMIComputable…`, `CRMIKnowledgeCapabilities…`, `CRMIVersionPolicyStrict…`, `CRMIApprovalDate…`, `CRMIArtifactTopic…`, `CRMIArtifactContributors…`, `CRMIArtifactUsage…`, `CRMICopyrightLabel…` | every conformance resource |
 | `publisher.fsh` | `Publisher`, `SP_Publisher` | every conformance resource (`SP_…` for SearchParameter/instance paths) |
 | `license.fsh` | `SnomedLicense` | any artifact that uses SNOMED CT codes |
-| `license-terms.fsh` | `LicenseCodeableCCBY40`, `LicenseCodeableCCBY40Instance`, `LicenseCodeableCC0` | every conformance resource |
+| `license-terms.fsh` | `LicenseCodeableCCBY40`, `LicenseCodeableCCBY40Instance` | every conformance resource except the profiles derived from the laboratory module, which inherit the licence |
 | `meta-profile.fsh` | `MetaProfile(canonical)` | examples — pins `meta.profile` to `<canonical>|<version>` |
 | `test-data-label.fsh` | `TestDataLabel` | **every** example instance |
 | `translation.fsh` | `Translation(path, language, translation)` + the coding-specific helpers | any element whose `^short`/`^definition` needs a second language |

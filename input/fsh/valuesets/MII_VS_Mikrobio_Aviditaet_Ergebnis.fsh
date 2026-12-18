@@ -50,6 +50,7 @@ Title: "MII VS Mikrobio Aviditaet Ergebnis"
 Description: "Bewertungs-ValueSet für die Avidität: kategoriale Einordnung des Aviditätsindex als niedrig, grenzwertig oder hoch. Niedrige Avidität spricht für eine frische Infektion."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 * $v3-ObservationInterpretation-ver#L "Low"

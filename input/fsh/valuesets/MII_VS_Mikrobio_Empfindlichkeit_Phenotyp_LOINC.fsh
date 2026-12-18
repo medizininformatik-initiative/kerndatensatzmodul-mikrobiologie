@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Empfindlichkeit Phenotyp [LOINC]"
 Description: "Tests-ValueSet für die phänotypische Empfindlichkeitstestung: LOINC-Codes der getesteten antimikrobiellen Substanz."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-11-27"
 // KEIN exclude DER GENOTYPING-CODES — am 2026-09-10 entschieden, nachdem ein

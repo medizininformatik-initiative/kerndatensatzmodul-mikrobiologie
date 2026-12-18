@@ -115,6 +115,8 @@ Anmerkungen und Kritik werden als *Issues* auf
 [GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/issues) entgegengenommen.
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Index.page.md  -->
+Ansprechpartnerinnen:
+
 - Eugenia Rinaldi, Charité
 - Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte
   medizinische Forschung e. V.
