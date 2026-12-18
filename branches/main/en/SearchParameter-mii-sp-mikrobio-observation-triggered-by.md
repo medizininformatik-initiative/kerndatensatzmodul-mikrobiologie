@@ -10,12 +10,22 @@
 {
   "resourceType" : "SearchParameter",
   "id" : "mii-sp-mikrobio-observation-triggered-by",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by",
   "version" : "2027.0.0",
   "name" : "MII_SP_Mikrobio_Observation_TriggeredBy",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T11:55:37+00:00",
+  "date" : "2026-12-18T13:13:30+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

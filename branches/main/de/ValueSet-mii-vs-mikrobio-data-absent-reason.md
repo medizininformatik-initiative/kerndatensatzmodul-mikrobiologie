@@ -42,6 +42,16 @@
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-data-absent-reason",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-data-absent-reason",
   "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Data_Absent_Reason",

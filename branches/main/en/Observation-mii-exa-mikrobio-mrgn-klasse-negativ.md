@@ -30,7 +30,13 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-1; status = available; type = Specimen; receivedTime = 2026-04-02 08:30:00+0100](Specimen-mii-exa-mikrobio-probe.md)
 
-**derivedFrom**: [Observation Cefcapene [Susceptibility]](Observation-mii-exa-mikrobio-empfindlichkeit.md)
+**derivedFrom**: 
+
+* [Observation Microorganism or agent identified in Specimen](Observation-mii-exa-mikrobio-mrgn-negativ-identifikation.md)
+* [Observation Piperacillin [Susceptibility]](Observation-mii-exa-mikrobio-mrgn-negativ-piperacillin.md)
+* [Observation Cefotaxime [Susceptibility]](Observation-mii-exa-mikrobio-mrgn-negativ-cefotaxim.md)
+* [Observation Ciprofloxacin [Susceptibility]](Observation-mii-exa-mikrobio-mrgn-negativ-ciprofloxacin.md)
+* [Observation Meropenem [Susceptibility]](Observation-mii-exa-mikrobio-mrgn-negativ-meropenem.md)
 
 
 
@@ -107,7 +113,19 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
     "reference" : "Specimen/mii-exa-mikrobio-probe"
   },
   "derivedFrom" : [{
-    "reference" : "Observation/mii-exa-mikrobio-empfindlichkeit"
+    "reference" : "Observation/mii-exa-mikrobio-mrgn-negativ-identifikation"
+  },
+  {
+    "reference" : "Observation/mii-exa-mikrobio-mrgn-negativ-piperacillin"
+  },
+  {
+    "reference" : "Observation/mii-exa-mikrobio-mrgn-negativ-cefotaxim"
+  },
+  {
+    "reference" : "Observation/mii-exa-mikrobio-mrgn-negativ-ciprofloxacin"
+  },
+  {
+    "reference" : "Observation/mii-exa-mikrobio-mrgn-negativ-meropenem"
   }]
 }
 

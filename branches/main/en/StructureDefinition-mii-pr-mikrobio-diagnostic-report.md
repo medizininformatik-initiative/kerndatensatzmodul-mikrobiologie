@@ -21,7 +21,7 @@ If a report covers several study types, for instance detection of bacteria **and
 "category": [
   { "coding": [
       { "system": "http://terminology.hl7.org/CodeSystem/v2-0074", "code": "MB", "display": "Microbiology" },
-      { "system": "http://loinc.org", "code": "18725-2", "display": "Mikrobiologie" } ] },
+      { "system": "http://loinc.org", "code": "18725-2", "display": "Microbiology studies" } ] },
   { "coding": [ { "system": "http://loinc.org", "code": "92894-5",
                   "display": "Microbiology - bacterial studies" } ] },
   { "coding": [ { "system": "http://loinc.org", "code": "96398-3",

@@ -13,6 +13,8 @@ Die Beispielinstanzen dieses Moduls, nach Profil gruppiert.
 * [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md)
 * [mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
 * [mii-exa-mikrobio-workflow-urin-02-identifikation](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.md)
+* [mii-exa-mikrobio-vre-negativ-identifikation](Observation-mii-exa-mikrobio-vre-negativ-identifikation.md)
+* [mii-exa-mikrobio-mrgn-negativ-identifikation](Observation-mii-exa-mikrobio-mrgn-negativ-identifikation.md)
 
 **[Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md)**
 
@@ -54,6 +56,11 @@ Die Beispielinstanzen dieses Moduls, nach Profil gruppiert.
 * [mii-exa-mikrobio-workflow-urin-04-cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md)
 * [mii-exa-mikrobio-workflow-urin-04-ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md)
 * [mii-exa-mikrobio-workflow-urin-04-meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md)
+* [mii-exa-mikrobio-vre-negativ-vancomycin](Observation-mii-exa-mikrobio-vre-negativ-vancomycin.md)
+* [mii-exa-mikrobio-mrgn-negativ-piperacillin](Observation-mii-exa-mikrobio-mrgn-negativ-piperacillin.md)
+* [mii-exa-mikrobio-mrgn-negativ-cefotaxim](Observation-mii-exa-mikrobio-mrgn-negativ-cefotaxim.md)
+* [mii-exa-mikrobio-mrgn-negativ-ciprofloxacin](Observation-mii-exa-mikrobio-mrgn-negativ-ciprofloxacin.md)
+* [mii-exa-mikrobio-mrgn-negativ-meropenem](Observation-mii-exa-mikrobio-mrgn-negativ-meropenem.md)
 
 **[Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl.md)**
 
@@ -114,6 +121,7 @@ Die Beispielinstanzen dieses Moduls, nach Profil gruppiert.
 
 **Gemeinsam genutzt**
 
+* [mii-exa-mikrobio-labor](Organization-mii-exa-mikrobio-labor.md)
 * [mii-exa-mikrobio-patient](Patient-mii-exa-mikrobio-patient.md)
 * [mii-exa-mikrobio-probe](Specimen-mii-exa-mikrobio-probe.md)
 * [mii-exa-mikrobio-probe-katheterspitze](Specimen-mii-exa-mikrobio-probe-katheterspitze.md)

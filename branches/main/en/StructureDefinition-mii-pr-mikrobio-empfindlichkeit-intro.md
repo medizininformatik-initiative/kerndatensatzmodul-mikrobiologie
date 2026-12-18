@@ -12,7 +12,7 @@ norm sits there, `interpretation.extension[Norm]`, also `1..1`. Either way the
 category cannot be reported without stating the rule set it came from, and the
 category no longer has to be written twice to give the norm a place.
 
-Two deviations from the European coordination are worth naming here. It asks for
+Two deviations from the model of the HL7 EU Lab Semantic Workgroup are worth naming here. It asks for
 test codes without a pre-coordinated method, and this guide prefers them too —
 `100044-7 |Cefcapene [Susceptibility]|` rather than the "… by Broth dilution"
 variant, because the technique belongs in `Observation.method`. But the

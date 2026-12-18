@@ -68,6 +68,8 @@ This guide was created within the Medical Informatics Initiative and is subject,
 
 Questions about this publication can be asked on the HL7 FHIR Zulip [chat.fhir.org](https://chat.fhir.org) in the `german/mi-initiative` stream, or on the MII Zulip [mii.zulipchat.com](https://mii.zulipchat.com/) in the `MII-Kerndatensatz` stream. Comments and issues are welcome as **Issues** on [GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/issues).
 
+Contact persons:
+
 * Eugenia Rinaldi, Charité
 * Karoline Buckow, TMF - Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.
 

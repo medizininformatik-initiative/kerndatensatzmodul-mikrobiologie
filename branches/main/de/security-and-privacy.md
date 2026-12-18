@@ -4,7 +4,7 @@
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-Dieser Abschnitt richtet sich an Sicherheits- und Datenschutz-Fachleute. Allgemeine Anforderungen stehen in der FHIR-Kernspezifikation — [Security & Privacy Module](https://build.fhir.org/secpriv-module.html) und die [Security-Checkliste](https://build.fhir.org/security.html). Diese Seite wiederholt sie nicht; sie verlinkt den übergreifenden Datenschutzrahmen und nennt, was **für dieses Modul spezifisch** ist.
+Dieser Abschnitt richtet sich an Sicherheits- und Datenschutz-Fachleute. Allgemeine Anforderungen stehen in der FHIR-Kernspezifikation — [Security & Privacy Module](https://hl7.org/fhir/R4/secpriv-module.html) und die [Security-Checkliste](https://hl7.org/fhir/R4/security.html). Diese Seite wiederholt sie nicht; sie verlinkt den übergreifenden Datenschutzrahmen und nennt, was **für dieses Modul spezifisch** ist.
 
 ### 1. Das übergreifende Datenschutzkonzept
 
@@ -22,5 +22,5 @@ Drei Eigenschaften mikrobiologischer Befunde sind diesem Modul eigen.
 
 **Der Kolonisationsstatus überdauert den Behandlungsfall.** MRSA, VRE, LRE, LVRE und die MRGN-Klassen beschreiben die Person statt des Kontakts und steuern Isolierungs- und Aufnahmeentscheidungen — modelliert sind sie als gewöhnliche Observations, denen dieses Gewicht nicht anzusehen ist.
 
-**Die IfSG-Meldepflicht läuft anderswo.** Ein Teil der hier abbildbaren Erreger ist nach dem Infektionsschutzgesetz meldepflichtig. Diese Pflicht wird über demis erfüllt; der Empfang dieser Ressourcen zu Forschungszwecken erfüllt sie weder noch ersetzt er sie. Dieses Modul definiert keinen Meldeworkflow und keinen Meldestatus.
+**Die IfSG-Meldepflicht läuft anderswo.** Ein Teil der hier abbildbaren Erreger ist nach dem Infektionsschutzgesetz meldepflichtig. Diese Pflicht wird über DEMIS erfüllt; der Empfang dieser Ressourcen zu Forschungszwecken erfüllt sie weder noch ersetzt er sie. Dieses Modul definiert keinen Meldeworkflow und keinen Meldestatus.
 

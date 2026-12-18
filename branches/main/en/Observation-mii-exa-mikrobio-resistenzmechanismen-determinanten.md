@@ -18,7 +18,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **category**: Laboratory, Microbiology
 
-**code**: Microorganism gene tested for [Identifier] by Molecular method
+**code**: Methicillin resistance mecA gene [Presence] by Molecular method
 
 **subject**: [Anonymous Patient (no stated gender), DoB Unknown ( https://example.org/fhir/sid/test-patient#111)](Patient-mii-exa-mikrobio-patient.md)
 
@@ -85,8 +85,8 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
     "coding" : [{
       "system" : "http://loinc.org",
       "version" : "2.83",
-      "code" : "92249-2",
-      "display" : "Microorganism gene tested for [Identifier] by Molecular method"
+      "code" : "48813-0",
+      "display" : "Methicillin resistance mecA gene [Presence] by Molecular method"
     }]
   },
   "subject" : {

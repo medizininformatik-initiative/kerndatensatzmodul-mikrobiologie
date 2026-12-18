@@ -58,13 +58,23 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mikro
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mikrobio-faerbung",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung",
   "version" : "2027.0.0",
   "name" : "MII_EX_Mikrobio_Faerbung",
   "title" : "MII EX Mikrobio Färbung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T11:55:37+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -86,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mikro
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination.",
+  "description" : "Staining technique used for the microscopic examination: the SNOMED CT microbial stain methods below 37926009, as used by the HL7 EU Lab Semantic Workgroup, plus microbiological stains that SNOMED CT places only below 127790008 |Staining method|, such as Ziehl-Neelsen and auramine.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

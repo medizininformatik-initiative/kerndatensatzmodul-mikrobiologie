@@ -32,8 +32,8 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **derivedFrom**: 
 
-* [Observation Microorganism or agent identified in Specimen](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
-* [Observation Cefcapene [Susceptibility]](Observation-mii-exa-mikrobio-empfindlichkeit.md)
+* [Observation Microorganism or agent identified in Specimen](Observation-mii-exa-mikrobio-vre-negativ-identifikation.md)
+* [Observation Vancomycin [Susceptibility]](Observation-mii-exa-mikrobio-vre-negativ-vancomycin.md)
 
 
 
@@ -110,10 +110,10 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
     "reference" : "Specimen/mii-exa-mikrobio-probe"
   },
   "derivedFrom" : [{
-    "reference" : "Observation/mii-exa-mikrobio-workflow-vre-02-identifikation"
+    "reference" : "Observation/mii-exa-mikrobio-vre-negativ-identifikation"
   },
   {
-    "reference" : "Observation/mii-exa-mikrobio-empfindlichkeit"
+    "reference" : "Observation/mii-exa-mikrobio-vre-negativ-vancomycin"
   }]
 }
 

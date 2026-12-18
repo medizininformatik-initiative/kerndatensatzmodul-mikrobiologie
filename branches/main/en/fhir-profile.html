@@ -348,11 +348,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>The model is based on conventions agreed with the RKI, MIO42 and HL7 Europe and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).</p>
+<p>The model is based on conventions agreed with the RKI, MIO42 and the HL7 EU Lab Semantic Workgroup and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).</p>
 
 <h3 id="representing-diagnostic-chains">Representing diagnostic chains</h3>
 
-<p>Diagnostic chains are represented, in agreement with HL7 Europe (in the EHDS context), via the R5 backport extension <code class="language-plaintext highlighter-rouge">extension-Observation.triggeredBy</code>. This modelling is more appropriate than <code class="language-plaintext highlighter-rouge">derivedFrom</code> because it describes a triggering or procedural relationship between investigations (e.g. reflex testing following a previous result). <code class="language-plaintext highlighter-rouge">derivedFrom</code> semantically implies a direct derivation of one result from another Observation; that is not correct for many microbiological use cases.</p>
+<p>Diagnostic chains are represented, in agreement with the HL7 EU Lab Semantic Workgroup (in the EHDS context), via the R5 backport extension <code class="language-plaintext highlighter-rouge">extension-Observation.triggeredBy</code>. This modelling is more appropriate than <code class="language-plaintext highlighter-rouge">derivedFrom</code> because it describes a triggering or procedural relationship between investigations (e.g. reflex testing following a previous result). <code class="language-plaintext highlighter-rouge">derivedFrom</code> semantically implies a direct derivation of one result from another Observation; that is not correct for many microbiological use cases.</p>
 
 <p>Must Support and the handling of mandatory elements follow the KDS-wide <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Conformance rules of the Meta module</a>.</p>
 
@@ -384,7 +384,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 11:55:00 +0000">
+  <span title="2026-12-18 13:13:00 +0000">
     2026-12-18
   </span>
 

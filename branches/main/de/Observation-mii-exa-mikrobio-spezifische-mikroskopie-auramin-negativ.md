@@ -12,7 +12,7 @@ Profil: [MII PR Mikrobio Spezifische Mikroskopie](StructureDefinition-mii-pr-mik
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**MII EX Mikrobio Färbung**: Rhodamine-auramine fluorochrome stain method
+**MII EX Mikrobio Färbung**: Auramine stain method
 
 **identifier**: Observation Instance Identifier/spez-mikroskopie-auramin-neg-1
 
@@ -54,8 +54,8 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "coding" : [{
         "system" : "http://snomed.info/sct",
         "version" : "http://snomed.info/sct/11000274103/version/20261115",
-        "code" : "104220003",
-        "display" : "Rhodamine-auramine fluorochrome stain method"
+        "code" : "406800009",
+        "display" : "Auramine stain method"
       }]
     }
   }],

@@ -462,7 +462,7 @@ These may be considered in future release-workflow work.</p>
 <h3 id="crmi-metadata-declared-by-this-guide">CRMI metadata declared by this guide</h3>
 
 <p>The following CRMI-related metadata is set in
-<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/sushi-config.yaml"><code class="language-plaintext highlighter-rouge">sushi-config.yaml</code></a>
+<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/sushi-config.yaml"><code class="language-plaintext highlighter-rouge">sushi-config.yaml</code></a>
 and ends up in the generated <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> resource.</p>
 
 <table>
@@ -482,61 +482,61 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
       <td>Enforces the minimum ImplementationGuide metadata set and adds the post-publication metadata needed for distribution, repository inclusion, consumption and implementation.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-knowledgeCapability.html">CQF Knowledge Capability</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-cqf-knowledgeCapability.html">CQF Knowledge Capability</a></td>
       <td>Artifact lifecycle; artifact conventions</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">shareable</code>, <code class="language-plaintext highlighter-rouge">publishable</code>)</td>
       <td>Declares the knowledge capability of the artifact on resources that have no native <code class="language-plaintext highlighter-rouge">knowledgeCapability</code> element.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-purpose.html">Artifact Purpose</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-purpose.html">Artifact Purpose</a></td>
       <td>Publishing; distribution</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code></td>
       <td>States why the artifact is needed and why it was designed as it is.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-usage.html">Artifact Usage</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-usage.html">Artifact Usage</a></td>
       <td>Publishing; implementation</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code></td>
       <td>States how the artifact is to be used within the MII core dataset specification.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-topic.html">Artifact Topic</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-topic.html">Artifact Topic</a></td>
       <td>Publishing; distribution</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code>, coded with the NCI Thesaurus</td>
       <td>Adds high-level content topics for filtering, searching and grouping.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionAlgorithm.html">Artifact Version Algorithm</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-versionAlgorithm.html">Artifact Version Algorithm</a></td>
       <td>Artifact conventions; versioning</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">semver</code>)</td>
       <td>Declares how versions are compared to determine which is more current.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionPolicy.html">Artifact Version Policy</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-versionPolicy.html">Artifact Version Policy</a></td>
       <td>Artifact lifecycle; versioning</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">package</code>)</td>
       <td>Declares that artifact versions are managed with the package version — a release can bump an artifact's version even when its content did not change.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-package-source.html">Package Source</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-package-source.html">Package Source</a></td>
       <td>Version manifest; packaging; distribution</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (packageId, version, uri)</td>
       <td>Declares the package in which an artifact is defined, so evaluation environments resolve namespaces and dependencies in the intended scope.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-approvalDate.html">Resource Approval Date</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-resource-approvalDate.html">Resource Approval Date</a></td>
       <td>Artifact lifecycle; publishing; governance</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> — the release date</td>
       <td>Records the date on which the publisher officially approved the content for use.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-effectivePeriod.html">Resource Effective Period</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-resource-effectivePeriod.html">Resource Effective Period</a></td>
       <td>Artifact lifecycle; publishing; implementation</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (start <code class="language-plaintext highlighter-rouge">2027</code>)</td>
       <td>Records the period during which the content is planned to be, or has been, effective.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-author.html">Artifact Author</a><br /><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-editor.html">Artifact Editor</a><br /><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-reviewer.html">Artifact Reviewer</a><br /><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-endorser.html">Artifact Endorser</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-author.html">Artifact Author</a><br /><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-editor.html">Artifact Editor</a><br /><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-reviewer.html">Artifact Reviewer</a><br /><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-endorser.html">Artifact Endorser</a></td>
       <td>Publishing; governance; provenance</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code></td>
       <td>Records the author, the editor responsible for internal coherence, the reviewers, and the bodies that officially endorse the release. For a KDS module the editor, reviewers and endorsers are the governance bodies of the core-dataset process.</td>
@@ -545,7 +545,7 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
 </table>
 
 <p>Not enabled, but prepared as a commented block in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>:
-<a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>,
+<a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>,
 a literature citation for the module.</p>
 
 <p>The CRMI <strong>profiles</strong> are claimed by the ImplementationGuide alone
@@ -553,8 +553,8 @@ a literature citation for the module.</p>
 <code class="language-plaintext highlighter-rouge">crmi-implementationguide</code>). The module's profiles do not claim them; they
 carry the CRMI <strong>extensions</strong> instead, inherited from their parent profiles in the
 laboratory and base modules, with the topics set through
-<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a>. Value sets, code systems, extensions and
-logical models carry none.</p>
+<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a>. Value sets, code systems, extensions and
+logical models carry none of them, only the licence.</p>
 
 <table>
   <thead>
@@ -569,8 +569,8 @@ logical models carry none.</p>
       <td>every profile</td>
     </tr>
     <tr>
-      <td><code class="language-plaintext highlighter-rouge">mii-ex-meta-license-codeable</code></td>
-      <td>the profiles derived from the laboratory module</td>
+      <td><code class="language-plaintext highlighter-rouge">mii-ex-meta-license-codeable</code> (CC-BY-4.0)</td>
+      <td>every artefact: inherited by the profiles derived from the laboratory module, set directly on the specimen profile, the value sets, code systems, extensions, logical models, the CapabilityStatement and the search parameters, as in the laboratory module</td>
     </tr>
   </tbody>
 </table>
@@ -654,7 +654,7 @@ versions: SNOMED CT (the German Edition of 2026-11-15, bound to the <code class=
 CalVer line), LOINC 2.83 — also as <code class="language-plaintext highlighter-rouge">force-system-version</code> —,
 <code class="language-plaintext highlighter-rouge">v3-ObservationInterpretation</code> 4.0.0 and <code class="language-plaintext highlighter-rouge">artifact-version-policy-codes</code> 3.0.0.
 The reasoning, and which terminology servers hold these versions, is in
-<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/resources/README.md"><code class="language-plaintext highlighter-rouge">input/resources/README.md</code></a>.</p>
+<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/input/resources/README.md"><code class="language-plaintext highlighter-rouge">input/resources/README.md</code></a>.</p>
 
 <h3 id="relationship-to-fair">Relationship to FAIR</h3>
 
@@ -701,7 +701,7 @@ asserted to be a persistently identified FAIR dataset.</p>
       <td>F1</td>
       <td>RDA-F1-01D</td>
       <td>Data is identified by a persistent identifier</td>
-      <td>For the examples: <code class="language-plaintext highlighter-rouge">Resource.id</code>, <code class="language-plaintext highlighter-rouge">Bundle.identifier</code>, resource <code class="language-plaintext highlighter-rouge">identifier</code> elements and <code class="language-plaintext highlighter-rouge">Bundle.entry.fullUrl</code> demonstrate the pattern; they are not asserted as persistent data PIDs. Production data must be given persistent business identifiers by the implementing systems.</td>
+      <td>For the examples: <code class="language-plaintext highlighter-rouge">Resource.id</code> and resource <code class="language-plaintext highlighter-rouge">identifier</code> elements demonstrate the pattern; they are not asserted as persistent data PIDs. Production data must be given persistent business identifiers by the implementing systems.</td>
     </tr>
     <tr>
       <td>F1</td>
@@ -791,7 +791,7 @@ asserted to be a persistently identified FAIR dataset.</p>
       <td>R1.1</td>
       <td>RDA-R1.1-01M</td>
       <td>Metadata includes licence information</td>
-      <td>The guide-level <code class="language-plaintext highlighter-rouge">license: CC-BY-4.0</code>, the copyright notice and the package metadata. Reuse conditions for production clinical data must come from the data providers.</td>
+      <td>The guide-level <code class="language-plaintext highlighter-rouge">license: CC-BY-4.0</code>, <code class="language-plaintext highlighter-rouge">mii-ex-meta-license-codeable</code> on every artefact, the copyright notice and the package metadata. Reuse conditions for production clinical data must come from the data providers.</td>
     </tr>
     <tr>
       <td>R1.3</td>
@@ -866,7 +866,7 @@ metadata.</p>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 11:55:00 +0000">
+  <span title="2026-12-18 13:13:00 +0000">
     2026-12-18
   </span>
 

@@ -48,9 +48,11 @@ Die Norm wird aus dem moduleigenen CodeSystem kodiert: `EUCAST`, `CLSI`, `Andere
 
 Eine aus einem Resistenzmechanismus abgeleitete Empfindlichkeit — ein Gen, eine Mutation oder ein Protein wurde gefunden, also ist Resistenz zu erwarten — ist **nicht** dieses Profil. Sie hat keinen Messwert und gehört zur **Voraussichtlichen Empfindlichkeit**, deren Ergebnis die erwartete Kategorie selbst ist. Die Ableitung ist bewusst technologieoffen: ein per Lateral Flow nachgewiesenes PBP2a-Protein trägt sie ebenso wie ein per PCR gefundenes `mecA`-Gen. Siehe [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.md).
 
+Ihr Ergebnis ist `S`, `I` oder `R` aus v3. `S` und `R` sind dieselben Codes wie bei der gemessenen Empfindlichkeit, damit eine Abfrage auf `R` beides findet. `I` steht für die mittlere Stufe dreistufiger Algorithmen für antivirale Genotypen wie ANRS oder Rega; es ist nicht das EUCAST-`I`. `1306583007` wird nicht angeboten, weil das EUCAST-`I` über klinische Grenzwerte eines Messwerts definiert ist und eine Vorhersage keinen hat.
+
 Dieselbe Grenze gilt für den zielgerichteten Nachweis eines resistenten Erregers: ein MRSA- oder VRE-Nachweis sagt, welcher Erreger gefunden wurde, nicht wie empfindlich er ist, und gehört zu den Bestimmungs- oder Kulturprofilen.
 
 ### Weitere Bewertungen in diesem Modul
 
-`interpretation` ist nicht auf die Empfindlichkeit beschränkt. Die Keimzahl trägt eine semiquantitative Einordnung des Messwerts, die Aviditätsbestimmung trägt niedrig, grenzwertig oder hoch — `L` und `H` aus der Liste, die der Parent bindet, und für die Mitte derselbe SNOMED-Code, den dieser Leitfaden auch sonst für einen grenzwertigen Befund verwendet. Das Muster ist jedes Mal dasselbe: der Wert bleibt gemessen, die Bewertung bleibt getrennt.
+`interpretation` ist nicht auf die Empfindlichkeit beschränkt. Die Keimzahl trägt eine Bewertung des Messwerts: einen semiquantitativen Wert oder, wo ein Schwellenwert entscheidet wie bei der Katheterspitze (ab 15 KBE je Segment), `A`. Die Aviditätsbestimmung trägt niedrig, grenzwertig oder hoch — `L` und `H` aus der Liste, die der Parent bindet, und für die Mitte derselbe SNOMED-Code, den dieser Leitfaden auch sonst für einen grenzwertigen Befund verwendet. Das Muster ist jedes Mal dasselbe: der Wert bleibt gemessen, die Bewertung bleibt getrennt.
 

@@ -18,7 +18,7 @@ The stain is carried in `extension[faerbung]`, not in `Specimen.processing` as i
 
 The most common Gram finding needs two statements at once — **few** Gram-positive cocci — and `value[x]` can carry only one of them. The morphology is the value and the amount is a component, `component[menge]`. The same component, with the same code and the same answers, carries the amount in [Specific microscopy](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.md).
 
-Its code is `103392008 |Semi-quantitative value|`, the concept the HL7 EU Lab Semantic Workgroup proposes for this component. A LOINC code has been requested for the same purpose and will take its place once it exists. Besides the semi-quantitative value the component takes a count per high power field, as a `Quantity` or as a `Range`.
+Its code is `103392008 |Semi-quantitative value|`, the concept the HL7 EU Lab Semantic Workgroup proposes for this component. A LOINC code has been requested for the same purpose and will take its place once it exists. Besides the semi-quantitative value the component takes a count per field of view (`/[HPF]` or `/[LPF]`), as a `Quantity` or as a `Range`.
 
 ### Examples
 

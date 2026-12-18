@@ -28,7 +28,7 @@ Die Menge steht in `component[menge]` und nicht in `value[x]`: Der Untersuchungs
 
 Die Komponente nimmt drei Antwortformate, weil ein Labor dasselbe Analyt in zwei davon berichtet: den semiquantitativen Wert, eine Zählung je Gesichtsfeld als `Quantity` und eine solche Zählung als Intervall in einer `Range`. Code und Antwortliste teilt sie mit der [Allgemeinen Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.md).
 
-Die semiquantitativen Werte stammen aus dem realen Ergebniskatalog eines deutschen Labors und liegen auf zwei SNOMED-Achsen: `441614007` / `441517005` / `441521003` sind Präsenzbefunde unter `52101004 |Present|`, während `Few`, `Moderate number`, `Numerous` und `Scanty` Grad- und Zahl-Deskriptoren sind. Welche der beiden Familien zu bevorzugen ist, ist mit der europäischen Arbeitsgruppe noch offen.
+Die semiquantitativen Werte stammen aus dem realen Ergebniskatalog eines deutschen Labors und liegen auf zwei SNOMED-Achsen: `441614007` / `441517005` / `441521003` sind Präsenzbefunde unter `52101004 |Present|`, während `Few`, `Moderate number`, `Numerous` und `Scanty` Grad- und Zahl-Deskriptoren sind. Welche der beiden Familien zu bevorzugen ist, ist mit der HL7 EU Lab Semantic Workgroup noch offen.
 
 ### Beispiele
 

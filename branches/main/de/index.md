@@ -72,6 +72,8 @@ Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden 
 
 Fragen zu dieser Publikation können im HL7-FHIR-Zulip [chat.fhir.org](https://chat.fhir.org) im Stream `german/mi-initiative` oder im MII-Zulip [mii.zulipchat.com](https://mii.zulipchat.com/) im Stream `MII-Kerndatensatz` gestellt werden. Anmerkungen und Kritik werden als **Issues** auf [GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/issues) entgegengenommen.
 
+Ansprechpartnerinnen:
+
 * Eugenia Rinaldi, Charité
 * Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.
 

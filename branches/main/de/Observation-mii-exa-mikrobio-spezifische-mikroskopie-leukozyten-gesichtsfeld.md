@@ -139,13 +139,13 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
         "value" : 10,
         "unit" : "je Gesichtsfeld",
         "system" : "http://unitsofmeasure.org",
-        "code" : "/[HPF]"
+        "code" : "/[LPF]"
       },
       "high" : {
         "value" : 25,
         "unit" : "je Gesichtsfeld",
         "system" : "http://unitsofmeasure.org",
-        "code" : "/[HPF]"
+        "code" : "/[LPF]"
       }
     }
   }]

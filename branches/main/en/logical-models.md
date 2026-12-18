@@ -4,7 +4,7 @@
 
 The logical data models of the **Microbiology** module describe the domain dataset independently of its concrete FHIR representation.
 
-The official, approved version of the information model for the Microbiology module can be found on [ART-DECOR](https://art-decor.org/art-decor/decor-datasets--mide-). To unify the representation, the information model was additionally expressed as FHIR Logical Models.
+The information model is expressed as FHIR Logical Models.
 
 The information model is split across three logical models:
 
@@ -14,7 +14,7 @@ The information model is split across three logical models:
 | [Investigation](#investigation) | Abstract base carrying the statements that apply to every microbiological investigation. |
 | [Investigation types](#investigation-types) | The domain variants, grouped by culture, determination, further properties and quantitative tests. |
 
-Note that the logical models aim solely at representing the data elements and their descriptions. The data types and cardinalities used are not to be regarded as binding; that is settled conclusively by the FHIR profiles. For every element within the logical models there is a 1:1 mapping onto an element of a concrete FHIR resource.
+Note that the logical models aim solely at representing the data elements and their descriptions. The data types and cardinalities used are not to be regarded as binding; that is settled conclusively by the FHIR profiles. Each element of the logical models corresponds to an element of the FHIR profiles.
 
 ### Report
 

@@ -634,6 +634,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Additiv</td>
     </tr>
     <tr>
+      <td><code class="language-plaintext highlighter-rouge">mii-vs-mikrobio-faerbung-snomed</code></td>
+      <td>inhaltlich aktualisiert</td>
+      <td><code class="language-plaintext highlighter-rouge">&lt; 37926009 Microbial stain method</code>, wie die HL7 EU Lab Semantic Workgroup</td>
+      <td>zusätzlich die mikrobiologischen Färbungen, die SNOMED CT nur unter <code class="language-plaintext highlighter-rouge">127790008 Staining method</code> führt: die Gruppen Pilzfärbung (mit dem KOH-Präparat), Auramin und Geißelfärbung über <code class="language-plaintext highlighter-rouge">is-a</code> sowie einzelne Codes, darunter Ziehl-Neelsen, Auramin O, Calcofluor-Weiß und Methylenblau</td>
+      <td>Ziehl-Neelsen- und Auraminfärbung werden als solche codiert und nicht mehr nur als <code class="language-plaintext highlighter-rouge">67122001 Acid fast stain method</code></td>
+      <td>Additiv</td>
+    </tr>
+    <tr>
       <td><code class="language-plaintext highlighter-rouge">mii-vs-mikrobio-spezifische-bestimmung-tests-loinc</code></td>
       <td>inhaltlich aktualisiert</td>
       <td>Filter je Methodentyp</td>
@@ -743,8 +751,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">mii-cps-mikrobio-metadata</code></td>
       <td>inhaltlich aktualisiert</td>
       <td>Verbindlichkeit nur an den Ressourcen; unversionierte Profile; <code class="language-plaintext highlighter-rouge">implementationGuide</code> zeigte auf <code class="language-plaintext highlighter-rouge">…/ImplementationGuide\|2027.0.0-alpha.5</code> und löste nicht auf; eigene Suchparameter <code class="language-plaintext highlighter-rouge">interpretation</code> und <code class="language-plaintext highlighter-rouge">titer</code>; DiagnosticReport <code class="language-plaintext highlighter-rouge">conclusion</code></td>
-      <td>jede Ressource, jedes Profil, jede Interaktion und jeder Suchparameter trägt eine Verbindlichkeit: SHALL für die Hauptwege mikrobiologischer Abfragen (Patient, Zeitraum, Code, Erreger und Ergebnis, Probe, Methode, Bewertung), SHOULD für die Navigation zwischen Ressourcen und für modulspezifische Parameter; Profile versioniert (<code class="language-plaintext highlighter-rouge">\|2027.0.0</code>); kein <code class="language-plaintext highlighter-rouge">implementationGuide</code>; <code class="language-plaintext highlighter-rouge">interpretation</code> und <code class="language-plaintext highlighter-rouge">value-ratio-denominator</code> aus Meta; <code class="language-plaintext highlighter-rouge">has-member</code> und <code class="language-plaintext highlighter-rouge">norm-kategorie</code> ergänzt; DiagnosticReport <code class="language-plaintext highlighter-rouge">conclusion</code> entfernt, weil der R4-Parameter <code class="language-plaintext highlighter-rouge">conclusionCode</code> durchsucht, das das Befundprofil nicht verwendet</td>
-      <td>Server sehen, welche Fähigkeiten verpflichtend sind; Profil- und Ressourcensatz unverändert</td>
+      <td>jede Ressource, jedes Profil, jede Interaktion und jeder Suchparameter trägt eine Verbindlichkeit: SHALL für die Hauptwege mikrobiologischer Abfragen (Patient, Zeitraum, Code, Erreger und Ergebnis, Probe, Methode, Bewertung), SHOULD für die Navigation zwischen Ressourcen und für modulspezifische Parameter; Profile versioniert (<code class="language-plaintext highlighter-rouge">\|2027.0.0</code>); kein <code class="language-plaintext highlighter-rouge">implementationGuide</code>; <code class="language-plaintext highlighter-rouge">interpretation</code> und <code class="language-plaintext highlighter-rouge">value-ratio-denominator</code> aus Meta; <code class="language-plaintext highlighter-rouge">has-member</code> und <code class="language-plaintext highlighter-rouge">norm-kategorie</code> ergänzt; DiagnosticReport <code class="language-plaintext highlighter-rouge">conclusion</code> entfernt, weil der R4-Parameter <code class="language-plaintext highlighter-rouge">conclusionCode</code> durchsucht, das das Befundprofil nicht verwendet; <code class="language-plaintext highlighter-rouge">Specimen</code> mit <code class="language-plaintext highlighter-rouge">mii-pr-mikrobio-probe</code> ergänzt (<code class="language-plaintext highlighter-rouge">read</code>, Suche über <code class="language-plaintext highlighter-rouge">_id</code>, <code class="language-plaintext highlighter-rouge">_lastUpdated</code>, <code class="language-plaintext highlighter-rouge">_profile</code>, <code class="language-plaintext highlighter-rouge">patient</code>, <code class="language-plaintext highlighter-rouge">type</code>)</td>
+      <td>Server sehen, welche Fähigkeiten verpflichtend sind; zusätzlich unterstützen sie die Probe, auf die jedes Ergebnis verweist</td>
       <td>Titer mit <code class="language-plaintext highlighter-rouge">value-ratio-denominator</code> statt <code class="language-plaintext highlighter-rouge">titer</code> suchen; <code class="language-plaintext highlighter-rouge">interpretation</code> behält seinen Code</td>
     </tr>
   </tbody>
@@ -771,6 +779,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>ersetzt durch <code class="language-plaintext highlighter-rouge">mii-sp-meta-observation-value-ratio-denominator</code> aus Meta, gleiche Expression, wie im Labormodul</td>
       <td>Ein Server, der dieses und das Labormodul umsetzt, hat nicht mehr zwei Codes für eine Suche. Daten sind nicht betroffen</td>
       <td><code class="language-plaintext highlighter-rouge">?value-ratio-denominator=gt160</code> statt <code class="language-plaintext highlighter-rouge">?titer=gt160</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mii-sp-mikrobio-interpretation</code> (<code class="language-plaintext highlighter-rouge">norm-kategorie</code>)</td>
+      <td>inhaltlich aktualisiert</td>
+      <td>Expression nur auf <code class="language-plaintext highlighter-rouge">Observation.interpretation</code></td>
+      <td>zusätzlich auf <code class="language-plaintext highlighter-rouge">Observation.value.ofType(CodeableConcept)</code>, wo die Norm steht, wenn nur die Kategorie berichtet wird</td>
+      <td>Ergebnisse mit Kategorie und ohne Messwert werden gefunden</td>
+      <td>-</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">Observation-interpretation</code></td>
@@ -845,6 +861,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>keine</td>
       <td>-</td>
     </tr>
+    <tr>
+      <td>alle Artefakte des Moduls</td>
+      <td>inhaltlich aktualisiert</td>
+      <td>eine Lizenz nur an den vom Labormodul abgeleiteten Profilen, geerbt</td>
+      <td><code class="language-plaintext highlighter-rouge">mii-ex-meta-license-codeable</code> <code class="language-plaintext highlighter-rouge">CC-BY-4.0</code> an jedem Artefakt, wie im Labormodul</td>
+      <td>keine</td>
+      <td>-</td>
+    </tr>
   </tbody>
 </table>
 
@@ -858,6 +882,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Neue Beispielkette für eine Urinkultur: <a href="Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html">mii-exa-mikrobio-workflow-urin-01-kultur</a> (Wachstum) → <a href="Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html">mii-exa-mikrobio-workflow-urin-02-identifikation</a> (<em>E. coli</em> per MALDI-TOF, Keimzahl über <code class="language-plaintext highlighter-rouge">hasMember</code>) → <a href="Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html">mii-exa-mikrobio-workflow-urin-03-keimzahl</a> → vier Empfindlichkeiten (<a href="Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html">Piperacillin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html">Cefotaxim</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html">Ciprofloxacin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html">Meropenem</a>) → <a href="Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html">mii-exa-mikrobio-workflow-urin-05-mrgn-klasse</a> (3MRGN), mit den Proben <a href="Specimen-mii-exa-mikrobio-probe-urin.html">mii-exa-mikrobio-probe-urin</a> und <a href="Specimen-mii-exa-mikrobio-probe-urin-isolat.html">mii-exa-mikrobio-probe-urin-isolat</a>.</li>
   <li>Neu: <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora</a> (nur Normalflora gewachsen), <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger</a> (<em>S. epidermidis</em> im Wundabstrich, als Normalflora bewertet, mit der Probe <a href="Specimen-mii-exa-mikrobio-probe-wundabstrich.html">mii-exa-mikrobio-probe-wundabstrich</a>) und <a href="Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.html">mii-exa-mikrobio-keimzahl-semiquantitativ</a> (++, nicht gezählt). <a href="Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html">mii-exa-mikrobio-allgemeine-kultur-methodenneutral</a> trägt die Bebrütung (48 h bei 35–37 °C).</li>
   <li><a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung.html">mii-exa-mikrobio-allgemeine-bestimmung</a> identifiziert <em>P. aeruginosa</em> per MALDI-TOF statt per Mikroskopie. Die VRE-Kette ist jetzt als kultureller Weg beschrieben: <code class="language-plaintext highlighter-rouge">Detected</code> steht erst nach Identifizierung und Testung fest, die Identifizierung ist dort deshalb nicht optional.</li>
+  <li><a href="Observation-mii-exa-mikrobio-resistenzkategorie-vre-negativ.html">mii-exa-mikrobio-resistenzkategorie-vre-negativ</a> und <a href="Observation-mii-exa-mikrobio-mrgn-klasse-negativ.html">mii-exa-mikrobio-mrgn-klasse-negativ</a> leiten sich aus eigenen Beispielen ab: ein <em>E. faecalis</em>, sensibel gegen Vancomycin, und ein <em>E. coli</em>, sensibel in allen vier MRGN-Gruppen. Vorher zeigten beide auf ein Cefcapen-Ergebnis, der VRE-Status zusätzlich auf die Identifizierung der VRE-Kette. <a href="Observation-mii-exa-mikrobio-resistenzmechanismen-determinanten.html">mii-exa-mikrobio-resistenzmechanismen-determinanten</a> weist <code class="language-plaintext highlighter-rouge">mecA</code> mit <code class="language-plaintext highlighter-rouge">48813-0</code> nach statt mit dem nominalen <code class="language-plaintext highlighter-rouge">92249-2</code>; <a href="Observation-mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ.html">mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ</a> nennt als Färbung <code class="language-plaintext highlighter-rouge">406800009 Auramine stain method</code>, passend zum Untersuchungscode. <a href="Observation-mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld.html">mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld</a> zählt je Gesichtsfeld bei kleiner Vergrößerung (<code class="language-plaintext highlighter-rouge">/[LPF]</code>) statt <code class="language-plaintext highlighter-rouge">/[HPF]</code>: Seine Stufen 10–25 und &gt;25 sind die des Bartlett-Scores.</li>
   <li>Jedes Beispiel trägt <code class="language-plaintext highlighter-rouge">meta.security</code> <code class="language-plaintext highlighter-rouge">HTEST</code> und, wo es einem Modulprofil entspricht, die versionierte Canonical in <code class="language-plaintext highlighter-rouge">meta.profile</code>.</li>
   <li>Die Ballotfragen sind von der Startseite und den Seiten, auf denen sie standen, entfernt.</li>
   <li><em>Profilauswahl und Abgrenzung</em>: die diagnostische Kette je Nachweisweg (direkter Nachweis oder Kultur), die Kette in der allgemeinen Kultur, die Zuordnung von Ergebnissen zu ihrem Erreger, Normalflora, die Zuordnung mikroskopischer Befunde einschließlich negativer, und die Mikroskopie als Ausnahme von den verfahrensneutralen Profilen — ein gezielter mikroskopischer Nachweis ist spezifische Mikroskopie, auch wenn der Code einen Erreger nennt, Immunfluoreszenz ist spezifische Bestimmung. Negative Ergebnisse, <code class="language-plaintext highlighter-rouge">keine-mrgn-klasse</code> und der Status <code class="language-plaintext highlighter-rouge">Negative</code> werden bevorzugt angegeben, sind aber keine Pflicht.</li>
@@ -865,7 +890,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><em>Anleitung für Forschende</em>: Ein kulturell nachgewiesener VRE kann sowohl als spezifische Bestimmung als auch als Resistenzkategorie-Status erscheinen; je Patient und Probe einmal zählen.</li>
   <li>Die Seite <em>Interpretation</em> beschreibt nicht mehr zwei Invarianten, die das Empfindlichkeitsprofil nicht hat: Steht die Kategorie in <code class="language-plaintext highlighter-rouge">value[x]</code>, hängt die Norm am Wert, und ein Konsument liest die Kategorie aus <code class="language-plaintext highlighter-rouge">value[x]</code>, sonst aus <code class="language-plaintext highlighter-rouge">interpretation</code>.</li>
   <li>Die Interpretation der Empfindlichkeit beginnt mit den EUCAST-Kategorien und führt die CLSI-Codes getrennt auf; der Bezug eines Nachweises zu seinem Ct-Wert ist optional.</li>
-  <li>Die Seite <em>Logische Modelle</em> verlinkt die Strukturbäume, statt sie einzubetten. Die Seite <em>Extensions</em> beschreibt die drei Extensions und verlinkt <code class="language-plaintext highlighter-rouge">triggeredBy</code> im xver-IG. Der deutsche IG-Titel wird wieder angewendet.</li>
+  <li><em>Interpretation</em>: was <code class="language-plaintext highlighter-rouge">I</code> bei der voraussichtlichen Empfindlichkeit bedeutet, und <code class="language-plaintext highlighter-rouge">A</code> als Bewertung einer Keimzahl gegen einen Schwellenwert.</li>
+  <li>Die Seite <em>Logische Modelle</em> verlinkt die Strukturbäume, statt sie einzubetten, und verweist nicht mehr auf ART-DECOR. Die Seite <em>Extensions</em> beschreibt die drei Extensions und verlinkt <code class="language-plaintext highlighter-rouge">triggeredBy</code> im xver-IG. Der deutsche IG-Titel wird wieder angewendet.</li>
 </ul>
 
 <h3 id="202700-ballot2">2027.0.0-ballot2</h3>
@@ -2624,7 +2650,7 @@ Die <code class="language-plaintext highlighter-rouge">category</code>-Abbildung
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 11:55:00 +0000">
+  <span title="2026-12-18 13:13:00 +0000">
     2026-12-18
   </span>
 

@@ -713,7 +713,7 @@
         <reference value="StructureDefinition/mii-ex-mikrobio-faerbung"/>
       </reference>
       <name value="MII EX Mikrobio Färbung"/>
-      <description value="Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination."/>
+      <description value="Staining technique used for the microscopic examination: the SNOMED CT microbial stain methods below 37926009, as used by the HL7 EU Lab Semantic Workgroup, plus microbiological stains that SNOMED CT places only below 127790008 |Staining method|, such as Ziehl-Neelsen and auramine."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -952,6 +952,61 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/mii-exa-mikrobio-mrgn-negativ-cefotaxim"/>
+      </reference>
+      <name value="MII EXA Mikrobio MRGN negativ Cefotaxim"/>
+      <description value="Cefotaxim-Empfindlichkeit des Escherichia coli, MHK 0,25 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mikrobio-mrgn-negativ-ciprofloxacin"/>
+      </reference>
+      <name value="MII EXA Mikrobio MRGN negativ Ciprofloxacin"/>
+      <description value="Ciprofloxacin-Empfindlichkeit des Escherichia coli, MHK 0,06 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mikrobio-mrgn-negativ-identifikation"/>
+      </reference>
+      <name value="MII EXA Mikrobio MRGN negativ Identifikation"/>
+      <description value="Identifizierung eines Escherichia coli per MALDI-TOF; Grundlage der Einstufung ohne MRGN-Klasse."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mikrobio-mrgn-negativ-meropenem"/>
+      </reference>
+      <name value="MII EXA Mikrobio MRGN negativ Meropenem"/>
+      <description value="Meropenem-Empfindlichkeit des Escherichia coli, MHK ≤ 0,125 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mikrobio-mrgn-negativ-piperacillin"/>
+      </reference>
+      <name value="MII EXA Mikrobio MRGN negativ Piperacillin"/>
+      <description value="Piperacillin-Empfindlichkeit des Escherichia coli, MHK 4 mg/L, S nach EUCAST; Grundlage der Einstufung ohne MRGN-Klasse."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/mii-exa-mikrobio-nugent-score"/>
       </reference>
       <name value="MII EXA Mikrobio Nugent Score"/>
@@ -1054,7 +1109,7 @@
         <reference value="Observation/mii-exa-mikrobio-resistenzmechanismen-determinanten"/>
       </reference>
       <name value="MII EXA Mikrobio Resistenzmechanismen Determinanten"/>
-      <description value="Molekularer Nachweis einer Resistenzdeterminante mittels PCR."/>
+      <description value="Molekularer Nachweis des Resistenzgens mecA mittels PCR."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten"/>
     </resource>
     <resource>
@@ -1142,7 +1197,7 @@
         <reference value="Observation/mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld"/>
       </reference>
       <name value="MII EXA Mikrobio Spezifische Mikroskopie Leukozyten je Gesichtsfeld"/>
-      <description value="Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählung je Gesichtsfeld — 10 bis 25 — statt als semiquantitativer Wert."/>
+      <description value="Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählung je Gesichtsfeld bei kleiner Vergrößerung — 10 bis 25 — statt als semiquantitativer Wert."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie"/>
     </resource>
     <resource>
@@ -1177,6 +1232,28 @@
       <name value="MII EXA Mikrobio Voraussichtliche Empfindlichkeit"/>
       <description value="Aus dem Genotyp abgeleitete erwartete Empfindlichkeit gegenüber Rifampicin."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mikrobio-vre-negativ-identifikation"/>
+      </reference>
+      <name value="MII EXA Mikrobio VRE negativ Identifikation"/>
+      <description value="Identifizierung eines Enterococcus faecalis per MALDI-TOF; Grundlage des VRE-Status Negative."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mikrobio-vre-negativ-vancomycin"/>
+      </reference>
+      <name value="MII EXA Mikrobio VRE negativ Vancomycin"/>
+      <description value="Vancomycin-Empfindlichkeit des Enterococcus faecalis, MHK 1 mg/L, S nach EUCAST; Grundlage des VRE-Status Negative."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1582,7 +1659,7 @@
         <reference value="ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed"/>
       </reference>
       <name value="MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]"/>
-      <description value="Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF."/>
+      <description value="Methoden-ValueSet für die allgemeine Bestimmung: Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa MALDI-TOF, Mikroskopie oder Sequenzierung."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1802,7 +1879,7 @@
         <reference value="ValueSet/mii-vs-mikrobio-faerbung-snomed"/>
       </reference>
       <name value="MII VS Mikrobio Färbung [SNOMED]"/>
-      <description value="Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung oder Kinyounfärbung."/>
+      <description value="Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung, Ziehl-Neelsen- oder Auraminfärbung: die mikrobiologischen Färbungen unter 37926009 und weitere, die SNOMED CT nur unter 127790008 |Staining method| führt."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2110,7 +2187,7 @@
         <reference value="SearchParameter/mii-sp-mikrobio-interpretation"/>
       </reference>
       <name value="mii-sp-mikrobio-interpretation"/>
-      <description value="Suchparameter für die Normkategorie der Empfindlichkeitsextension"/>
+      <description value="Norm (EUCAST, CLSI, andere), auf der die Empfindlichkeitskategorie beruht; an interpretation oder, wenn die Kategorie ohne Messwert in value steht, an valueCodeableConcept."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

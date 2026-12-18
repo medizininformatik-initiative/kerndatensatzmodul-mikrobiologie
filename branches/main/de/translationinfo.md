@@ -18,5 +18,5 @@ Dieser Leitfaden ist **englischsprachig** (Standardsprache); **Deutsch** ist die
 
 Die letzte Zeile ist die, die man kennen muss. Die MII-Namenskonventionen verlangen Deutsch in `description`, `name` und `title` einer Konformitätsressource, weshalb der Leitfaden sie in **beiden** Darstellungen auf Deutsch führt: Profile, ValueSets, CodeSystems, Suchparameter und das CapabilityStatement. Abweichend sind die Extensions englisch beschrieben, und die Logical Models kennzeichnen ihre deutsche Beschreibung mit `[DE]`.
 
-Englische Beschreibungen über den `.po`-Weg nachzureichen, geht nur teilweise: Übersetzungseinheiten greifen für `StructureDefinition`- und `CodeSystem`-Beschreibungen, werden für `ValueSet`-Texte aber **stillschweigend ignoriert**. Die ValueSets liessen sich so also nicht übersetzen, selbst wenn die Texte vorlägen.
+Englische Beschreibungen über den `.po`-Weg nachzureichen, geht nur teilweise: Übersetzungseinheiten greifen für `StructureDefinition`- und `CodeSystem`-Beschreibungen, werden für `ValueSet`-Texte aber **stillschweigend ignoriert**. Die ValueSets ließen sich so also nicht übersetzen, selbst wenn die Texte vorlägen.
 

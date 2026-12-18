@@ -468,14 +468,22 @@ protein detected by lateral flow supports it exactly as a <code class="language-
 PCR does. See
 <a href="profilauswahl-und-abgrenzung.html">Profile Selection and Delimitation</a>.</p>
 
+<p>Its result is <code class="language-plaintext highlighter-rouge">S</code>, <code class="language-plaintext highlighter-rouge">I</code> or <code class="language-plaintext highlighter-rouge">R</code> from v3. <code class="language-plaintext highlighter-rouge">S</code> and <code class="language-plaintext highlighter-rouge">R</code> are the same codes as for a
+measured susceptibility, so that a query for <code class="language-plaintext highlighter-rouge">R</code> finds both. <code class="language-plaintext highlighter-rouge">I</code> stands for the
+middle level of three-level algorithms for antiviral genotypes such as ANRS or
+Rega; it is not the EUCAST <code class="language-plaintext highlighter-rouge">I</code>. <code class="language-plaintext highlighter-rouge">1306583007</code> is not offered, because the EUCAST
+<code class="language-plaintext highlighter-rouge">I</code> is defined by clinical breakpoints for a measured value, which a prediction
+does not have.</p>
+
 <p>The same boundary applies to the targeted detection of a resistant organism: an
 MRSA or VRE detection states which organism was found, not how susceptible it is,
 and belongs to the determination or culture profiles.</p>
 
 <h3 id="other-assessments-in-this-module">Other assessments in this module</h3>
 
-<p><code class="language-plaintext highlighter-rouge">interpretation</code> is not limited to susceptibility. Colony counts carry a
-semiquantitative assessment of the measured value, and the avidity test carries
+<p><code class="language-plaintext highlighter-rouge">interpretation</code> is not limited to susceptibility. Colony counts carry an
+assessment of the measured value: a semi-quantitative value or, where a threshold
+decides as for a catheter tip (15 CFU per segment or more), <code class="language-plaintext highlighter-rouge">A</code>. The avidity test carries
 low, equivocal or high — <code class="language-plaintext highlighter-rouge">L</code> and <code class="language-plaintext highlighter-rouge">H</code> from the value set the parent binds, and for
 the middle the same SNOMED code this guide uses for a borderline finding
 elsewhere. The pattern is
@@ -509,7 +517,7 @@ the same in each case: the value stays measured, the assessment stays separate.<
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 11:55:00 +0000">
+  <span title="2026-12-18 13:13:00 +0000">
     2026-12-18
   </span>
 

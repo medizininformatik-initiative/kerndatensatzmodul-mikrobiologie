@@ -26,9 +26,9 @@ The codes of this profile usually name the stain themselves, and it is given in 
 
 The amount goes into `component[menge]`, not into `value[x]`: the test code asks whether the object is there — `72357-7` and `87243-2` are `PrThr` codes, "presence or threshold" — and the semi-quantitative value qualifies that answer rather than replacing it. It is not an `Observation.interpretation` either, which carries a clinical assessment and not a quantity.
 
-The component takes three answer forms, because a laboratory reports the same analyte in two of them: the semi-quantitative value, a count per high power field as `Quantity`, and such a count as an interval in a `Range`. Its code and its value set are shared with [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md).
+The component takes three answer forms, because a laboratory reports the same analyte in two of them: the semi-quantitative value, a count per field of view (`/[HPF]` or `/[LPF]`) as `Quantity`, and such a count as an interval in a `Range`. Its code and its value set are shared with [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md).
 
-The semi-quantitative values come from a German laboratory's real result catalogue and span two SNOMED axes: `441614007` / `441517005` / `441521003` are presence findings below `52101004 |Present|`, while `Few`, `Moderate number`, `Numerous` and `Scanty` are degree and number descriptors. Which of the two families should be preferred is still open with the European working group.
+The semi-quantitative values come from a German laboratory's real result catalogue and span two SNOMED axes: `441614007` / `441517005` / `441521003` are presence findings below `52101004 |Present|`, while `Few`, `Moderate number`, `Numerous` and `Scanty` are degree and number descriptors. Which of the two families should be preferred is still open with the HL7 EU Lab Semantic Workgroup.
 
 ### Examples
 

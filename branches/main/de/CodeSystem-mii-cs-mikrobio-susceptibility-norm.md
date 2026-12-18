@@ -18,13 +18,23 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 {
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-mikrobio-susceptibility-norm",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/CodeSystem/mii-cs-mikrobio-susceptibility-norm",
   "version" : "2027.0.0",
   "name" : "MII_CS_Mikrobio_Susceptibility_NORM",
   "title" : "MII CS Mikrobio Susceptibility Norm",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T11:55:37+00:00",
+  "date" : "2026-12-18T13:13:30+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

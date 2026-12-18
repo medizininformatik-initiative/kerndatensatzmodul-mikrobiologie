@@ -47,8 +47,8 @@ replacing it. It is not an `Observation.interpretation` either, which carries a
 clinical assessment and not a quantity.
 
 The component takes three answer forms, because a laboratory reports the same
-analyte in two of them: the semi-quantitative value, a count per high power field
-as `Quantity`, and such a count as an interval in a `Range`. Its code and its
+analyte in two of them: the semi-quantitative value, a count per field of view
+(`/[HPF]` or `/[LPF]`) as `Quantity`, and such a count as an interval in a `Range`. Its code and its
 value set are shared with [General
 microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html).
 
@@ -56,7 +56,7 @@ The semi-quantitative values come from a German laboratory's real result catalog
 SNOMED axes: `441614007` / `441517005` / `441521003` are presence findings below
 `52101004 |Present|`, while `Few`, `Moderate number`, `Numerous` and `Scanty` are
 degree and number descriptors. Which of the two families should be preferred is
-still open with the European working group.
+still open with the HL7 EU Lab Semantic Workgroup.
 
 ### Examples
 

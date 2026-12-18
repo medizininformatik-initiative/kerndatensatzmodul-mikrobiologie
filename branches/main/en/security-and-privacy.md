@@ -2,7 +2,7 @@
 
 ## Security and Privacy
 
-This section addresses security and privacy experts. General requirements are in the FHIR core specification — [Security & Privacy Module](https://build.fhir.org/secpriv-module.html) and the [security checklist](https://build.fhir.org/security.html). This page does not repeat them; it links the overarching data protection framework and states what is **specific to this module**.
+This section addresses security and privacy experts. General requirements are in the FHIR core specification — [Security & Privacy Module](https://hl7.org/fhir/R4/secpriv-module.html) and the [security checklist](https://hl7.org/fhir/R4/security.html). This page does not repeat them; it links the overarching data protection framework and states what is **specific to this module**.
 
 ### 1. The overarching data protection concept
 
@@ -20,5 +20,5 @@ Three properties of microbiological findings are specific to this module.
 
 **Colonisation status outlives the episode.** MRSA, VRE, LRE, LVRE and the MRGN classes describe the person rather than the encounter and steer isolation and admission decisions — yet they are modelled as ordinary Observations, with nothing in the resource marking that weight.
 
-**IfSG notification runs elsewhere.** Many of the pathogens representable here are notifiable under the German Infection Protection Act. That duty is discharged through demis; receiving these resources for research neither satisfies nor substitutes for it. This module defines no reporting workflow and no notification status.
+**IfSG notification runs elsewhere.** Many of the pathogens representable here are notifiable under the German Infection Protection Act. That duty is discharged through DEMIS; receiving these resources for research neither satisfies nor substitutes for it. This module defines no reporting workflow and no notification status.
 
