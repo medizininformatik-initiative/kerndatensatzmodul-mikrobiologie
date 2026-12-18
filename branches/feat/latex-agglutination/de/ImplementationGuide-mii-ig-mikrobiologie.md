@@ -1194,7 +1194,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-mikrobio-allgemeine-bestimmung-normalflora"
       },
       "name" : "MII EXA Mikrobio Allgemeine Bestimmung Normalflora",
-      "description" : "Nur Normalflora gewachsen: Urogenitalflora im Mittelstrahlurin, ohne Erregernamen. Der Wert 31021000087105 |Normal urogenital microbiota| ist ein Kind von 23506009 |Normal flora|; interpretation traegt 23506009 wie bei jedem als Normalflora bewerteten Ergebnis, damit eine Abfrage beides findet.",
+      "description" : "Nur Normalflora gewachsen: Urogenitalflora im Mittelstrahlurin, ohne Erregernamen. Der Wert ist Pflicht (mii-lab-2): 31021000087105 |Normal urogenital microbiota|, ein Kind von 23506009 |Normal flora|. interpretation traegt 23506009 wie bei jedem als Normalflora bewerteten Ergebnis, damit eine Abfrage beides findet.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"
     },
     {

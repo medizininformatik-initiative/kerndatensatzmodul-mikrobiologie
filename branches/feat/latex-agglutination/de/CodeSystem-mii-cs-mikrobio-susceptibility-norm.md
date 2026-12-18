@@ -24,7 +24,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Mikrobio Susceptibility Norm",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T09:56:20+00:00",
+  "date" : "2026-12-18T10:20:42+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
