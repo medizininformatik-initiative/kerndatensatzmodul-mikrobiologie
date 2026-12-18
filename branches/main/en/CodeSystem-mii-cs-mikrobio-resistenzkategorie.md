@@ -34,7 +34,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS Mikrobio Resistenzkategorie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T13:54:54+00:00",
+  "date" : "2026-12-18T15:15:19+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
