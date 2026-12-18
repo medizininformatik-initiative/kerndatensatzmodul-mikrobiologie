@@ -482,4 +482,4 @@ spezifischeres Kind, z. B. `1003772006 |Normal flora of pharynx|`;
 `23506009` liegt nicht in der Organismus-Hierarchie; eine Abfrage auf
 `interpretation` `23506009` findet alles, was als Normalflora bewertet ist.
 
-Beispiel: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)
+Beispiele: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html) (nur Normalflora), [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html) (*S. epidermidis*, als Normalflora bewertet)
