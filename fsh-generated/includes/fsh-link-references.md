@@ -81,7 +81,6 @@
 [MII_PR_Mikrobio_Titer]: StructureDefinition-mii-pr-mikrobio-titer.html
 [MII_PR_Mikrobio_Virulenzfaktor]: StructureDefinition-mii-pr-mikrobio-virulenzfaktor.html
 [MII_PR_Mikrobio_Voraussichtliche_Empfindlichkeit]: StructureDefinition-mii-pr-mikrobio-voraussichtliche-empfindlichkeit.html
-[MII_VS_Labor_Laborergebnis_Semiquantitativ]: ValueSet-mii-vs-labor-laborergebnis-semiquantitativ.html
 [MII_VS_Mikrobio_Allgemeine_Bestimmung_Ergebnis_SNOMED]: ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.html
 [MII_VS_Mikrobio_Allgemeine_Bestimmung_Methode_SNOMED]: ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed.html
 [MII_VS_Mikrobio_Allgemeine_Bestimmung_Tests_LOINC]: ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc.html

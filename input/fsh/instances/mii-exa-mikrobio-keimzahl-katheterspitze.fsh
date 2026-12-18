@@ -16,7 +16,7 @@
 // `A "Abnormal"`, die FHIR-Standardaussage "der Messwert überschreitet die
 // Entscheidungsgrenze".
 //
-// Der Code liegt außerhalb von MII_VS_Labor_Laborergebnis_Semiquantitativ. Das
+// Der Code liegt außerhalb des gebundenen Labor-ValueSets Laborergebnis-semiquantitativ. Das
 // ist zulässig, weil die Bindung extensible ist und das gebundene ValueSet eine
 // Dichteskala (+/++/+++) führt, in der eine Schwellenwertaussage nicht vorkommt.
 Instance: mii-exa-mikrobio-keimzahl-katheterspitze
