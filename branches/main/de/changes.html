@@ -492,7 +492,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">mii-pr-mikrobio-keimzahl</code></td>
       <td>inhaltlich aktualisiert</td>
       <td><code class="language-plaintext highlighter-rouge">value[x]</code> nur <code class="language-plaintext highlighter-rouge">Quantity</code></td>
-      <td><code class="language-plaintext highlighter-rouge">value[x]</code> <code class="language-plaintext highlighter-rouge">Quantity</code> oder <code class="language-plaintext highlighter-rouge">CodeableConcept</code>; der semiquantitative Wert, typischerweise + bis ++++, ist an <code class="language-plaintext highlighter-rouge">mii-vs-labor-laborergebnis-semiquantitativ</code> gebunden (extensible) und steht mit dem ordinalen Code <code class="language-plaintext highlighter-rouge">565-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">value[x]</code> <code class="language-plaintext highlighter-rouge">Quantity</code> oder <code class="language-plaintext highlighter-rouge">CodeableConcept</code>; der semiquantitative Wert, typischerweise + bis ++++, ist an <code class="language-plaintext highlighter-rouge">Laborergebnis-semiquantitativ</code> des Labormoduls gebunden (extensible) und steht mit dem ordinalen Code <code class="language-plaintext highlighter-rouge">565-2</code></td>
       <td>Eine nicht gezählte Keimzahl, etwa vom Ausstrich, wird abbildbar; die quantitativen Codes behalten eine <code class="language-plaintext highlighter-rouge">Quantity</code></td>
       <td>Nicht breaking; additiv</td>
     </tr>
@@ -656,6 +656,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>zusätzlich <code class="language-plaintext highlighter-rouge">565-2</code>, der ordinale Code für eine nicht gezählte Keimzahl</td>
       <td>Semiquantitative Keimzahl</td>
       <td>Additiv</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mii-vs-labor-laborergebnis-semiquantitativ</code></td>
+      <td>entfernt</td>
+      <td>modul-eigene Kopie des ValueSets aus dem Labormodul, unter der Mikrobiologie-Canonical</td>
+      <td><code class="language-plaintext highlighter-rouge">value</code> und <code class="language-plaintext highlighter-rouge">interpretation</code> der Keimzahl binden das ValueSet des Labormoduls <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ</code> mit denselben neun Codes</td>
+      <td>Instanzdaten nicht betroffen</td>
+      <td>Verweise auf die ValueSet-URL des Moduls auf die Labor-Canonical umstellen</td>
     </tr>
     <tr>
       <td>alle ValueSets und Beispiele des Moduls</td>
@@ -848,7 +856,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <ul>
   <li>Neue Beispielkette für eine Urinkultur: <a href="Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html">mii-exa-mikrobio-workflow-urin-01-kultur</a> (Wachstum) → <a href="Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html">mii-exa-mikrobio-workflow-urin-02-identifikation</a> (<em>E. coli</em> per MALDI-TOF, Keimzahl über <code class="language-plaintext highlighter-rouge">hasMember</code>) → <a href="Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html">mii-exa-mikrobio-workflow-urin-03-keimzahl</a> → vier Empfindlichkeiten (<a href="Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html">Piperacillin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html">Cefotaxim</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html">Ciprofloxacin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html">Meropenem</a>) → <a href="Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html">mii-exa-mikrobio-workflow-urin-05-mrgn-klasse</a> (3MRGN), mit den Proben <a href="Specimen-mii-exa-mikrobio-probe-urin.html">mii-exa-mikrobio-probe-urin</a> und <a href="Specimen-mii-exa-mikrobio-probe-urin-isolat.html">mii-exa-mikrobio-probe-urin-isolat</a>.</li>
-  <li>Neu: <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora</a> (nur Normalflora gewachsen) und <a href="Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.html">mii-exa-mikrobio-keimzahl-semiquantitativ</a> (++, nicht gezählt). <a href="Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html">mii-exa-mikrobio-allgemeine-kultur-methodenneutral</a> trägt die Bebrütung (48 h bei 35–37 °C).</li>
+  <li>Neu: <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora</a> (nur Normalflora gewachsen), <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger</a> (<em>S. epidermidis</em> im Wundabstrich, als Normalflora bewertet, mit der Probe <a href="Specimen-mii-exa-mikrobio-probe-wundabstrich.html">mii-exa-mikrobio-probe-wundabstrich</a>) und <a href="Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.html">mii-exa-mikrobio-keimzahl-semiquantitativ</a> (++, nicht gezählt). <a href="Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html">mii-exa-mikrobio-allgemeine-kultur-methodenneutral</a> trägt die Bebrütung (48 h bei 35–37 °C).</li>
   <li><a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung.html">mii-exa-mikrobio-allgemeine-bestimmung</a> identifiziert <em>P. aeruginosa</em> per MALDI-TOF statt per Mikroskopie. Die VRE-Kette ist jetzt als kultureller Weg beschrieben: <code class="language-plaintext highlighter-rouge">Detected</code> steht erst nach Identifizierung und Testung fest, die Identifizierung ist dort deshalb nicht optional.</li>
   <li>Jedes Beispiel trägt <code class="language-plaintext highlighter-rouge">meta.security</code> <code class="language-plaintext highlighter-rouge">HTEST</code> und, wo es einem Modulprofil entspricht, die versionierte Canonical in <code class="language-plaintext highlighter-rouge">meta.profile</code>.</li>
   <li>Die Ballotfragen sind von der Startseite und den Seiten, auf denen sie standen, entfernt.</li>
@@ -2616,7 +2624,7 @@ Die <code class="language-plaintext highlighter-rouge">category</code>-Abbildung
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 10:42:00 +0000">
+  <span title="2026-12-18 11:55:00 +0000">
     2026-12-18
   </span>
 

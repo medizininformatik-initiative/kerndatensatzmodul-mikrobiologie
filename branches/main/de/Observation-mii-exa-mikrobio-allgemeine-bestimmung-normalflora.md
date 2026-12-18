@@ -2,6 +2,8 @@
 
 ## Beispiel Observation: MII EXA Mikrobio Allgemeine Bestimmung Normalflora
 
+Es ist nur Normalflora gewachsen; ein Erreger wird nicht genannt. Der Wert ist Pflicht (`mii-lab-2`) und ein Normalflora-Konzept: `31021000087105 |Normal urogenital microbiota|`, ein Kind von `23506009 |Normal flora|`. `interpretation` trägt `23506009` wie bei jedem als Normalflora bewerteten Ergebnis. So findet eine Abfrage auf `interpretation` diesen Befund ebenso wie einen benannten Erreger, der als Normalflora bewertet ist, siehe [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md). Die Regel steht unter [Normalflora](profilauswahl-und-abgrenzung.md#normalflora).
+
 -------
 
 **German**

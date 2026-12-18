@@ -10,6 +10,7 @@ Die Beispielinstanzen dieses Moduls, nach Profil gruppiert.
 
 * [mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.md)
 * [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md)
+* [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md)
 * [mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
 * [mii-exa-mikrobio-workflow-urin-02-identifikation](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.md)
 
@@ -118,4 +119,5 @@ Die Beispielinstanzen dieses Moduls, nach Profil gruppiert.
 * [mii-exa-mikrobio-probe-katheterspitze](Specimen-mii-exa-mikrobio-probe-katheterspitze.md)
 * [mii-exa-mikrobio-probe-urin](Specimen-mii-exa-mikrobio-probe-urin.md)
 * [mii-exa-mikrobio-probe-urin-isolat](Specimen-mii-exa-mikrobio-probe-urin-isolat.md)
+* [mii-exa-mikrobio-probe-wundabstrich](Specimen-mii-exa-mikrobio-probe-wundabstrich.md)
 

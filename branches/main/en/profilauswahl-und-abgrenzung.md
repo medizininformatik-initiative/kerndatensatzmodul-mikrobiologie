@@ -359,5 +359,5 @@ Normal flora is reported by the identification, not by the culture, as in the mo
 
 `23506009` is not in the organism hierarchy; a query on `interpretation` `23506009` finds everything assessed as normal flora.
 
-Example: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md)
+Examples: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md) (only normal flora), [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md) (**S. epidermidis** assessed as normal flora)
 

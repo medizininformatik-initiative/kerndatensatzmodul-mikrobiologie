@@ -8,7 +8,6 @@ This page lists the ValueSets of the **Microbiology** module (naming convention 
 
 | | |
 | :--- | :--- |
-| [MII VS Labor Laborergebnis Semiquantitativ](ValueSet-mii-vs-labor-laborergebnis-semiquantitativ.md) | Kodierung für semi-quantitative Laborergebnisse |
 | [MII VS Mikrobio Allgemeine Bestimmung Ergebnis SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-ergebnis-snomed.md) | Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus, die Normalflora, wenn nur sie gewachsen ist, oder das negative Ergebnis, wenn kein Erreger identifiziert wurde. |
 | [MII VS Mikrobio Allgemeine Bestimmung Methode SNOMED](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed.md) | Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF. |
 | [MII VS Mikrobio Allgemeine Bestimmung Tests LOINC](ValueSet-mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc.md) | Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete Identifizierung eines Mikroorganismus. Bevorzugt wird 41852-5; die übrigen Codes sind gleichwertig zulässig, wo das Labor die Erregergruppe oder das Sequenzierziel im Code benennt. |

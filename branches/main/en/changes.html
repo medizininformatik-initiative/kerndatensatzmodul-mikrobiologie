@@ -514,7 +514,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">mii-pr-mikrobio-keimzahl</code></td>
       <td>content updated</td>
       <td><code class="language-plaintext highlighter-rouge">value[x]</code> only <code class="language-plaintext highlighter-rouge">Quantity</code></td>
-      <td><code class="language-plaintext highlighter-rouge">value[x]</code> <code class="language-plaintext highlighter-rouge">Quantity</code> or <code class="language-plaintext highlighter-rouge">CodeableConcept</code>; the semi-quantitative value, typically + to ++++, is bound to <code class="language-plaintext highlighter-rouge">mii-vs-labor-laborergebnis-semiquantitativ</code> (extensible) and used with the ordinal code <code class="language-plaintext highlighter-rouge">565-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">value[x]</code> <code class="language-plaintext highlighter-rouge">Quantity</code> or <code class="language-plaintext highlighter-rouge">CodeableConcept</code>; the semi-quantitative value, typically + to ++++, is bound to the laboratory module's <code class="language-plaintext highlighter-rouge">Laborergebnis-semiquantitativ</code> (extensible) and used with the ordinal code <code class="language-plaintext highlighter-rouge">565-2</code></td>
       <td>A colony count that was not counted, e.g. from a streaked plate, becomes representable; the quantitative codes keep a <code class="language-plaintext highlighter-rouge">Quantity</code></td>
       <td>Not breaking; additive</td>
     </tr>
@@ -678,6 +678,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>additionally <code class="language-plaintext highlighter-rouge">565-2</code>, the ordinal code for a colony count that was not counted</td>
       <td>Semi-quantitative colony count</td>
       <td>Additive</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mii-vs-labor-laborergebnis-semiquantitativ</code></td>
+      <td>removed</td>
+      <td>the module's own copy of the laboratory module's ValueSet, under the Microbiology canonical</td>
+      <td><code class="language-plaintext highlighter-rouge">value</code> and <code class="language-plaintext highlighter-rouge">interpretation</code> of the colony count bind the laboratory module's <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ</code>, which has the same nine codes</td>
+      <td>Instance data unaffected</td>
+      <td>References to the module's ValueSet URL move to the laboratory canonical</td>
     </tr>
     <tr>
       <td>all ValueSets and examples of the module</td>
@@ -870,7 +878,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <ul>
   <li>New example chain for a urine culture: <a href="Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html">mii-exa-mikrobio-workflow-urin-01-kultur</a> (growth) → <a href="Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html">mii-exa-mikrobio-workflow-urin-02-identifikation</a> (<em>E. coli</em> by MALDI-TOF, colony count through <code class="language-plaintext highlighter-rouge">hasMember</code>) → <a href="Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html">mii-exa-mikrobio-workflow-urin-03-keimzahl</a> → four susceptibilities (<a href="Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html">piperacillin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html">cefotaxime</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html">ciprofloxacin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html">meropenem</a>) → <a href="Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html">mii-exa-mikrobio-workflow-urin-05-mrgn-klasse</a> (3MRGN), with the specimens <a href="Specimen-mii-exa-mikrobio-probe-urin.html">mii-exa-mikrobio-probe-urin</a> and <a href="Specimen-mii-exa-mikrobio-probe-urin-isolat.html">mii-exa-mikrobio-probe-urin-isolat</a>.</li>
-  <li>New: <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora</a> (only normal flora grew) and <a href="Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.html">mii-exa-mikrobio-keimzahl-semiquantitativ</a> (++, not counted). <a href="Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html">mii-exa-mikrobio-allgemeine-kultur-methodenneutral</a> carries the incubation (48 h at 35-37 °C).</li>
+  <li>New: <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora</a> (only normal flora grew), <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger</a> (<em>S. epidermidis</em> in a wound swab, assessed as normal flora, with the specimen <a href="Specimen-mii-exa-mikrobio-probe-wundabstrich.html">mii-exa-mikrobio-probe-wundabstrich</a>) and <a href="Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.html">mii-exa-mikrobio-keimzahl-semiquantitativ</a> (++, not counted). <a href="Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html">mii-exa-mikrobio-allgemeine-kultur-methodenneutral</a> carries the incubation (48 h at 35-37 °C).</li>
   <li><a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung.html">mii-exa-mikrobio-allgemeine-bestimmung</a> identifies <em>P. aeruginosa</em> by MALDI-TOF instead of microscopy. The VRE chain is now described as the culture route: <code class="language-plaintext highlighter-rouge">Detected</code> is settled only after identification and testing, so the identification is not optional there.</li>
   <li>Every example carries <code class="language-plaintext highlighter-rouge">meta.security</code> <code class="language-plaintext highlighter-rouge">HTEST</code> and, where it conforms to a module profile, the versioned canonical in <code class="language-plaintext highlighter-rouge">meta.profile</code>.</li>
   <li>The ballot questions are removed from the home page and the pages they stood on.</li>
@@ -2637,7 +2645,7 @@ The <code class="language-plaintext highlighter-rouge">category</code> represent
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 10:42:00 +0000">
+  <span title="2026-12-18 11:55:00 +0000">
     2026-12-18
   </span>
 

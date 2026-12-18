@@ -2,6 +2,8 @@
 
 ## Example Observation: MII EXA Mikrobio Allgemeine Bestimmung Normalflora
 
+Only normal flora grew; no organism is named. The value is required (`mii-lab-2`) and is a normal flora concept: `31021000087105 |Normal urogenital microbiota|`, a child of `23506009 |Normal flora|`. `interpretation` carries `23506009` as for every result assessed as normal flora, so a query on `interpretation` finds this result as well as a named organism assessed as normal flora, see [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md). The rule is described under [Normal flora](profilauswahl-und-abgrenzung.md#normal-flora).
+
 -------
 
 **English**
