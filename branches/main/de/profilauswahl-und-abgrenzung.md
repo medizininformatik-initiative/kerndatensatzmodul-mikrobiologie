@@ -144,7 +144,7 @@ Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in `component[
 | Ist ein vordefiniertes Objekt mikroskopisch nachweisbar? | Spezifische Mikroskopie | LOINC-Präsenzcode mit Färbung oder Mikroskopie, z. B.`104404-9` | `Detected`/`Not detected` |
 | Ist ein vordefinierter Mikroorganismus da, kulturell gesucht? | Spezifische Bestimmung | LOINC-Kulturtest, z. B.`13316-5` | `Detected`/`Not detected` |
 | Ist ein Resistenzgen nachweisbar? | Resistenzmechanismen / Determinanten | LOINC-Determinante, z. B.`48813-0` | `Detected`/`Not detected` |
-| Wie empfindlich ist ein identifiziertes Isolat gegen eine Substanz? | Empfindlichkeit | LOINC`[Susceptibility]`, z. B.`29258-1` | MHK als`Quantity`, Bewertung in`interpretation`(S / I / R) |
+| Wie empfindlich ist ein identifiziertes Isolat gegen eine Substanz? | Empfindlichkeit | LOINC`[Susceptibility]`, z. B.`29258-1` | MHK als`Quantity`, Bewertung in`interpretation`(S / I / R); ohne Messwert die Kategorie in`valueCodeableConcept` |
 | Welcher MRGN-Klasse ist ein identifiziertes gramnegatives Isolat zuzuordnen? | MRGN-Klasse | `99780-9` | Klassifikationswert, z. B.`3MRGN`, oder`keine-mrgn-klasse` |
 | Erfüllt ein nachgewiesener Erreger die Kriterien einer definierten Resistenzkategorie? | Resistenzkategorie-Status | `mrsa-status`,`vre-status`,`lre-status`,`lvre-status`(MII) | `Positive`/`Negative` |
 

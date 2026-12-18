@@ -360,7 +360,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <tbody>
     <tr>
       <td>2027.0.0</td>
-      <td>2026-12-17</td>
+      <td>2026-12-18</td>
       <td>Inhaltliche Aktualisierung</td>
       <td>Erste stabile Version seit 2025.0.2 und gegenüber dieser breaking; das neue Modell ist seit <code class="language-plaintext highlighter-rouge">2027.0.0-alpha.1</code> entstanden. Gegenüber dem Ballot sind die Ballotkommentare eingearbeitet: Bebrütungsdauer und -temperatur in einer neuen Extension an der Kultur, Normalflora über die Identifizierung, schwach positiv als <code class="language-plaintext highlighter-rouge">Detected</code> mit semiquantitativem Wert, eine semiquantitative Keimzahl mit Bezug zu ihrem Erreger, <code class="language-plaintext highlighter-rouge">Equivocal result</code> für Virulenzfaktoren und Resistenzmechanismen sowie mehrere erweiterte ValueSets. Die Terminologie wechselt auf LOINC 2.83 und die SNOMED CT German Edition 2026-11-15; das Modul hängt von Laborbefund, Basis und Meta <code class="language-plaintext highlighter-rouge">2027.0.0</code> ab. Das CapabilityStatement gibt jeder Fähigkeit eine Verbindlichkeit und übernimmt die Suche nach <code class="language-plaintext highlighter-rouge">interpretation</code> und nach dem Titer aus Meta. Drei Breaking Changes, siehe unten.</td>
     </tr>
@@ -411,7 +411,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="202700">2027.0.0</h3>
 
-<p>Datum: 2026-12-17</p>
+<p>Datum: 2026-12-18</p>
 
 <p><strong>Von 2025.0.2, der letzten stabilen Version, kommend:</strong> 2027.0.0 ist ein neues Modell und durchgehend breaking. Komponenteninhalte stehen in eigenständigen, vom Labormodul abgeleiteten Observation-Profilen, mehrere Profile wurden ersetzt oder aufgeteilt, Bindings haben sich geändert; Instanzen von 2025.0.2 müssen migriert werden. Die Abschnitte bis <code class="language-plaintext highlighter-rouge">2027.0.0-alpha.1</code> beschreiben diese Änderungen. Die folgende Liste enthält nur die Änderungen seit der Ballot-Version <code class="language-plaintext highlighter-rouge">2027.0.0-ballot2</code>.</p>
 
@@ -426,7 +426,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Eine Keimzahl darf semiquantitativ sein (+ bis ++++), wenn nicht gezählt wurde. Die Identifizierung verweist über <code class="language-plaintext highlighter-rouge">hasMember</code> auf die Keimzahl ihres Erregers.</li>
   <li>Sind aus einer Probe mehrere Erreger gewachsen, muss jedes Ergebnis erkennbar seinem Erreger zugeordnet sein — über den Verweis auf die Identifizierung oder über eine gemeinsame Isolat-Probe; die Keimzahl nur über <code class="language-plaintext highlighter-rouge">hasMember</code> der Identifizierung. Ein Isolat darf als eigene Probe abgebildet werden (<code class="language-plaintext highlighter-rouge">119303007 |Microbial isolate|</code>, <code class="language-plaintext highlighter-rouge">parent</code> auf die Ursprungsprobe); das ist optional.</li>
   <li>Virulenzfaktoren und Resistenzmechanismen/Determinanten können <code class="language-plaintext highlighter-rouge">Equivocal result</code> berichten. Ein Resistenzkategorie-Status kann statt eines Werts <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> tragen. Ein Befund darf auf mehreren Anforderungen beruhen.</li>
-  <li>ValueSets wurden aus den Ballotkommentaren erweitert: automatisierte biochemische Identifizierung, Biotypisierung und Serotypisierung als Methoden der allgemeinen Bestimmung; Methylenblau nach Löffler für die allgemeine Mikroskopie; mikroskopisch oder lichtmikroskopisch abgelesene Präsenzcodes für die spezifische Mikroskopie (z. B. <em>Giardia</em>, <em>Plasmodium</em>); die methodenneutralen molekularen Nachweiscodes von LOINC 2.83 (<code class="language-plaintext highlighter-rouge">{Molgen}</code>) für die spezifische Bestimmung.</li>
+  <li>ValueSets wurden aus den Ballotkommentaren erweitert: automatisierte biochemische Identifizierung, Biotypisierung und Serotypisierung als Methoden der allgemeinen Bestimmung; Methylenblau nach Löffler für die allgemeine Mikroskopie; mikroskopisch oder lichtmikroskopisch abgelesene Präsenzcodes für die spezifische Mikroskopie (z. B. <em>Giardia</em>, <em>Plasmodium</em>); die methodenneutralen molekularen Nachweiscodes von LOINC 2.83 (<code class="language-plaintext highlighter-rouge">{Molgen}</code>) für die spezifische Bestimmung. Latexagglutination ist Methode der spezifischen Bestimmung, mit ihren Präsenzcodes.</li>
   <li>Die Terminologie wechselt auf LOINC 2.83 und die SNOMED CT German Edition 2026-11-15, die Versionen, die die <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy">MII Terminology Version Policy</a> für 2027 festlegt. SNOMED-CT-Displays verwenden den Preferred Term; die Codes bleiben unverändert.</li>
   <li>Das Modul hängt vom finalen <code class="language-plaintext highlighter-rouge">2027.0.0</code> von Laborbefund, Basis und Meta ab. Der Specimen-Parent <code class="language-plaintext highlighter-rouge">SpecimenCore</code> ist mit unveränderter Canonical aus dem Biobank-Modul ins Basispaket gewandert. Vom Labor-Parent erben die Profile <code class="language-plaintext highlighter-rouge">effective[x]</code> als <code class="language-plaintext highlighter-rouge">dateTime</code> oder <code class="language-plaintext highlighter-rouge">Period</code>, der Befund erbt <code class="language-plaintext highlighter-rouge">imagingStudy</code> <code class="language-plaintext highlighter-rouge">0..0</code>.</li>
   <li>Das CapabilityStatement gibt für jede Ressource, jedes Profil, jede Interaktion und jeden Suchparameter an, ob die Unterstützung verpflichtend (SHALL) oder empfohlen (SHOULD) ist, und verwendet für <code class="language-plaintext highlighter-rouge">interpretation</code> und den Titer die Suchparameter aus Meta.</li>
@@ -637,8 +637,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">mii-vs-mikrobio-spezifische-bestimmung-tests-loinc</code></td>
       <td>inhaltlich aktualisiert</td>
       <td>Filter je Methodentyp</td>
-      <td>zusätzlich <code class="language-plaintext highlighter-rouge">METHOD_TYP</code> <code class="language-plaintext highlighter-rouge">LP452305-8</code> (<code class="language-plaintext highlighter-rouge">{Molgen}</code>, neu in LOINC 2.83), für <code class="language-plaintext highlighter-rouge">Prid</code> und <code class="language-plaintext highlighter-rouge">PrThr</code></td>
-      <td>LOINC 2.83 hat 24 Codes dieses ValueSets auf <code class="language-plaintext highlighter-rouge">{Molgen}</code> umgestellt; ohne die neuen Includes wären sie herausgefallen. Material und Methode dieser Codes werden postkoordiniert</td>
+      <td>zusätzlich <code class="language-plaintext highlighter-rouge">METHOD_TYP</code> <code class="language-plaintext highlighter-rouge">LP452305-8</code> (<code class="language-plaintext highlighter-rouge">{Molgen}</code>, neu in LOINC 2.83), für <code class="language-plaintext highlighter-rouge">Prid</code> und <code class="language-plaintext highlighter-rouge">PrThr</code>, und <code class="language-plaintext highlighter-rouge">METHOD_TYP</code> <code class="language-plaintext highlighter-rouge">LP6360-4</code> (Latexagglutination), für <code class="language-plaintext highlighter-rouge">PrThr</code></td>
+      <td>LOINC 2.83 hat 24 Codes dieses ValueSets auf <code class="language-plaintext highlighter-rouge">{Molgen}</code> umgestellt; ohne die neuen Includes wären sie herausgefallen. Material und Methode dieser Codes werden postkoordiniert. Der zielgerichtete Nachweis per Latexagglutination wird codierbar, z. B. Antigene im Liquor</td>
+      <td>Additiv</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mii-vs-mikrobio-spezifische-bestimmung-methode-snomed</code></td>
+      <td>inhaltlich aktualisiert</td>
+      <td><code class="language-plaintext highlighter-rouge">708104000 Agglutination technique</code> als einzige Agglutinationsmethode</td>
+      <td>zusätzlich <code class="language-plaintext highlighter-rouge">703448004 Latex agglutination test</code></td>
+      <td>Passt zu den Latexagglutinations-Codes des Tests-ValueSets</td>
       <td>Additiv</td>
     </tr>
     <tr>
@@ -2608,8 +2616,8 @@ Die <code class="language-plaintext highlighter-rouge">category</code>-Abbildung
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 17:49:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 10:42:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

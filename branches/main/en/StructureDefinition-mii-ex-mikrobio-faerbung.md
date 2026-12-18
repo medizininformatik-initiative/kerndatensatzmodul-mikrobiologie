@@ -35,7 +35,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-f
   "title" : "MII EX Mikrobio Färbung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T17:49:02+00:00",
+  "date" : "2026-12-18T10:42:04+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -30,7 +30,7 @@
   "title" : "MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -95,6 +95,10 @@
       {
         "code" : "708104000",
         "display" : "Agglutination technique"
+      },
+      {
+        "code" : "703448004",
+        "display" : "Latex agglutination test"
       },
       {
         "code" : "726449005",

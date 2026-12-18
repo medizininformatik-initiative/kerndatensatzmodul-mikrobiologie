@@ -30,7 +30,7 @@
   "title" : "MII VS Mikrobio Spezifische Bestimmung Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -529,6 +529,30 @@
         "property" : "METHOD_TYP",
         "op" : "=",
         "value" : "LP6106-1"
+      },
+      {
+        "property" : "CLASS",
+        "op" : "=",
+        "value" : "LP7819-8"
+      },
+      {
+        "property" : "STATUS",
+        "op" : "=",
+        "value" : "ACTIVE"
+      }]
+    },
+    {
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "filter" : [{
+        "property" : "PROPERTY",
+        "op" : "=",
+        "value" : "LP217195-9"
+      },
+      {
+        "property" : "METHOD_TYP",
+        "op" : "=",
+        "value" : "LP6360-4"
       },
       {
         "property" : "CLASS",
