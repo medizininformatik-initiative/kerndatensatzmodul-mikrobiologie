@@ -4,12 +4,15 @@
 // Deshalb laesst die Mengenkomponente neben CodeableConcept auch Quantity und
 // Range zu. Der Wert bleibt in beiden Faellen der Nachweis.
 //
-// /[HPF] ist ein gueltiger UCUM-Code, gegen UCUM 2.2 nachgemessen.
+// Einheit /[LPF]: Der Katalog nennt nur "GF" ohne Vergroesserung. Die Stufen
+// 10-25 und >25 sind die des Bartlett-Scores, der Leukozyten je Gesichtsfeld bei
+// kleiner Vergroesserung (10er-Objektiv) zaehlt. Bis 2026-12-18 stand hier
+// /[HPF]. /[LPF] ist ein gueltiger UCUM-Code.
 Instance: mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld
 InstanceOf: MII_PR_Mikrobio_Spezifische_Mikroskopie
 Usage: #example
 Title: "MII EXA Mikrobio Spezifische Mikroskopie Leukozyten je Gesichtsfeld"
-Description: "Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählung je Gesichtsfeld — 10 bis 25 — statt als semiquantitativer Wert."
+Description: "Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählung je Gesichtsfeld bei kleiner Vergrößerung — 10 bis 25 — statt als semiquantitativer Wert."
 * insert TestDataLabel
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie)
 * identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
@@ -28,9 +31,9 @@ Description: "Leukozyten im Grampräparat nachgewiesen, mit der Menge als Zählu
 * component[menge].valueRange.low.value = 10
 * component[menge].valueRange.low.unit = "je Gesichtsfeld"
 * component[menge].valueRange.low.system = "http://unitsofmeasure.org"
-* component[menge].valueRange.low.code = #/[HPF]
+* component[menge].valueRange.low.code = #/[LPF]
 * component[menge].valueRange.high.value = 25
 * component[menge].valueRange.high.unit = "je Gesichtsfeld"
 * component[menge].valueRange.high.system = "http://unitsofmeasure.org"
-* component[menge].valueRange.high.code = #/[HPF]
+* component[menge].valueRange.high.code = #/[LPF]
 * specimen = Reference(mii-exa-mikrobio-probe)

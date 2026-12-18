@@ -50,14 +50,43 @@
       {
         "system": "http://snomed.info/sct",
         "version": "http://snomed.info/sct/11000274103/version/20261115",
+        "filter": [
+          {
+            "property": "concept",
+            "op": "is-a",
+            "value": "20543007"
+          }
+        ]
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
+        "filter": [
+          {
+            "property": "concept",
+            "op": "is-a",
+            "value": "406800009"
+          }
+        ]
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
+        "filter": [
+          {
+            "property": "concept",
+            "op": "is-a",
+            "value": "406857004"
+          }
+        ]
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "concept": [
           {
             "code": "406979008",
             "display": "Ziehl-Neelsen stain method"
-          },
-          {
-            "code": "406800009",
-            "display": "Auramine stain method"
           },
           {
             "code": "406810000",
@@ -72,14 +101,6 @@
             "display": "Calcofluor white stain"
           },
           {
-            "code": "117310008",
-            "display": "Grocott stain method"
-          },
-          {
-            "code": "104213005",
-            "display": "Methenamine silver nitrate stain method"
-          },
-          {
             "code": "406896005",
             "display": "Methylene blue stain method"
           },
@@ -90,14 +111,6 @@
           {
             "code": "406932008",
             "display": "Spore stain method"
-          },
-          {
-            "code": "406857004",
-            "display": "Flagellar stain method"
-          },
-          {
-            "code": "409867005",
-            "display": "Leifson Flagellar stain"
           },
           {
             "code": "406793006",

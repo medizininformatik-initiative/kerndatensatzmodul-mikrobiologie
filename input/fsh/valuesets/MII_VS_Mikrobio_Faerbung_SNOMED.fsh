@@ -28,28 +28,37 @@ Description: "Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbu
 // method| und nicht unter 37926009 (gegen International 20260701 nachgeschlagen,
 // gegen die German Edition 20261115 nachgezaehlt). Ohne sie waere etwa
 // Ziehl-Neelsen nur als 67122001 |Acid fast stain method| codierbar. Der
-// Workgroup gemeldet; uebernimmt sie die Codes, entfaellt die Abweichung.
-// Silberfaerbungen fuer Spirochaeten und Legionellen (Silver, Dieterle,
-// Steiner) und rein histologische oder haematologische Faerbungen fehlen
-// bewusst.
-// saeurefest
+// Workgroup gemeldet; haengt SNOMED CT sie unter 37926009 ein, entfaellt die
+// Abweichung.
+//
+// Wo SNOMED CT eine mikrobiologische Gruppe hat, kommt sie per is-a herein, damit
+// neue Kinder ohne Aenderung hier erfasst sind. 127790008 selbst taugt dafuer
+// nicht, darunter haengt die ganze Histologie. Was direkt unter 127790008 oder in
+// gemischten Gruppen haengt (406858009 |Fluorescent stain method| enthaelt auch
+// Fluorescein und Rhodamin B), ist einzeln aufgezaehlt.
+// Silberfaerbungen fuer Spirochaeten und Legionellen (Silver, Dieterle, Steiner)
+// und rein histologische oder haematologische Faerbungen fehlen bewusst.
+// Pilze, Pneumocystis: KOH-Praeparat, Methenamin-Silber, Grocott, Gomori,
+// Gridley; Jones haengt hier ebenfalls, obwohl eine Nierenfaerbung.
+* include codes from system $sct where concept is-a #20543007
+// Auramin: Auramin, Rhodamin-Auramin, saeurefeste Fluorochromfaerbung
+* include codes from system $sct where concept is-a #406800009
+// Geisselfaerbung, Leifson
+* include codes from system $sct where concept is-a #406857004
+// einzeln: saeurefest
 * $sct#406979008 "Ziehl-Neelsen stain method"
-* $sct#406800009 "Auramine stain method"
+// Auramin O und G haengen nicht unter 406800009, sondern unter 406858009
 * $sct#406810000 "Auramine O stain method"
 * $sct#406809005 "Auramine G stain method"
-// Pilze, Pneumocystis
+// einzeln: Pilze
 * $sct#77281003 "Calcofluor white stain"
-* $sct#117310008 "Grocott stain method"
-* $sct#104213005 "Methenamine silver nitrate stain method"
-// Bakterien allgemein
+// einzeln: Bakterien allgemein
 * $sct#406896005 "Methylene blue stain method"
 * $sct#116997007 "Acridine orange stain method"
-// Strukturen
+// einzeln: Strukturen
 * $sct#406932008 "Spore stain method"
-* $sct#406857004 "Flagellar stain method"
-* $sct#409867005 "Leifson Flagellar stain"
 * $sct#406793006 "Albert's stain method"
 * $sct#406794000 "Alcohol soluble nigrosine stain method"
 * $sct#406947004 "Water soluble nigrosine stain method"
-// Parasiten
+// einzeln: Parasiten
 * $sct#117304008 "Iron hematoxylin stain method"

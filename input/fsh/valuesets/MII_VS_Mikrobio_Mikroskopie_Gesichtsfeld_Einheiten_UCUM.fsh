@@ -5,10 +5,13 @@
 // molekulare Pathogenlast, Antigen/Antikoerper haben je ein UCUM-ValueSet).
 //
 // /[HPF] "per high power field" und /[LPF] "per low power field" sind gueltige
-// UCUM-Codes, am 2026-09-14 gegen tx.fhir.org geprueft (result=true fuer beide). Das rueckmeldende
-// Labor berichtet in /[HPF]; /[LPF] steht daneben, weil dieselbe Zaehlung bei
-// kleiner Vergroesserung ueblich ist. Die Bindung ist extensible, wie bei den
-// uebrigen Einheitenlisten.
+// UCUM-Codes, am 2026-09-14 gegen tx.fhir.org geprueft (result=true fuer beide).
+// Welche gilt, haengt von der Vergroesserung ab: /[LPF] fuer kleine Vergroesserung
+// (10er-Objektiv), etwa Leukozyten und Epithelien zur Beurteilung eines Sputums
+// nach Bartlett, /[HPF] fuer starke. Der Katalog des rueckmeldenden Labors nennt
+// nur "GF"; seine Stufen 10-25 sind die des Bartlett-Scores, das Beispiel nimmt
+// deshalb /[LPF]. Die Bindung ist extensible, wie bei den uebrigen
+// Einheitenlisten.
 ValueSet: MII_VS_Mikrobio_Mikroskopie_Gesichtsfeld_Einheiten_UCUM
 Id: mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum
 Title: "MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM]"

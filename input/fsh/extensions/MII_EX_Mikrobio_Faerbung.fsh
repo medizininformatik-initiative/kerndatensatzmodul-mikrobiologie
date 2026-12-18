@@ -31,6 +31,7 @@ Description: "Staining technique used for the microscopic examination: the SNOME
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^date = "2026-12-18"
 * ^status = #active
 * ^context[0].type = #element
 * ^context[0].expression = "Observation"
