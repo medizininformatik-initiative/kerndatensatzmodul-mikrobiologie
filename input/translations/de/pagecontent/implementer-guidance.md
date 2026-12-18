@@ -78,7 +78,7 @@ Vier Themen sind für die Umsetzung gesondert beschrieben:
 ### Kontext im Gesamtprojekt – Bezüge zu anderen Modulen
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Kontext-im-Gesamtprojekt-Bezuege-zu-anderen-Modulen.page.md  -->
-Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/ "KDS-Modul Laborbefund") verbunden, wobei jedoch alle Observations und DiagnosticReports spezifisch für die Mikrobiologie sind. 
+Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/ "KDS-Modul Laborbefund") verbunden, wobei jedoch alle Observations und DiagnosticReports spezifisch für die Mikrobiologie sind. 
 
 Auch die genetischen Untersuchungen sind spezifisch für den mikrobiologischen Bereich und unterscheiden sich daher vom [KDS-Modul Molekulargenetischer Befundbericht](https://simplifier.net/medizininformatikinitiative-modulomics "KDS-Modul Molekulargenetischer Befundbericht").
 
