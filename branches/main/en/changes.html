@@ -384,7 +384,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>2027.0.0</td>
       <td>2026-12-18</td>
       <td>Content update</td>
-      <td>First stable version since 2025.0.2 and breaking against it; the new model has been built up since <code class="language-plaintext highlighter-rouge">2027.0.0-alpha.1</code>. Against the ballot, the ballot comments are incorporated: incubation duration and temperature in a new extension on the culture, normal flora reported through the identification, weakly positive as <code class="language-plaintext highlighter-rouge">Detected</code> with a semi-quantitative value, a semi-quantitative colony count linked to its organism, <code class="language-plaintext highlighter-rouge">Equivocal result</code> for virulence factors and resistance mechanisms, and several value sets extended. Terminology moves to LOINC 2.83 and the SNOMED CT German Edition 2026-11-15; the module depends on laborbefund, base and Meta <code class="language-plaintext highlighter-rouge">2027.0.0</code>. The CapabilityStatement gives every capability an expectation and takes the <code class="language-plaintext highlighter-rouge">interpretation</code> and titre searches from Meta. Three breaking changes, see below.</td>
+      <td>First stable version since 2025.0.2 and breaking against it; the new model has been built up since <code class="language-plaintext highlighter-rouge">2027.0.0-alpha.1</code>. Against the ballot, the ballot comments are incorporated: incubation duration and temperature in a new extension on the culture, normal flora reported through the identification, weakly positive as <code class="language-plaintext highlighter-rouge">Detected</code> with a semi-quantitative value, a semi-quantitative colony count linked to its organism, <code class="language-plaintext highlighter-rouge">Equivocal result</code> for virulence factors and resistance mechanisms, and several value sets extended. Terminology moves to LOINC 2.83 and the SNOMED CT German Edition 2026-11-15; the module depends on laborbefund <code class="language-plaintext highlighter-rouge">2027.0.1</code> and on base and Meta <code class="language-plaintext highlighter-rouge">2027.0.0</code>. The CapabilityStatement gives every capability an expectation and takes the <code class="language-plaintext highlighter-rouge">interpretation</code> and titre searches from Meta. Three breaking changes, see below.</td>
     </tr>
     <tr>
       <td>2027.0.0-ballot2</td>
@@ -848,8 +848,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">…kerndatensatz.laborbefund</code></td>
       <td>content updated</td>
       <td><code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code></td>
-      <td><code class="language-plaintext highlighter-rouge">2027.0.0</code></td>
-      <td>Inherited changes, see the profile rows above</td>
+      <td><code class="language-plaintext highlighter-rouge">2027.0.1</code></td>
+      <td>Inherited changes, see the profile rows above; 2027.0.1 changes only the CapabilityStatement of the laboratory module</td>
       <td>-</td>
     </tr>
     <tr>
@@ -880,7 +880,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">hl7.fhir.uv.ips</code></td>
       <td>removed/deprecated</td>
       <td>direct dependency <code class="language-plaintext highlighter-rouge">2.0.1</code></td>
-      <td>no longer direct; still comes in through laborbefund <code class="language-plaintext highlighter-rouge">2027.0.0</code></td>
+      <td>no longer direct; still comes in through laborbefund <code class="language-plaintext highlighter-rouge">2027.0.1</code></td>
       <td>none</td>
       <td>-</td>
     </tr>
@@ -2672,7 +2672,7 @@ The <code class="language-plaintext highlighter-rouge">category</code> represent
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 15:15:00 +0000">
+  <span title="2026-12-18 15:58:00 +0000">
     2026-12-18
   </span>
 

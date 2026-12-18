@@ -62,7 +62,7 @@ Komponenten aus Observationen wurden in dieser Version fachlich in separate Prof
 
 Dieses Modul ist Teil des MII-Kerndatensatzes; die weiteren KDS-Module und ihre Abhängigkeiten sind unter [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/) beschrieben.
 
-Dieses Modul baut auf dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/) auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer Befundbericht, Basis und Strukturdaten beschreibt die Seite [Anleitung für Implementierende](implementer-guidance.md).
+Dieses Modul baut auf dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/) auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer Befundbericht, Basis und Strukturdaten beschreibt die Seite [Anleitung für Implementierende](implementer-guidance.md).
 
 ### Impressum
 

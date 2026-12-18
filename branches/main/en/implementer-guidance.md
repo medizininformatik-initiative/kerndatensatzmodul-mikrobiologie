@@ -52,7 +52,7 @@ Four subjects are described separately for implementation:
 
 ### Context within the overall project - relations to other modules
 
-This KDS module is closely related to the [KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/), although all Observations and DiagnosticReports are specific to microbiology.
+This KDS module is closely related to the [KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/), although all Observations and DiagnosticReports are specific to microbiology.
 
 The genetic investigations are likewise specific to the microbiological domain and therefore differ from the [KDS module Molecular genetic report](https://simplifier.net/medizininformatikinitiative-modulomics).
 

@@ -71,7 +71,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/StructureDefinition-mii-pr-labor-laborbefund.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -79,7 +79,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininfo
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/StructureDefinition-mii-pr-labor-laborbefund.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -89,7 +89,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininfo
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/StructureDefinition-mii-pr-labor-laborbefund.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -99,7 +99,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininfo
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/StructureDefinition-mii-pr-labor-laborbefund.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
  
 

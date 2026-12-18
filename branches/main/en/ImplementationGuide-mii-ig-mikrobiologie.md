@@ -460,7 +460,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "id" : "de_medizininformatikinitiative_kerndatensatz_laborbefund",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.laborbefund",
-    "version" : "2027.0.0"
+    "version" : "2027.0.1"
   },
   {
     "id" : "hl7_fhir_uv_crmi",

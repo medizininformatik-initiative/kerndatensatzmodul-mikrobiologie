@@ -8,7 +8,7 @@ Das Modul **Mikrobiologie** fokussiert den Nachweis, die Charakterisierung und B
 
 Die Ergebnisse von Empfindlichkeitstests können sowohl gemäß den Definitionen des European Committee on Antimicrobial Susceptibility Testing ([EUCAST](https://www.eucast.org/)) als auch des Clinical & Laboratory Standards Institute ([CLSI](https://clsi.org/)) angegeben werden. Ein eigener DiagnosticReport fasst die Ergebnisse zusammen, die zu einem mikrobiologischen Befund gehören.
 
-Für alle Untersuchungen, die dieses Informationsmodell nicht abdeckt, kann das [KDS-Modul Labor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/de/) verwendet werden.
+Für alle Untersuchungen, die dieses Informationsmodell nicht abdeckt, kann das [KDS-Modul Labor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/) verwendet werden.
 
 Die ausführlich behandelten Themen haben eigene Seiten:
 
