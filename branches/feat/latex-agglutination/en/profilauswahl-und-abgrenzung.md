@@ -142,7 +142,7 @@ Whether an amount is present does not change the profile; the amount always goes
 | Is a predefined object visible under the microscope? | Specific microscopy | LOINC presence code with a stain or microscopy, e.g.`104404-9` | `Detected`/`Not detected` |
 | Is a predefined microorganism there, sought by culture? | Specific determination | LOINC culture test, e.g.`13316-5` | `Detected`/`Not detected` |
 | Is a resistance gene detectable? | Resistance mechanisms / determinants | LOINC determinant, e.g.`48813-0` | `Detected`/`Not detected` |
-| How susceptible is an identified isolate to a substance? | Susceptibility | LOINC`[Susceptibility]`, e.g.`29258-1` | MIC as`Quantity`, assessment in`interpretation`(S / I / R) |
+| How susceptible is an identified isolate to a substance? | Susceptibility | LOINC`[Susceptibility]`, e.g.`29258-1` | MIC as`Quantity`, assessment in`interpretation`(S / I / R); without a measured value, the category in`valueCodeableConcept` |
 | Which MRGN class does an identified Gram-negative isolate belong to? | MRGN class | `99780-9` | Classification value, e.g.`3MRGN`, or`keine-mrgn-klasse` |
 | Does a detected pathogen meet the criteria of a defined resistance category? | Resistance category status | `mrsa-status`,`vre-status`,`lre-status`,`lvre-status`(MII) | `Positive`/`Negative` |
 
