@@ -15,7 +15,7 @@ The microbiological report summarises investigations. All investigations share a
 <figcaption>Information model of the Microbiology module: report, the abstract investigation and the four families of investigation types.</figcaption>
 </figure>
 
-The diagram is vector graphics and scales without loss; its [source](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/images-source/mii-mikrobio-informationsmodell.plantuml) is in the repository.
+The diagram is vector graphics and scales without loss; its [source](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/input/images-source/mii-mikrobio-informationsmodell.plantuml) is in the repository.
 
 ### Investigation types
 
@@ -26,4 +26,4 @@ The individual investigation types with the investigation code used, the result 
 <figcaption>Investigation types in the Microbiology module, each with its investigation code, result and method.</figcaption>
 </figure>
 
-The diagram is vector graphics and scales without loss; its [source](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/images-source/mii-mikrobio-untersuchungsarten.plantuml) is in the repository.
+The diagram is vector graphics and scales without loss; its [source](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/input/images-source/mii-mikrobio-untersuchungsarten.plantuml) is in the repository.

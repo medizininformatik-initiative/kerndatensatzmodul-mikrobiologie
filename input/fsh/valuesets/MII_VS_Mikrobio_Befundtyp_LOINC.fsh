@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Befundtyp [LOINC]"
 Description: "Sepzalisierte Kodierung von mikrobiologischen Befunden"
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-27"
 * ^status = #active
 * ^immutable = false

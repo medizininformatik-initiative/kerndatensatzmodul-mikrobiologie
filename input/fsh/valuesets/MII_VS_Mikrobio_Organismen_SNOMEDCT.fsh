@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Organismen [SNOMED CT]"
 Description: "Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Erreger stammen kann. Wird nicht direkt gebunden, sondern in die Ergebnis-ValueSets der Bestimmung eingebunden."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-12-17"
 // Die neun Wurzeln folgen der ECL-Spalte des Blattes "Phenotypic

@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Allgemeine Bestimmung Ergebnis [SNOMED]"
 Description: "Ergebnis-ValueSet fuer die allgemeine Bestimmung: der identifizierte Mikroorganismus, die Normalflora, wenn nur sie gewachsen ist, oder das negative Ergebnis, wenn kein Erreger identifiziert wurde."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-12-17"
 * include codes from valueset MII_VS_Mikrobio_Organismen_SNOMEDCT

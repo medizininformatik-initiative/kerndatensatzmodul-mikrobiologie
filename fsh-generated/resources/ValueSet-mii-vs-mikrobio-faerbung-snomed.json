@@ -4,8 +4,22 @@
   "name": "MII_VS_Mikrobio_Faerbung_SNOMED",
   "id": "mii-vs-mikrobio-faerbung-snomed",
   "title": "MII VS Mikrobio Färbung [SNOMED]",
-  "description": "Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung oder Kinyounfärbung.",
+  "description": "Färbeverfahren der mikroskopischen Untersuchung, z. B. Gramfärbung, Ziehl-Neelsen- oder Auraminfärbung: die mikrobiologischen Färbungen unter 37926009 und weitere, die SNOMED CT nur unter 127790008 |Staining method| führt.",
   "url": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-faerbung-snomed",
+  "extension": [
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "code": "CC-BY-4.0",
+            "system": "http://hl7.org/fhir/spdx-license",
+            "display": "Creative Commons Attribution 4.0 International"
+          }
+        ]
+      }
+    }
+  ],
   "version": "2027.0.0",
   "experimental": false,
   "publisher": "Medizininformatik Initiative",
@@ -19,7 +33,7 @@
       ]
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "compose": {
     "include": [
       {
@@ -30,6 +44,76 @@
             "property": "concept",
             "op": "descendent-of",
             "value": "37926009"
+          }
+        ]
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
+        "concept": [
+          {
+            "code": "406979008",
+            "display": "Ziehl-Neelsen stain method"
+          },
+          {
+            "code": "406800009",
+            "display": "Auramine stain method"
+          },
+          {
+            "code": "406810000",
+            "display": "Auramine O stain method"
+          },
+          {
+            "code": "406809005",
+            "display": "Auramine G stain method"
+          },
+          {
+            "code": "77281003",
+            "display": "Calcofluor white stain"
+          },
+          {
+            "code": "117310008",
+            "display": "Grocott stain method"
+          },
+          {
+            "code": "104213005",
+            "display": "Methenamine silver nitrate stain method"
+          },
+          {
+            "code": "406896005",
+            "display": "Methylene blue stain method"
+          },
+          {
+            "code": "116997007",
+            "display": "Acridine orange stain method"
+          },
+          {
+            "code": "406932008",
+            "display": "Spore stain method"
+          },
+          {
+            "code": "406857004",
+            "display": "Flagellar stain method"
+          },
+          {
+            "code": "409867005",
+            "display": "Leifson Flagellar stain"
+          },
+          {
+            "code": "406793006",
+            "display": "Albert's stain method"
+          },
+          {
+            "code": "406794000",
+            "display": "Alcohol soluble nigrosine stain method"
+          },
+          {
+            "code": "406947004",
+            "display": "Water soluble nigrosine stain method"
+          },
+          {
+            "code": "117304008",
+            "display": "Iron hematoxylin stain method"
           }
         ]
       }

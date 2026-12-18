@@ -77,14 +77,22 @@ protein detected by lateral flow supports it exactly as a `mecA` gene found by
 PCR does. See
 [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.html).
 
+Its result is `S`, `I` or `R` from v3. `S` and `R` are the same codes as for a
+measured susceptibility, so that a query for `R` finds both. `I` stands for the
+middle level of three-level algorithms for antiviral genotypes such as ANRS or
+Rega; it is not the EUCAST `I`. `1306583007` is not offered, because the EUCAST
+`I` is defined by clinical breakpoints for a measured value, which a prediction
+does not have.
+
 The same boundary applies to the targeted detection of a resistant organism: an
 MRSA or VRE detection states which organism was found, not how susceptible it is,
 and belongs to the determination or culture profiles.
 
 ### Other assessments in this module
 
-`interpretation` is not limited to susceptibility. Colony counts carry a
-semiquantitative assessment of the measured value, and the avidity test carries
+`interpretation` is not limited to susceptibility. Colony counts carry an
+assessment of the measured value: a semi-quantitative value or, where a threshold
+decides as for a catheter tip (15 CFU per segment or more), `A`. The avidity test carries
 low, equivocal or high — `L` and `H` from the value set the parent binds, and for
 the middle the same SNOMED code this guide uses for a borderline finding
 elsewhere. The pattern is

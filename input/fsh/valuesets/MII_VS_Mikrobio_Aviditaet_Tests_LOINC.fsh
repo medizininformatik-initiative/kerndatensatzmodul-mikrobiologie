@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Aviditaet Tests [LOINC]"
 Description: "Tests-ValueSet für die Aviditätsbestimmung: LOINC-Codes für Aviditätstests einschließlich des Zielantigens."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-27"
 * ^status = #active
 * $loinc#52984-2 "Cytomegalovirus IgG Ab avidity [Ratio] in Serum or Plasma by Immunoassay"

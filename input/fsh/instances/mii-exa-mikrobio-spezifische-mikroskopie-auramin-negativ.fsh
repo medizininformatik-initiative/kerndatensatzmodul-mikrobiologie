@@ -2,6 +2,11 @@
 // Auraminfaerbung, Ergebnis "sf neg"). Die Faerbung steht im Code und zusaetzlich
 // in extension[faerbung]; ein Mikroskopieverfahren wird nicht berichtet.
 //
+// Faerbung 406800009 |Auramine stain method|, passend zur Methode Auramin von
+// 87243-2. Bis 2026-12-18 stand hier 104220003 |Rhodamine-auramine fluorochrome
+// stain method|; fuer Rhodamin-Auramin gibt es aber keinen ordinalen LOINC-Code,
+// sie gehoert in die Allgemeine Mikroskopie (676-7).
+//
 // Der Negativfall braucht keine Mengenkomponente: Was nicht nachgewiesen ist,
 // hat keine Menge.
 Instance: mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ
@@ -18,7 +23,7 @@ Description: "Auraminfärbung ohne Nachweis säurefester Stäbchen: der negative
 * category[observation-category].coding[0] = $observation-category#laboratory "Laboratory"
 * category[observation-category].coding[1] = $loinc#26436-6 "Laboratory studies (set)"
 * code = $loinc#87243-2 "Microscopic observation [Presence] in Specimen by Auramine fluorochrome stain"
-* extension[faerbung].valueCodeableConcept = $sct#104220003 "Rhodamine-auramine fluorochrome stain method"
+* extension[faerbung].valueCodeableConcept = $sct#406800009 "Auramine stain method"
 * subject = Reference(mii-exa-mikrobio-patient)
 * performer = Reference(mii-exa-mikrobio-labor)
 * effectiveDateTime = "2026-04-02T10:00:00+01:00"

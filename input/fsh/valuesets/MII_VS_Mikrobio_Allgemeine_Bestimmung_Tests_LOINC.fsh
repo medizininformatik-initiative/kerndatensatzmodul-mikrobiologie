@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC]"
 Description: "Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete Identifizierung eines Mikroorganismus. Bevorzugt wird 41852-5; die übrigen Codes sind gleichwertig zulässig, wo das Labor die Erregergruppe oder das Sequenzierziel im Code benennt."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-27"
 * ^status = #active
 // Aus dem EU-Datenmodell, Blatt "Phenotypic Identification" (EU-Zeilen). 41852-5

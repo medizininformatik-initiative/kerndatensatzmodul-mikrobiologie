@@ -87,7 +87,7 @@ For the description of the specimen we refer to [SpecimenCore](https://medizinin
 
 ### References
 
-The model is based on conventions agreed with the RKI, MIO42 and HL7 Europe and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).
+The model is based on conventions agreed with the RKI, MIO42 and the HL7 EU Lab Semantic Workgroup and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).
 
 It was produced with the involvement of domain representatives from the university hospitals and was discussed with a representative of the German Society for Hygiene and Microbiology.
 

@@ -7,7 +7,7 @@
 Diese Seite listet die ValueSets des Moduls **Mikrobiologie** (Namenskonvention
 `MII_VS_<Modul>_<Name>`). Jede Zeile nennt den Zweck; die Codes und die
 Expansion stehen hinter dem Link. Die zugrunde liegenden CodeSysteme sind auf der
-Seite [Code Systems](code-systems.html) beschrieben, allgemeine Hinweise zur
+Seite [CodeSysteme](code-systems.html) beschrieben, allgemeine Hinweise zur
 Verwendung von Codes unter
 [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html).
 

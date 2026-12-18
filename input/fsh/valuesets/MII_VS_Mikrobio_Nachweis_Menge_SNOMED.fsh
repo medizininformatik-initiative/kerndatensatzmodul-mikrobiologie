@@ -14,6 +14,7 @@ Title: "MII VS Mikrobio Nachweis Menge [SNOMED]"
 Description: "Semiquantitativer Wert eines Nachweises als geordnete Skala: gering, mäßig, hoch. Schwach positiv ist gering."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 * $sct#441614007 "Present one plus out of three plus"

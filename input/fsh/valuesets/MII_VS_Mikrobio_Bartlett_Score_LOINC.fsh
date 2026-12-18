@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Bartlett Score [LOINC]"
 Description: "Ergebnis-ValueSet für den Bartlett-Score: Punktkategorien von +3 bis -1, die das Verhältnis von Entzündungs- zu Epithelzellen und damit die Eignung einer Sputumprobe für die Kultur bewerten."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-11-27"
 * $loinc#LA21392-8 "+3 Active inflammation"

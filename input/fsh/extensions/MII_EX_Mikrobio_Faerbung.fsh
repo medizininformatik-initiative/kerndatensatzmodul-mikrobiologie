@@ -27,9 +27,10 @@
 Extension: MII_EX_Mikrobio_Faerbung
 Id: mii-ex-mikrobio-faerbung
 Title: "MII EX Mikrobio Färbung"
-Description: "Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination."
+Description: "Staining technique used for the microscopic examination: the SNOMED CT microbial stain methods below 37926009, as used by the HL7 EU Lab Semantic Workgroup, plus microbiological stains that SNOMED CT places only below 127790008 |Staining method|, such as Ziehl-Neelsen and auramine."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^context[0].type = #element
 * ^context[0].expression = "Observation"

@@ -4,86 +4,82 @@
 
 The example instances of this module, grouped by the profile they conform to.
 
-**[Allgemeine Bestimmung (Identifizierung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.html)**
-
-- [mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.html)
-- [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)
-- [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html)
-- [mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.html)
-- [mii-exa-mikrobio-workflow-urin-02-identifikation](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html)
-
-**[Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)**
-
-- [mii-exa-mikrobio-allgemeine-kultur](Observation-mii-exa-mikrobio-allgemeine-kultur.html)
-- [mii-exa-mikrobio-allgemeine-kultur-methodenneutral](Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html)
-- [mii-exa-mikrobio-workflow-urin-01-kultur](Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html)
-
-**[Allgemeine Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.html)**
-
-- [mii-exa-mikrobio-mikroskopie](Observation-mii-exa-mikrobio-mikroskopie.html)
-- [mii-exa-mikrobio-mikroskopie-gram-kokken-wenig](Observation-mii-exa-mikrobio-mikroskopie-gram-kokken-wenig.html)
-
-**[Antigen Antikoerper Quantitativ](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.html)**
+**[Antigen/antibody, quantitative](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.html)**
 
 - [mii-exa-mikrobio-antigen-antikoerper-quantitativ](Observation-mii-exa-mikrobio-antigen-antikoerper-quantitativ.html)
 
-**[Aviditaet](StructureDefinition-mii-pr-mikrobio-aviditaet.html)**
+**[Avidity](StructureDefinition-mii-pr-mikrobio-aviditaet.html)**
 
 - [mii-exa-mikrobio-aviditaet](Observation-mii-exa-mikrobio-aviditaet.html)
 
-**[Bartlett Score](StructureDefinition-mii-pr-mikrobio-bartlett-score.html)**
+**[Bartlett score](StructureDefinition-mii-pr-mikrobio-bartlett-score.html)**
 
 - [mii-exa-mikrobio-bartlett-score](Observation-mii-exa-mikrobio-bartlett-score.html)
 
-**[CT Wert](StructureDefinition-mii-pr-mikrobio-ct-wert.html)**
-
-- [mii-exa-mikrobio-ct-wert](Observation-mii-exa-mikrobio-ct-wert.html)
-
-**[Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.html)**
-
-- [mii-exa-mikrobio-diagnostic-report](DiagnosticReport-mii-exa-mikrobio-diagnostic-report.html)
-
-**[Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html)**
-
-- [mii-exa-mikrobio-empfindlichkeit](Observation-mii-exa-mikrobio-empfindlichkeit.html)
-- [mii-exa-mikrobio-empfindlichkeit-nur-kategorie](Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.html)
-- [mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.html)
-- [mii-exa-mikrobio-workflow-urin-04-piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html)
-- [mii-exa-mikrobio-workflow-urin-04-cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html)
-- [mii-exa-mikrobio-workflow-urin-04-ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html)
-- [mii-exa-mikrobio-workflow-urin-04-meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html)
-
-**[Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl.html)**
+**[Colony count](StructureDefinition-mii-pr-mikrobio-keimzahl.html)**
 
 - [mii-exa-mikrobio-keimzahl](Observation-mii-exa-mikrobio-keimzahl.html)
 - [mii-exa-mikrobio-keimzahl-katheterspitze](Observation-mii-exa-mikrobio-keimzahl-katheterspitze.html)
 - [mii-exa-mikrobio-keimzahl-semiquantitativ](Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.html)
 - [mii-exa-mikrobio-workflow-urin-03-keimzahl](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html)
 
-**[MRGN Klasse](StructureDefinition-mii-pr-mikrobio-mrgn-klasse.html)**
+**[Ct value](StructureDefinition-mii-pr-mikrobio-ct-wert.html)**
+
+- [mii-exa-mikrobio-ct-wert](Observation-mii-exa-mikrobio-ct-wert.html)
+
+**[General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html)**
+
+- [mii-exa-mikrobio-allgemeine-kultur](Observation-mii-exa-mikrobio-allgemeine-kultur.html)
+- [mii-exa-mikrobio-allgemeine-kultur-methodenneutral](Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.html)
+- [mii-exa-mikrobio-workflow-urin-01-kultur](Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html)
+
+**[General determination (identification)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.html)**
+
+- [mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.html)
+- [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html)
+- [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html)
+- [mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.html)
+- [mii-exa-mikrobio-workflow-urin-02-identifikation](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html)
+- [mii-exa-mikrobio-vre-negativ-identifikation](Observation-mii-exa-mikrobio-vre-negativ-identifikation.html)
+- [mii-exa-mikrobio-mrgn-negativ-identifikation](Observation-mii-exa-mikrobio-mrgn-negativ-identifikation.html)
+
+**[General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.html)**
+
+- [mii-exa-mikrobio-mikroskopie](Observation-mii-exa-mikrobio-mikroskopie.html)
+- [mii-exa-mikrobio-mikroskopie-gram-kokken-wenig](Observation-mii-exa-mikrobio-mikroskopie-gram-kokken-wenig.html)
+
+**[Microbiological report (DiagnosticReport)](StructureDefinition-mii-pr-mikrobio-diagnostic-report.html)**
+
+- [mii-exa-mikrobio-diagnostic-report](DiagnosticReport-mii-exa-mikrobio-diagnostic-report.html)
+
+**[Molecular pathogen load](StructureDefinition-mii-pr-mikrobio-molekulare-pathogenlast.html)**
+
+- [mii-exa-mikrobio-molekulare-pathogenlast](Observation-mii-exa-mikrobio-molekulare-pathogenlast.html)
+
+**[MRGN class](StructureDefinition-mii-pr-mikrobio-mrgn-klasse.html)**
 
 - [mii-exa-mikrobio-mrgn-klasse](Observation-mii-exa-mikrobio-mrgn-klasse.html)
 - [mii-exa-mikrobio-mrgn-klasse-negativ](Observation-mii-exa-mikrobio-mrgn-klasse-negativ.html)
 - [mii-exa-mikrobio-workflow-urin-05-mrgn-klasse](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html)
 
-**[Molekulare Pathogenlast](StructureDefinition-mii-pr-mikrobio-molekulare-pathogenlast.html)**
-
-- [mii-exa-mikrobio-molekulare-pathogenlast](Observation-mii-exa-mikrobio-molekulare-pathogenlast.html)
-
-**[Nugent Score](StructureDefinition-mii-pr-mikrobio-nugent-score.html)**
+**[Nugent score](StructureDefinition-mii-pr-mikrobio-nugent-score.html)**
 
 - [mii-exa-mikrobio-nugent-score](Observation-mii-exa-mikrobio-nugent-score.html)
 
-**[Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.html)**
+**[Predicted susceptibility](StructureDefinition-mii-pr-mikrobio-voraussichtliche-empfindlichkeit.html)**
+
+- [mii-exa-mikrobio-voraussichtliche-empfindlichkeit](Observation-mii-exa-mikrobio-voraussichtliche-empfindlichkeit.html)
+
+**[Resistance category status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.html)**
 
 - [mii-exa-mikrobio-resistenzkategorie-vre-negativ](Observation-mii-exa-mikrobio-resistenzkategorie-vre-negativ.html)
 - [mii-exa-mikrobio-resistenzkategorie-vre-positiv](Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.html)
 
-**[Resistenzmechanismen Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.html)**
+**[Resistance mechanisms / determinants](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.html)**
 
 - [mii-exa-mikrobio-resistenzmechanismen-determinanten](Observation-mii-exa-mikrobio-resistenzmechanismen-determinanten.html)
 
-**[Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html)**
+**[Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html)**
 
 - [mii-exa-mikrobio-spezifische-bestimmung](Observation-mii-exa-mikrobio-spezifische-bestimmung.html)
 - [mii-exa-mikrobio-spezifische-kultur](Observation-mii-exa-mikrobio-spezifische-kultur.html)
@@ -92,26 +88,38 @@ The example instances of this module, grouped by the profile they conform to.
 - [mii-exa-mikrobio-spezifische-bestimmung-influenza-positiv](Observation-mii-exa-mikrobio-spezifische-bestimmung-influenza-positiv.html)
 - [mii-exa-mikrobio-spezifische-bestimmung-vre-negativ](Observation-mii-exa-mikrobio-spezifische-bestimmung-vre-negativ.html)
 
-**[Spezifische Mikroskopie](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html)**
+**[Specific microscopy](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html)**
 
 - [mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ](Observation-mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ.html)
 - [mii-exa-mikrobio-spezifische-mikroskopie-kinyoun-zweiplus](Observation-mii-exa-mikrobio-spezifische-mikroskopie-kinyoun-zweiplus.html)
 - [mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld](Observation-mii-exa-mikrobio-spezifische-mikroskopie-leukozyten-gesichtsfeld.html)
 
-**[Titer](StructureDefinition-mii-pr-mikrobio-titer.html)**
+**[Susceptibility](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html)**
+
+- [mii-exa-mikrobio-empfindlichkeit](Observation-mii-exa-mikrobio-empfindlichkeit.html)
+- [mii-exa-mikrobio-empfindlichkeit-nur-kategorie](Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.html)
+- [mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.html)
+- [mii-exa-mikrobio-workflow-urin-04-piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html)
+- [mii-exa-mikrobio-workflow-urin-04-cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html)
+- [mii-exa-mikrobio-workflow-urin-04-ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html)
+- [mii-exa-mikrobio-workflow-urin-04-meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html)
+- [mii-exa-mikrobio-vre-negativ-vancomycin](Observation-mii-exa-mikrobio-vre-negativ-vancomycin.html)
+- [mii-exa-mikrobio-mrgn-negativ-piperacillin](Observation-mii-exa-mikrobio-mrgn-negativ-piperacillin.html)
+- [mii-exa-mikrobio-mrgn-negativ-cefotaxim](Observation-mii-exa-mikrobio-mrgn-negativ-cefotaxim.html)
+- [mii-exa-mikrobio-mrgn-negativ-ciprofloxacin](Observation-mii-exa-mikrobio-mrgn-negativ-ciprofloxacin.html)
+- [mii-exa-mikrobio-mrgn-negativ-meropenem](Observation-mii-exa-mikrobio-mrgn-negativ-meropenem.html)
+
+**[Titre](StructureDefinition-mii-pr-mikrobio-titer.html)**
 
 - [mii-exa-mikrobio-titer](Observation-mii-exa-mikrobio-titer.html)
 
-**[Virulenzfaktor](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.html)**
+**[Virulence factor](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.html)**
 
 - [mii-exa-mikrobio-virulenzfaktor](Observation-mii-exa-mikrobio-virulenzfaktor.html)
 
-**[Voraussichtliche Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-voraussichtliche-empfindlichkeit.html)**
-
-- [mii-exa-mikrobio-voraussichtliche-empfindlichkeit](Observation-mii-exa-mikrobio-voraussichtliche-empfindlichkeit.html)
-
 **Shared**
 
+- [mii-exa-mikrobio-labor](Organization-mii-exa-mikrobio-labor.html)
 - [mii-exa-mikrobio-patient](Patient-mii-exa-mikrobio-patient.html)
 - [mii-exa-mikrobio-probe](Specimen-mii-exa-mikrobio-probe.html)
 - [mii-exa-mikrobio-probe-katheterspitze](Specimen-mii-exa-mikrobio-probe-katheterspitze.html)

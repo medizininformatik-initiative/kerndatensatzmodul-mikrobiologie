@@ -9,8 +9,8 @@
 
 Dieser Abschnitt richtet sich an Sicherheits- und Datenschutz-Fachleute.
 Allgemeine Anforderungen stehen in der FHIR-Kernspezifikation —
-[Security & Privacy Module](https://build.fhir.org/secpriv-module.html) und die
-[Security-Checkliste](https://build.fhir.org/security.html). Diese Seite
+[Security & Privacy Module](https://hl7.org/fhir/R4/secpriv-module.html) und die
+[Security-Checkliste](https://hl7.org/fhir/R4/security.html). Diese Seite
 wiederholt sie nicht; sie verlinkt den übergreifenden Datenschutzrahmen und nennt,
 was **für dieses Modul spezifisch** ist.
 
@@ -56,6 +56,6 @@ Observations, denen dieses Gewicht nicht anzusehen ist.
 
 **Die IfSG-Meldepflicht läuft anderswo.** Ein Teil der hier abbildbaren Erreger
 ist nach dem Infektionsschutzgesetz meldepflichtig. Diese Pflicht wird über
-demis erfüllt; der Empfang dieser Ressourcen zu Forschungszwecken erfüllt sie
+DEMIS erfüllt; der Empfang dieser Ressourcen zu Forschungszwecken erfüllt sie
 weder noch ersetzt er sie. Dieses Modul definiert keinen Meldeworkflow und
 keinen Meldestatus.

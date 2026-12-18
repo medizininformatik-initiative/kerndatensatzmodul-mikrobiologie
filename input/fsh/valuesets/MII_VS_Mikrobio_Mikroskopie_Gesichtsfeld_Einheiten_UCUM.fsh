@@ -15,6 +15,7 @@ Title: "MII VS Mikrobio Mikroskopie Gesichtsfeld Einheiten [UCUM]"
 Description: "Einheiten für die Zählung je Gesichtsfeld in der Mengenkomponente der Mikroskopie."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 // Ohne Display, wie in den uebrigen UCUM-Listen dieses Moduls: Der Server gibt
 // als Display den Code selbst zurueck, und UCUM hat keine normierten Klartexte.

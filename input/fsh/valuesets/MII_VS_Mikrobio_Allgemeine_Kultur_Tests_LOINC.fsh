@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Allgemeine Kultur Tests [LOINC]"
 Description: "Tests-ValueSet für die allgemeine Kultur: LOINC-Codes für die ungerichtete kulturelle Untersuchung. Bevorzugt wird 11475-1, weil der Code das Verfahren selbst benennt; 41852-5 ist gleichwertig zulässig."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-11-27"
 * ^status = #active
 // Blatt "Culture General" der Fassung vom 2026-09-10: 41852-5 ist dort

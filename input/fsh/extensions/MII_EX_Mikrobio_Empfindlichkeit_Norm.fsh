@@ -5,6 +5,7 @@ Description: "Norm (EUCAST, CLSI, other) whose breakpoints a susceptibility cate
 * insert PR_CS_VS_Version
 * ^date = "2026-12-17"
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^context[0].type = #element
 * ^context[0].expression = "Observation.interpretation"

@@ -14,7 +14,7 @@ Der mikrobiologische Befund fasst Untersuchungen zusammen. Alle Untersuchungen t
 <figcaption>Informationsmodell des Moduls Mikrobiologie: Befund, die abstrakte Untersuchung und die vier Gruppen der Untersuchungsarten.</figcaption>
 </figure>
 
-Das Diagramm ist eine Vektorgrafik und skaliert verlustfrei; seine [Quelle](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/images-source/mii-mikrobio-informationsmodell.plantuml) liegt im Repository.
+Das Diagramm ist eine Vektorgrafik und skaliert verlustfrei; seine [Quelle](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/input/images-source/mii-mikrobio-informationsmodell.plantuml) liegt im Repository.
 
 ### Untersuchungsarten
 
@@ -25,4 +25,4 @@ Die einzelnen Untersuchungsarten mit dem jeweils verwendeten Untersuchungscode, 
 <figcaption>Untersuchungsarten im Modul Mikrobiologie, jeweils mit Untersuchungscode, Ergebnis und Verfahren.</figcaption>
 </figure>
 
-Das Diagramm ist eine Vektorgrafik und skaliert verlustfrei; seine [Quelle](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/main/input/images-source/mii-mikrobio-untersuchungsarten.plantuml) liegt im Repository.
+Das Diagramm ist eine Vektorgrafik und skaliert verlustfrei; seine [Quelle](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/blob/v2027.0.0/input/images-source/mii-mikrobio-untersuchungsarten.plantuml) liegt im Repository.

@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Antigen Antikoerper Quantitativ Einheiten [UCUM]"
 Description: "Einheiten-ValueSet für quantitative Antigen- und Antikörpertests (UCUM). Bindet Observation.valueQuantity.code."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 // LITER IST DER BEVORZUGTE NENNER. Das europaeische Whitepaper empfiehlt es im
 // Serologie-Kapitel: "The denominator for all units for concentrations in NPU

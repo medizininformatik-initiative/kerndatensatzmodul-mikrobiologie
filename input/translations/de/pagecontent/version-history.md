@@ -6,7 +6,7 @@
 
 Das Modul folgt der MII-Kalenderversionierung. Die hier veröffentlichte Version
 ist `2027.0.0`, das Release nach dem Ballot-Kandidaten `2027.0.0-ballot2`; die Änderungen im
-Einzelnen stehen im [Changelog](changes.html), die Abbildung des Schemas als
+Einzelnen stehen im [Änderungshistorie](changes.html), die Abbildung des Schemas als
 CRMI-Metadaten unter [Metadaten-Übersicht](metadata.html).
 
 Releases folgen dem

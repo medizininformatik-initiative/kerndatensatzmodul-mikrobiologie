@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Empfindlichkeit Einheiten [UCUM]"
 Description: "Einheiten-ValueSet für die phänotypische Empfindlichkeitstestung (UCUM): minimale Hemmkonzentration in mg/L oder Hemmhofdurchmesser in mm."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2023-03-02T00:00:00Z"
 * $ucum#ug/mL

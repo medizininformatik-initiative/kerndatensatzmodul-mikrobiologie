@@ -4,8 +4,22 @@
   "name": "MII_VS_Mikrobio_Allgemeine_Bestimmung_Methode_SNOMED",
   "id": "mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed",
   "title": "MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]",
-  "description": "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF.",
+  "description": "Methoden-ValueSet für die allgemeine Bestimmung: Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa MALDI-TOF, Mikroskopie oder Sequenzierung.",
   "url": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed",
+  "extension": [
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "code": "CC-BY-4.0",
+            "system": "http://hl7.org/fhir/spdx-license",
+            "display": "Creative Commons Attribution 4.0 International"
+          }
+        ]
+      }
+    }
+  ],
   "version": "2027.0.0",
   "experimental": false,
   "publisher": "Medizininformatik Initiative",
@@ -19,7 +33,7 @@
       ]
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "compose": {
     "include": [
       {

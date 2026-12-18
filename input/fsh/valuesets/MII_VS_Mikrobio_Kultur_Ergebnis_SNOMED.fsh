@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Kultur Ergebnis [SNOMED]"
 Description: "Ergebnis-ValueSet fuer die allgemeine Kultur: Wachstum, kein Wachstum oder ein nicht eindeutiges Ergebnis. Wie viel gewachsen ist, sagt nicht dieses ValueSet, sondern die Keimzahl. Ein unbestimmbares Ergebnis wird nicht ueber value[x], sondern ueber Observation.dataAbsentReason abgebildet."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 * ^status = #active
 * $sct#365698005 "Organism growth - finding"

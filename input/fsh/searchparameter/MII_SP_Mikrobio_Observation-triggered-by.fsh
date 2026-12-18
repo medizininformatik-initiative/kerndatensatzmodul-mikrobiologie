@@ -3,6 +3,7 @@ InstanceOf: SearchParameter
 Usage: #definition
 * insert Version
 * insert SP_Publisher
+* insert LicenseCodeableCCBY40Instance
 * url = "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by"
 * name = "MII_SP_Mikrobio_Observation_TriggeredBy"
 * status = #active

@@ -57,7 +57,7 @@ aus dem Paket `hl7.fhir.uv.xver-r5.r4` 0.1.0, die das R5-Element
 
 Das Modul bildet damit die Reflexkette ab: Eine Untersuchung hält fest, welche
 Untersuchung sie ausgelöst hat, mit `type = reflex`. Die Modellierung steht unter
-[FHIR-Profile - Modellierungshinweise](fhir-profile.html), die daraus entstehende
+[FHIR-Profile – Modellierungshinweise](fhir-profile.html), die daraus entstehende
 Kette unter
 [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.html). Der
 Suchparameter

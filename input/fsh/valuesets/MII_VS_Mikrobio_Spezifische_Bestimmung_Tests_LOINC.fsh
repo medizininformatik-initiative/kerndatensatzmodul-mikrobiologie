@@ -4,6 +4,7 @@ Title: "MII VS Mikrobio Spezifische Bestimmung Tests [LOINC]"
 Description: "Tests-ValueSet für die spezifische Bestimmung. Codes mit den Platzhaltern {Specimen} und {Molgen} (ab LOINC 2.83) werden postkoordiniert: das Material über Observation.specimen, die Methode über Observation.method."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-18"
 * ^status = #active
 // PROPERTY = LP6850-4 (Prid) liefert die "[Identifier]"-Terme (Scale Nom),

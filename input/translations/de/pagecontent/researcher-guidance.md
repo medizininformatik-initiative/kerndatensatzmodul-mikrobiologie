@@ -68,14 +68,14 @@ werden:
   bewertet wird und auf welcher Norm die Bewertung beruht. S, I und R sind
   zwischen Standorten nur vergleichbar, wenn das zugrunde liegende Regelwerk
   bekannt ist; deshalb wird es am Ergebnis mitgeführt.
-* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.html) — warum eine
+* [FHIR-Profile – Modellierungshinweise](fhir-profile.html) — warum eine
   ausgelöste Folgeuntersuchung mit `triggeredBy` und nicht mit `derivedFrom`
   verknüpft wird.
 * [Probe](probe.html) — woraus gemessen wurde und welches Modul diese
   Beschreibung führt.
 
 Eine Falle sei hier ausdrücklich genannt, weil sie an der einzelnen Ressource
-nicht zu sehen ist: Eine grobe mikroskopische Morphologie wie *grampositives
+nicht zu sehen ist: Eine grobe mikroskopische Morphologie wie *grampositiver
 Kokkus* ist in SNOMED CT ein Organismus-Code und damit auch Mitglied des
 Organismus-ValueSets, das die Identifizierung verwendet. Eine Abfrage „welche
 Organismen wurden identifiziert" muss deshalb über Profil oder Untersuchungscode

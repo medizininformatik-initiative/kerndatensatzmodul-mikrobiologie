@@ -25,6 +25,7 @@ Title: "MII EX Mikrobio Bebrütung"
 Description: "Incubation of a culture: how long and at which temperature it was incubated. Given on the culture Observation, because one specimen is often cultured several times under different conditions."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^status = #active
 * ^date = "2026-12-17"
 * ^context[0].type = #element

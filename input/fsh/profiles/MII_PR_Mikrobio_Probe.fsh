@@ -45,6 +45,7 @@ Title: "MII PR Mikrobio Probe"
 Description: "Probe beschreibt das mikrobiologisch untersuchte Material. Das Profil leitet von SpecimenCore des MII-Basismoduls ab und ergaenzt die Erwartungen der mikrobiologischen Diagnostik."
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
 * ^date = "2026-12-17"
 // Autor: SpecimenCore bringt seit base 2027.0.0 die CRMI-Metadaten des
 // Basismoduls mit, darunter dessen Autor. Hier gilt der Modulautor wie am IG
