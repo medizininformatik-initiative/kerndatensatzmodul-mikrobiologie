@@ -1,18 +1,6 @@
-# MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED]**
+# MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-spezifische-bestimmung-methode-snomed | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_VS_Mikrobio_Spezifische_Bestimmung_Methode_SNOMED |
-
- 
-Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay oder Agglutination. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahre
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-spezifische-bestimmung-methode-snomed",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-spezifische-bestimmung-methode-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Spezifische_Bestimmung_Methode_SNOMED",
   "title" : "MII VS Mikrobio Spezifische Bestimmung Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +62,7 @@ Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahre
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay oder Agglutination.",
+  "description" : "Methoden-ValueSet für die spezifische Bestimmung: Verfahren des zielgerichteten Erregernachweises, etwa Amplifikation, Immunoassay, Agglutination oder erregerspezifische Kultur.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -75,54 +73,58 @@ Methoden-ValueSet für die spezifische Bestimmung: nicht kulturbasierte Verfahre
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "703752003",
         "display" : "Organism specific culture"
       },
       {
         "code" : "702675006",
-        "display" : "Probe with target amplification technique (qualifier value)"
+        "display" : "Probe with target amplification"
       },
       {
         "code" : "258066000",
-        "display" : "Polymerase chain reaction technique (qualifier value)"
+        "display" : "Polymerase chain reaction technique"
       },
       {
         "code" : "1303992007",
-        "display" : "Digital polymerase chain reaction technique (qualifier value)"
+        "display" : "Digital polymerase chain reaction technique"
       },
       {
         "code" : "70601000052104",
-        "display" : "Real-time polymerase chain reaction technique (qualifier value)"
+        "display" : "Real-time polymerase chain reaction technique"
       },
       {
         "code" : "1303998006",
-        "display" : "Multiplex polymerase chain reaction technique (qualifier value)"
+        "display" : "Multiplex polymerase chain reaction technique"
       },
       {
         "code" : "1304048000",
-        "display" : "Transcription mediated amplification technique (qualifier value)"
+        "display" : "Transcription mediated amplification technique"
       },
       {
         "code" : "708104000",
-        "display" : "Agglutination technique (qualifier value)"
+        "display" : "Agglutination technique"
+      },
+      {
+        "code" : "703448004",
+        "display" : "Latex agglutination test"
       },
       {
         "code" : "726449005",
-        "display" : "Immunoassay technique (qualifier value)"
+        "display" : "Immunoassay technique"
       },
       {
         "code" : "703444002",
-        "display" : "Fluorescent immunoassay (qualifier value)"
+        "display" : "Immunofluorescence technique"
       },
       {
         "code" : "1259932009",
-        "display" : "Loop-mediated isothermal amplification technique (qualifier value)"
+        "display" : "Loop-mediated isothermal amplification technique"
       },
       {
         "code" : "1304162005",
-        "display" : "Nucleic acid sequencing technique (qualifier value)"
+        "display" : "Nucleic acid sequencing technique"
       }]
     }]
   }

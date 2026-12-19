@@ -1,18 +1,6 @@
-# MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC]**
+# MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Allgemeine_Bestimmung_Tests_LOINC |
-
- 
-Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete Identifizierung eines Mikroorganismus. Bevorzugt wird 41852-5; die übrigen Codes sind gleichwertig zulässig, wo das Labor die Erregergruppe oder das Sequenzierziel im Code benennt. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-tests-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Allgemeine_Bestimmung_Tests_LOINC",
   "title" : "MII VS Mikrobio Allgemeine Bestimmung Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-27",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,7 +73,7 @@ Tests-ValueSet für die allgemeine Bestimmung: LOINC-Codes für die ungerichtete
   "compose" : {
     "include" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "concept" : [{
         "code" : "41852-5",
         "display" : "Microorganism or agent identified in Specimen"

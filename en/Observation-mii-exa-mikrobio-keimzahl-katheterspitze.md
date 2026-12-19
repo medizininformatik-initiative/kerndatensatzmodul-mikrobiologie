@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Keimzahl Katheterspitze - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Keimzahl Katheterspitze**
+# MII EXA Mikrobio Keimzahl Katheterspitze - MII Implementation Guide Microbiology v2027.0.0
 
 ## Example Observation: MII EXA Mikrobio Keimzahl Katheterspitze
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl.md)
+Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/keimzahl-katheterspitze-1
 
@@ -26,7 +24,7 @@ Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: 32 CFU (Details: UCUM code[CFU] = '[CFU]')
 
@@ -45,7 +43,12 @@ Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-keimzahl-katheterspitze",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {
@@ -69,7 +72,7 @@ Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -83,7 +86,7 @@ Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "564-5",
       "display" : "Colony count [#] in Specimen by Visual count"
     }]
@@ -111,7 +114,7 @@ Profile: [MII PR Mikrobio Keimzahl](StructureDefinition-mii-pr-mikrobio-keimzahl
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "410681005",
       "display" : "Count of entities"
     }]

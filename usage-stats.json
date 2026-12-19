@@ -1,16 +1,33 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.mikrobiologie",
-  "version": "2027.0.0-ballot2",
+  "version": "2027.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [
     {
-      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy",
-      "title": "R5: Triggering observation(s) (new)",
+      "url": "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung",
+      "title": "MII EX Mikrobio Bebrütung",
       "types": [
-        "Reference",
+        "Duration",
+        "Range",
+        "string",
+        "Extension",
+        "Quantity",
+        "string",
+        "Extension",
+        "decimal",
         "code",
         "string",
+        "uri",
+        "code",
+        "Quantity",
+        "string",
+        "Extension",
+        "decimal",
+        "code",
+        "string",
+        "uri",
+        "code",
         "base64Binary",
         "boolean",
         "canonical",
@@ -168,7 +185,10 @@
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation": [
-      "CapabilityStatement.rest.resource"
+      "CapabilityStatement.rest.resource",
+      "CapabilityStatement.rest.resource.interaction",
+      "CapabilityStatement.rest.resource.searchParam",
+      "CapabilityStatement.rest.resource.supportedProfile"
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters": [
       "ImplementationGuide"
@@ -227,12 +247,10 @@
       "StructureDefinition.snapshot.element.type"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status": [
-      "StructureDefinition.snapshot.element"
+      "StructureDefinition.snapshot.element",
+      "ValueSet.compose.include.concept"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics": [
-      "StructureDefinition"
-    ],
-    "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg": [
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
@@ -242,9 +260,9 @@
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
       "ImplementationGuide.publisher",
+      "ImplementationGuide.title",
       "SearchParameter.publisher",
       "StructureDefinition.publisher",
-      "StructureDefinition.snapshot.element.binding.description",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
       "ValueSet.publisher"
@@ -255,19 +273,20 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
     "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft": [
       "Observation"
@@ -282,14 +301,21 @@
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen": [
       "Specimen.processing"
     ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level": [
+      "Specimen"
+    ],
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene": [
       "Specimen"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus": [
-      "Specimen"
-    ],
     "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "CodeSystem",
+      "SearchParameter",
+      "StructureDefinition",
+      "ValueSet"
+    ],
+    "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung": [
+      "Observation"
     ],
     "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm": [
       "Observation.interpretation",

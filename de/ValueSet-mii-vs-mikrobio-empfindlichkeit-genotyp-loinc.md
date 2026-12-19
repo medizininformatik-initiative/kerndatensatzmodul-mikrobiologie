@@ -1,18 +1,6 @@
-# MII VS Mikrobio Empfänglichkeit Genotyp [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Empfänglichkeit Genotyp [LOINC]**
+# MII VS Mikrobio Empfänglichkeit Genotyp [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Empfänglichkeit Genotyp [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-genotyp-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2023-03-02 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Empfaenglichkeit_Genotyp_LOINC |
-
- 
-Tests-ValueSet für die voraussichtliche Empfindlichkeit: LOINC-Codes für die aus dem Genotyp abgeleitete erwartete Wirksamkeit einer antimikrobiellen Substanz. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Tests-ValueSet für die voraussichtliche Empfindlichkeit: LOINC-Codes für die a
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-empfindlichkeit-genotyp-loinc",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-genotyp-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Empfaenglichkeit_Genotyp_LOINC",
   "title" : "MII VS Mikrobio Empfänglichkeit Genotyp [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-03-02T00:00:00Z",
+  "date" : "2026-11-27",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,7 +73,7 @@ Tests-ValueSet für die voraussichtliche Empfindlichkeit: LOINC-Codes für die a
   "compose" : {
     "include" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "filter" : [{
         "property" : "CLASS",
         "op" : "=",

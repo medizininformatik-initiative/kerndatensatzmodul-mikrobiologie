@@ -1,18 +1,6 @@
-# MII VS Mikrobio Resistenzmechanismen Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Resistenzmechanismen Methode [SNOMED]**
+# MII VS Mikrobio Resistenzmechanismen Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Resistenzmechanismen Methode [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-resistenzmechanismen-methode-snomed | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Resistenzmechanismen_Methode_SNOMED |
-
- 
-Methoden für den Nachweis von Resistenzmechanismen und Determinanten: molekulare, immunologische und funktionale Verfahren. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Methoden für den Nachweis von Resistenzmechanismen und Determinanten: molekular
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-resistenzmechanismen-methode-snomed",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-resistenzmechanismen-methode-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Resistenzmechanismen_Methode_SNOMED",
   "title" : "MII VS Mikrobio Resistenzmechanismen Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,74 +73,74 @@ Methoden für den Nachweis von Resistenzmechanismen und Determinanten: molekular
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "258066000",
-        "display" : "Polymerase chain reaction technique (qualifier value)"
+        "display" : "Polymerase chain reaction technique"
       },
       {
         "code" : "70601000052104",
-        "display" : "Real-time polymerase chain reaction technique (qualifier value)"
+        "display" : "Real-time polymerase chain reaction technique"
       },
       {
         "code" : "1303992007",
-        "display" : "Digital polymerase chain reaction technique (qualifier value)"
+        "display" : "Digital polymerase chain reaction technique"
       },
       {
         "code" : "1303998006",
-        "display" : "Multiplex polymerase chain reaction technique (qualifier value)"
+        "display" : "Multiplex polymerase chain reaction technique"
       },
       {
         "code" : "1304048000",
-        "display" : "Transcription mediated amplification technique (qualifier value)"
+        "display" : "Transcription mediated amplification technique"
       },
       {
         "code" : "1259932009",
-        "display" : "Loop-mediated isothermal amplification technique (qualifier value)"
+        "display" : "Loop-mediated isothermal amplification technique"
       },
       {
         "code" : "1304162005",
-        "display" : "Nucleic acid sequencing technique (qualifier value)"
+        "display" : "Nucleic acid sequencing technique"
       },
       {
         "code" : "726449005",
-        "display" : "Immunoassay technique (qualifier value)"
+        "display" : "Immunoassay technique"
       },
       {
         "code" : "708099001",
-        "display" : "Rapid immunoassay technique (qualifier value)"
+        "display" : "Rapid immunoassay"
       },
       {
         "code" : "703444002",
-        "display" : "Fluorescent immunoassay (qualifier value)"
+        "display" : "Immunofluorescence technique"
       },
       {
         "code" : "708104000",
-        "display" : "Agglutination technique (qualifier value)"
+        "display" : "Agglutination technique"
       },
       {
         "code" : "703458000",
-        "display" : "Neutralization method (qualifier value)"
+        "display" : "Neutralization method"
       },
       {
         "code" : "782518009",
-        "display" : "Modified carbapenem inactivation technique (qualifier value)"
+        "display" : "Modified carbapenem inactivation technique"
       },
       {
         "code" : "1303975003",
-        "display" : "Disk diffusion technique (qualifier value)"
+        "display" : "Disk diffusion technique"
       },
       {
         "code" : "703442003",
-        "display" : "Gradient strip susceptibility test technique (qualifier value)"
+        "display" : "Gradient strip susceptibility test"
       },
       {
         "code" : "260111000146108",
-        "display" : "Manual minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+        "display" : "Manual MIC (minimum inhibitory concentration) using microdilution technique"
       },
       {
         "code" : "260101000146106",
-        "display" : "Automated minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+        "display" : "Automated MIC (minimum inhibitory concentration) using microdilution technique"
       }]
     }]
   }

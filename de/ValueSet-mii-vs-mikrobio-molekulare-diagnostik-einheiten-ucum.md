@@ -1,18 +1,6 @@
-# MII VS Mikrobio Molekulare Diagnostik Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Molekulare Diagnostik Einheiten [UCUM]**
+# MII VS Mikrobio Molekulare Diagnostik Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Molekulare Diagnostik Einheiten [UCUM] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2023-03-02 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Molekulare_Diagnostik_Einheiten_UCUM |
-
- 
-Einheiten-ValueSet für die molekulare Pathogenlast (UCUM): Konzentrationsangaben wie Kopien pro Milliliter. 
 
  **References** 
 
@@ -24,7 +12,7 @@ Einheiten-ValueSet für die molekulare Pathogenlast (UCUM): Konzentrationsangabe
 
 ### Expansion
 
-No Expansion for this valueset (Unknown Code System)
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -38,8 +26,18 @@ No Expansion for this valueset (Unknown Code System)
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-molekulare-diagnostik-einheiten-ucum",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Molekulare_Diagnostik_Einheiten_UCUM",
   "title" : "MII VS Mikrobio Molekulare Diagnostik Einheiten [UCUM]",
   "status" : "active",

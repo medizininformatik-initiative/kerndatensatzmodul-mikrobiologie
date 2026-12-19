@@ -1,18 +1,6 @@
-# MII VS Mikrobio Susceptibility - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Susceptibility**
+# MII VS Mikrobio Susceptibility - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Susceptibility 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-susceptibility | *Version*:2027.0.0-ballot2 |
-| Active as of 2023-03-02 | *Computable Name*:MII_VS_Mikrobio_Susceptibility |
-
- 
-Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die Kategorien sensibel, intermediär, sensibel bei erhöhter Exposition, resistent und nicht sensibel. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die Kategor
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-susceptibility",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-susceptibility",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Susceptibility",
   "title" : "MII VS Mikrobio Susceptibility",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-03-02T00:00:00Z",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +62,7 @@ Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die Kategor
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die Kategorien sensibel, intermediär, sensibel bei erhöhter Exposition, resistent und nicht sensibel.",
+  "description" : "Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die EUCAST-Kategorien sensibel, sensibel bei erhöhter Exposition und resistent sowie die CLSI-Kategorien intermediär, sensibel dosisabhängig und nicht sensibel.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -99,7 +97,7 @@ Bewertungs-ValueSet für die phänotypische Empfindlichkeitstestung: die Kategor
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "1306583007",
         "display" : "I (Susceptible, increased exposure) EUCAST (European Committee on Antimicrobial Susceptibility Testing) category 2019"

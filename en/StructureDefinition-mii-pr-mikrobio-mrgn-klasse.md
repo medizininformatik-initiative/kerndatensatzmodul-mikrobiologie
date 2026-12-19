@@ -1,22 +1,10 @@
-# MII PR Mikrobio MRGN Klasse - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio MRGN Klasse**
+# MII PR Mikrobio MRGN Klasse - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio MRGN Klasse 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mrgn-klasse | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_MRGN_Klasse |
-
- 
-MRGN-Klasse beschreibt die Einstufung multiresistenter gramnegativer Erreger entsprechend der RKI-Kategorisierung. 
-
 MRGN class describes the classification of multi-resistant Gram-negative pathogens according to the RKI categorisation.
 
-The profile classifies an already identified Gram-negative isolate and is not a detection test. The negative result of a targeted pathogen detection is not represented here but via specific determination or specific culture. If the isolate was assessed on the basis of the susceptibility findings and cannot be assigned to any class, the value `keine-mrgn-klasse` is used - such a negative value is meaningful here because a concrete classification scheme exists.
+The profile classifies an already identified Gram-negative isolate and is not a detection test. The negative result of a targeted pathogen detection is not represented here but via specific determination, including targeted culture. If the isolate was assessed on the basis of the susceptibility findings and cannot be assigned to any class, the value `keine-mrgn-klasse` is used - such a negative value is meaningful here because a concrete classification scheme exists.
 
 MRGN is a genuine classification with its own scheme: the value is the concrete class.
 
@@ -24,7 +12,7 @@ MRGN is a genuine classification with its own scheme: the value is the concrete 
 
 ### Position in the diagnostic chain
 
-The MRGN classification stands at the end of the chain and is a derived statement: the susceptibility findings it was classified from are referenced through `Observation.derivedFrom`, and they should be given so that the basis of the classification remains traceable. `triggeredBy` is **not** used for this — the classification arises by clinical derivation and not as a triggered follow-up investigation. The same applies to [Resistance category status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md). [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) shows the chain as a whole.
+The MRGN classification stands at the end of the chain and is a derived statement. The basis is referenced through `derivedFrom`; where several organisms grew from one specimen this is required unless the same isolate specimen is referenced. `triggeredBy` is **not** used for this — the classification arises by clinical derivation and not as a triggered follow-up investigation. The same applies to [Resistance category status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md). [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) shows the chain as a whole.
 
 ### Examples
 
@@ -35,14 +23,14 @@ Example (minimal):
 **Usages:**
 
 * Refer to this Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md)
-* Examples for this Profile: [Observation/mii-exa-mikrobio-mrgn-klasse-negativ](Observation-mii-exa-mikrobio-mrgn-klasse-negativ.md) and [Observation/mii-exa-mikrobio-mrgn-klasse](Observation-mii-exa-mikrobio-mrgn-klasse.md)
+* Examples for this Profile: [Observation/mii-exa-mikrobio-mrgn-klasse-negativ](Observation-mii-exa-mikrobio-mrgn-klasse-negativ.md), [Observation/mii-exa-mikrobio-mrgn-klasse](Observation-mii-exa-mikrobio-mrgn-klasse.md) and [Observation/mii-exa-mikrobio-workflow-urin-05-mrgn-klasse](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.md)
 * CapabilityStatements using this Profile: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-pr-mikrobio-mrgn-klasse.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -184,12 +172,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mrgn-klasse",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_MRGN_Klasse",
   "title" : "MII PR Mikrobio MRGN Klasse",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -221,6 +209,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
   }],
   "purpose" : "Dieses Profil beschreibt die MRGN-Klasse.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -230,6 +243,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",
@@ -298,7 +323,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
       "id" : "Observation.value[x]:valueCodeableConcept",
       "path" : "Observation.value[x]",
       "sliceName" : "valueCodeableConcept",
-      "short" : "MRGN-Einstufung nach RKI. Wurde das identifizierte Isolat anhand der Empfindlichkeitsbefunde bewertet und ist keiner MRGN-Klasse zuzuordnen, wird 'Keine MRGN-Klasse' verwendet; dies ist vom negativen Ergebnis eines zielgerichteten Erregernachweises zu unterscheiden.",
+      "short" : "MRGN-Einstufung nach RKI. Wurde das identifizierte Isolat anhand der Empfindlichkeitsbefunde bewertet und ist keiner MRGN-Klasse zuzuordnen, wird 'Keine MRGN-Klasse' verwendet; dies ist vom negativen Ergebnis eines zielgerichteten Erregernachweises zu unterscheiden. 'Keine MRGN-Klasse' wird bevorzugt angegeben, ist aber keine Pflicht.",
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -327,7 +352,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     {
       "id" : "Observation.derivedFrom",
       "path" : "Observation.derivedFrom",
-      "short" : "Untersuchungen, aus denen die Einstufung abgeleitet wurde: die Empfindlichkeitsbefunde der bewerteten Substanzgruppen, gegebenenfalls zusammen mit der Erregeridentifikation. Diese Untersuchungen SOLLTEN angegeben werden, damit die Grundlage der Einstufung nachvollziehbar ist. Sie dürfen entfallen, wenn die Klasse unmittelbar aus einem bereits eingestuften Laborbefund übernommen wird.",
+      "short" : "Grundlagen der Einstufung: Empfindlichkeitsbefunde, ggf. die Identifizierung. Bei mehreren Erregern aus der Probe Pflicht, sofern specimen nicht auf dieselbe Isolat-Probe zeigt; sonst SOLLTEN sie angegeben werden. Dürfen entfallen, wenn die Klasse aus einem bereits eingestuften Befund übernommen wird.",
       "mustSupport" : true
     }]
   }

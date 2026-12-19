@@ -1,17 +1,6 @@
-# MII EX Mikrobio Empfindlichkeit Norm - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Mikrobio Empfindlichkeit Norm**
+# MII EX Mikrobio Empfindlichkeit Norm - MII Implementation Guide Microbiology v2027.0.0
 
 ## Extension: MII EX Mikrobio Empfindlichkeit Norm 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_EX_Mikrobio_Empfindlichkeit_Norm |
-
-Normative susceptibility interpretation metadata (system, version, category).
 
 **Context of Use**
 
@@ -20,14 +9,14 @@ Normative susceptibility interpretation metadata (system, version, category).
 **Usages:**
 
 * Use this Extension: [MII PR Mikrobio Empfindlichkeit](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md)
-* Examples for this Extension: [Observation/mii-exa-mikrobio-empfindlichkeit-nur-kategorie](Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.md), [Observation/mii-exa-mikrobio-empfindlichkeit](Observation-mii-exa-mikrobio-empfindlichkeit.md) and [Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)
+* Examples for this Extension: [Observation/mii-exa-mikrobio-empfindlichkeit-nur-kategorie](Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.md), [Observation/mii-exa-mikrobio-empfindlichkeit](Observation-mii-exa-mikrobio-empfindlichkeit.md), [Observation/mii-exa-mikrobio-mrgn-negativ-cefotaxim](Observation-mii-exa-mikrobio-mrgn-negativ-cefotaxim.md), [Observation/mii-exa-mikrobio-mrgn-negativ-ciprofloxacin](Observation-mii-exa-mikrobio-mrgn-negativ-ciprofloxacin.md)... Show 8 more, [Observation/mii-exa-mikrobio-mrgn-negativ-meropenem](Observation-mii-exa-mikrobio-mrgn-negativ-meropenem.md), [Observation/mii-exa-mikrobio-mrgn-negativ-piperacillin](Observation-mii-exa-mikrobio-mrgn-negativ-piperacillin.md), [Observation/mii-exa-mikrobio-vre-negativ-vancomycin](Observation-mii-exa-mikrobio-vre-negativ-vancomycin.md), [Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md), [Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md), [Observation/mii-exa-mikrobio-workflow-urin-04-meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md), [Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.md) and [Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)
 * Search Parameters using this Extension: [MII_SP_Mikrobio_NormKategorie](SearchParameter-mii-sp-mikrobio-interpretation.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.json)
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -41,13 +30,23 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-e
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mikrobio-empfindlichkeit-norm",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Mikrobio_Empfindlichkeit_Norm",
   "title" : "MII EX Mikrobio Empfindlichkeit Norm",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -69,7 +68,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-e
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Normative susceptibility interpretation metadata (system, version, category).",
+  "description" : "Norm (EUCAST, CLSI, other) whose breakpoints a susceptibility category rests on.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

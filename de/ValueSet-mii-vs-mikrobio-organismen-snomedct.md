@@ -1,18 +1,6 @@
-# MII VS Mikrobio Organismen [SNOMED CT] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Organismen [SNOMED CT]**
+# MII VS Mikrobio Organismen [SNOMED CT] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Organismen [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-organismen-snomedct | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2023-03-02 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Organismen_SNOMEDCT |
-
- 
-Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Erreger stammen kann. Wird nicht direkt gebunden, sondern in die Ergebnis-ValueSets der Bestimmung eingebunden. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-organismen-snomedct",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-organismen-snomedct",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Organismen_SNOMEDCT",
   "title" : "MII VS Mikrobio Organismen [SNOMED CT]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-03-02T00:00:00Z",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,7 +73,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -84,7 +82,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -93,7 +91,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -102,7 +100,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -111,7 +109,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -120,7 +118,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -129,7 +127,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -138,7 +136,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -147,7 +145,7 @@ Organismen-ValueSet: die SNOMED-CT-Hierarchien, aus denen ein identifizierter Er
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

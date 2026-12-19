@@ -1,18 +1,6 @@
-# MII PR Mikrobio Spezifische Mikroskopie - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Spezifische Mikroskopie**
+# MII PR Mikrobio Spezifische Mikroskopie - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Spezifische Mikroskopie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_Spezifische_Mikroskopie |
-
- 
-Spezifische Mikroskopie beschreibt den mikroskopischen Nachweis eines im Untersuchungscode benannten Objekts — etwa säurefester Stäbchen oder von Leukozyten — mit der semiquantitativen Stufe als Ergebnis. 
 
 Specific microscopy describes the microscopic detection of an object named in the test code — acid-fast bacilli, leukocytes, clue cells. The result is whether it was detected; how much of it was seen is stated alongside, in a component.
 
@@ -28,19 +16,19 @@ Both halves are microscopy; what separates them is the question and the type of 
 
 LOINC usually mirrors that distinction in the scale — nominal where the answer is the object, ordinal where it is a presence — but not reliably. For some stains only the nominal form exists: rhodamine-auramine has no ordinal code at all. Such a finding belongs in general microscopy even though the stain is targeted, because the answer is then the object seen. The scale follows the distinction; it does not define it.
 
-Both profiles answer `Detected` / `Not detected`, and they stay apart for the subject they speak about: [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) names a pathogen species, this one a microscopically visible object — host cells, a morphological form, a parasite — and carries the amount in which it was seen.
+Like [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md), this profile answers `Detected` / `Not detected`; the technique separates the two. Whatever is recognised under the microscope, stained or by light microscopy, belongs here, even when the code names a pathogen. Molecular, immunological (including immunofluorescence) and biochemical techniques and targeted culture belong to specific determination. Why microscopy is the exception to the method-neutral model is explained under [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md#own-profile).
 
 ### Staining
 
-The codes of this profile usually name the stain themselves, and it is given in `extension[faerbung]` all the same — that is where a consumer reads it, whichever code the laboratory chose, and where the concrete variant appears when the code names only the class ("Acid fast stain" against Kinyoun). Where it belongs is [ballot question 2](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#ballot-question-2).
+The codes of this profile usually name the stain themselves, and it is given in `extension[faerbung]` all the same — that is where a consumer reads it, whichever code the laboratory chose, and where the concrete variant appears when the code names only the class ("Acid fast stain" against Kinyoun). Why it sits on the Observation and not on the specimen is explained under [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#staining-observation).
 
 ### The amount
 
-The amount goes into `component[menge]`, not into `value[x]`: the test code asks whether the object is there — `72357-7` and `87243-2` are `PrThr` codes, "presence or threshold" — and the grade qualifies that answer rather than replacing it. It is not an `Observation.interpretation` either, which carries a clinical assessment and not a quantity.
+The amount goes into `component[menge]`, not into `value[x]`: the test code asks whether the object is there — `72357-7` and `87243-2` are `PrThr` codes, "presence or threshold" — and the semi-quantitative value qualifies that answer rather than replacing it. It is not an `Observation.interpretation` either, which carries a clinical assessment and not a quantity.
 
-The component takes three answer forms, because a laboratory reports the same analyte in two of them: the semiquantitative grade, a count per high power field as `Quantity`, and such a count as an interval in a `Range`. Its code and its value set are shared with [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md), where [ballot question 5](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#ballot-question-4) asks whether sites can process it.
+The component takes three answer forms, because a laboratory reports the same analyte in two of them: the semi-quantitative value, a count per field of view (`/[HPF]` or `/[LPF]`) as `Quantity`, and such a count as an interval in a `Range`. Its code and its value set are shared with [General microscopy](StructureDefinition-mii-pr-mikrobio-mikroskopie.md).
 
-The grades come from a German laboratory's real result catalogue and span two SNOMED axes: `441614007` / `441517005` / `441521003` are presence findings below `52101004 |Present|`, while `Few`, `Moderate number`, `Numerous` and `Scanty` are degree and number descriptors. Which of the two families should be preferred is still open with the European working group.
+The semi-quantitative values come from a German laboratory's real result catalogue and span two SNOMED axes: `441614007` / `441517005` / `441521003` are presence findings below `52101004 |Present|`, while `Few`, `Moderate number`, `Numerous` and `Scanty` are degree and number descriptors. Which of the two families should be preferred is still open with the HL7 EU Lab Semantic Workgroup.
 
 ### Examples
 
@@ -48,7 +36,7 @@ Acid-fast bacilli not detected:
 
 [mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ](Observation-mii-exa-mikrobio-spezifische-mikroskopie-auramin-negativ.md)
 
-Acid-fast bacilli detected, at grade two of three:
+Acid-fast bacilli detected, ++ of +++:
 
 [mii-exa-mikrobio-spezifische-mikroskopie-kinyoun-zweiplus](Observation-mii-exa-mikrobio-spezifische-mikroskopie-kinyoun-zweiplus.md)
 
@@ -62,7 +50,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -204,12 +192,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Spezifische_Mikroskopie",
   "title" : "MII PR Mikrobio Spezifische Mikroskopie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -231,7 +219,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Spezifische Mikroskopie beschreibt den mikroskopischen Nachweis eines im Untersuchungscode benannten Objekts — etwa säurefester Stäbchen oder von Leukozyten — mit der semiquantitativen Stufe als Ergebnis.",
+  "description" : "Spezifische Mikroskopie beschreibt den mikroskopischen Nachweis eines im Untersuchungscode benannten Objekts — etwa säurefester Stäbchen oder von Leukozyten — mit dem Nachweis als Ergebnis und der Menge als semiquantitativem Wert.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -241,6 +229,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
   }],
   "purpose" : "Dieses Profil beschreibt die zielgerichtete Mikroskopie, bei der das gesuchte Objekt im Untersuchungscode steht und das Ergebnis der Nachweis oder Ausschluss dieses Objekts ist; wie viel davon gesehen wurde, steht in der Mengenkomponente.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -250,6 +263,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",
@@ -381,7 +406,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
       "path" : "Observation.component",
       "sliceName" : "menge",
       "short" : "Semiquantitative Menge oder Zaehlung des berichteten Befunds",
-      "definition" : "Wie viel des Befunds gesehen wurde: als semiquantitative Stufe, als Zaehlung je Gesichtsfeld oder als Intervall einer solchen Zaehlung.",
+      "definition" : "Wie viel des Befunds gesehen wurde: als semiquantitativer Wert, als Zaehlung je Gesichtsfeld oder als Intervall einer solchen Zaehlung.",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
@@ -421,7 +446,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-s
       "id" : "Observation.component:menge.value[x]:valueCodeableConcept",
       "path" : "Observation.component.value[x]",
       "sliceName" : "valueCodeableConcept",
-      "short" : "Semiquantitative Stufe, z. B. 'Few' oder 'Present two plus out of three plus'.",
+      "short" : "Semiquantitativer Wert, z. B. 'Few' oder 'Present two plus out of three plus'.",
       "min" : 0,
       "max" : "1",
       "type" : [{

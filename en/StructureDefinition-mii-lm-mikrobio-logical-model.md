@@ -1,18 +1,6 @@
-# MII LM Mikrobio Befund - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Mikrobio Befund**
+# MII LM Mikrobio Befund - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logical Model: MII LM Mikrobio Befund 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_LM_Mikrobio_Befund |
-
- 
-Logical Model des mikrobiologischen Befunds für die grafische Darstellung des Mikrobiologie-Datenmodells 2027 [DE] 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -36,13 +24,23 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-l
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-mikrobio-logical-model",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Befund",
   "title" : "MII LM Mikrobio Befund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -164,12 +162,23 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-l
       }]
     },
     {
+      "id" : "mii-lm-mikrobio-logical-model-de.Beurteilung",
+      "path" : "mii-lm-mikrobio-logical-model-de.Beurteilung",
+      "short" : "Beurteilung",
+      "definition" : "Zusammenfassende Beurteilung des Labors im Freitext, etwa wenn sich die Aussage erst aus mehreren Einzelergebnissen ergibt.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }]
+    },
+    {
       "id" : "mii-lm-mikrobio-logical-model-de.Anforderung",
       "path" : "mii-lm-mikrobio-logical-model-de.Anforderung",
       "short" : "Anforderung",
-      "definition" : "Zugrunde liegende Laboranforderung.",
-      "min" : 0,
-      "max" : "1",
+      "definition" : "Zugrunde liegende Laboranforderung; ein Befund kann mehrere Anforderungen zusammenfassen.",
+      "min" : 1,
+      "max" : "*",
       "type" : [{
         "code" : "Reference",
         "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/ServiceRequest"]

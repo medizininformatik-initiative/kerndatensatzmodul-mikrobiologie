@@ -1,18 +1,6 @@
-# MII VS Mikrobio Empfindlichkeit Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Empfindlichkeit Methode [SNOMED]**
+# MII VS Mikrobio Empfindlichkeit Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Empfindlichkeit Methode [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-methode-snomed | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_VS_Mikrobio_Empfindlichkeit_Methode_SNOMED |
-
- 
-Methoden-ValueSet für die phänotypische Empfindlichkeitstestung: die Verfahren, mit denen eine minimale Hemmkonzentration oder ein Hemmhofdurchmesser gemessen wird. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Methoden-ValueSet für die phänotypische Empfindlichkeitstestung: die Verfahren
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-empfindlichkeit-methode-snomed",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-methode-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Empfindlichkeit_Methode_SNOMED",
   "title" : "MII VS Mikrobio Empfindlichkeit Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,26 +73,26 @@ Methoden-ValueSet für die phänotypische Empfindlichkeitstestung: die Verfahren
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "263696007",
-        "display" : "Broth dilution (qualifier value)"
+        "display" : "Broth dilution"
       },
       {
         "code" : "1303975003",
-        "display" : "Disk diffusion technique (qualifier value)"
+        "display" : "Disk diffusion technique"
       },
       {
         "code" : "703442003",
-        "display" : "Gradient strip susceptibility test technique (qualifier value)"
+        "display" : "Gradient strip susceptibility test"
       },
       {
         "code" : "260111000146108",
-        "display" : "Manual minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+        "display" : "Manual MIC (minimum inhibitory concentration) using microdilution technique"
       },
       {
         "code" : "260101000146106",
-        "display" : "Automated minimum inhibitory concentration microdilution susceptibility test technique (qualifier value)"
+        "display" : "Automated MIC (minimum inhibitory concentration) using microdilution technique"
       }]
     }]
   }

@@ -1,18 +1,6 @@
-# MII LM Mikrobio Untersuchungsarten - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Mikrobio Untersuchungsarten**
+# MII LM Mikrobio Untersuchungsarten - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logical Model: MII LM Mikrobio Untersuchungsarten 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchungsarten | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_LM_Mikrobio_Untersuchungsarten |
-
- 
-Fachliche Ausprägungen der mikrobiologischen Untersuchung für die grafische Darstellung des Mikrobiologie-Datenmodells 2027 [DE] 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -37,16 +25,26 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-mikrobio-untersuchungsarten",
   "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics",
     "valueCode" : "can-be-target"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchungsarten",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Untersuchungsarten",
   "title" : "MII LM Mikrobio Untersuchungsarten",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -115,7 +113,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Untersuchungscode",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Untersuchungscode",
       "short" : "Untersuchungscode",
-      "definition" : "Kodierung der Untersuchung; hier fest: Nachweis eines Mikroorganismus mittels Kultur (LOINC).",
+      "definition" : "Kodierung der Untersuchung (LOINC), bevorzugt 11475-1.",
       "min" : 1,
       "max" : "1",
       "type" : [{
@@ -142,6 +140,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungsdauer",
+      "short" : "Bebrütungsdauer",
+      "definition" : "Wie lange die Kultur bebrütet wurde (UCUM); bei kein Wachstum die Dauer, nach der nichts gewachsen ist.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineKultur.Bebruetungstemperatur",
+      "short" : "Bebrütungstemperatur",
+      "definition" : "Bei welcher Temperatur die Kultur bebrütet wurde, in Grad Celsius (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
       }]
     },
     {
@@ -181,7 +201,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie.Menge[x]",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie.Menge[x]",
       "short" : "Menge",
-      "definition" : "Wie viel des berichteten Befunds gesehen wurde: als semiquantitative Stufe (SNOMED CT) oder als Zählung je Gesichtsfeld (UCUM).",
+      "definition" : "Wie viel des berichteten Befunds gesehen wurde: als semiquantitativer Wert (SNOMED CT) oder als Zählung je Gesichtsfeld (UCUM).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -195,10 +215,21 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       }]
     },
     {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie.Faerbung",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie.Faerbung",
+      "short" : "Färbung",
+      "definition" : "Eingesetzte Färbetechnik (SNOMED CT), auch wenn der Untersuchungscode sie nennt.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
       "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie.Untersuchungsmethode",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.AllgemeineMikroskopie.Untersuchungsmethode",
       "short" : "Untersuchungsmethode",
-      "definition" : "Eingesetztes mikroskopisches Verfahren (SNOMED CT). Die Färbetechnik wird daneben angegeben.",
+      "definition" : "Eingesetztes mikroskopisches Verfahren (SNOMED CT). Die Färbetechnik steht im Element Färbung.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -242,7 +273,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.SpezifischeMikroskopie.Menge[x]",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.SpezifischeMikroskopie.Menge[x]",
       "short" : "Menge",
-      "definition" : "Wie viel des nachgewiesenen Objekts gesehen wurde: als semiquantitative Stufe (SNOMED CT) oder als Zählung je Gesichtsfeld (UCUM).",
+      "definition" : "Wie viel des nachgewiesenen Objekts gesehen wurde: als semiquantitativer Wert (SNOMED CT) oder als Zählung je Gesichtsfeld (UCUM).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -253,6 +284,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       },
       {
         "code" : "Range"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.SpezifischeMikroskopie.Faerbung",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.SpezifischeMikroskopie.Faerbung",
+      "short" : "Färbung",
+      "definition" : "Eingesetzte Färbetechnik (SNOMED CT), auch wenn der Untersuchungscode sie nennt.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
       }]
     },
     {
@@ -358,7 +400,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Keimzahl",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Keimzahl",
       "short" : "Keimzahl",
-      "definition" : "Quantitative Bestimmung lebensfähiger Mikroorganismen in einer Probe als koloniebildende Einheiten pro Volumen oder Masse.",
+      "definition" : "Bestimmung lebensfähiger Mikroorganismen eines Erregers in einer Probe: gezählt als koloniebildende Einheiten je Volumen, je Masse oder je Probe, oder als semiquantitativer Wert.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -377,14 +419,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       }]
     },
     {
-      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Keimzahl.Ergebnis",
-      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Keimzahl.Ergebnis",
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Keimzahl.Ergebnis[x]",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Keimzahl.Ergebnis[x]",
       "short" : "Ergebnis",
-      "definition" : "Gemessene Keimzahl mit Einheit, z. B. KBE/mL (UCUM).",
+      "definition" : "Gezählte Keimzahl mit Einheit, z. B. KBE/mL (UCUM), oder der semiquantitative Wert, wenn nicht gezählt wurde (SNOMED CT).",
       "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "Quantity"
+      },
+      {
+        "code" : "CodeableConcept"
       }]
     },
     {
@@ -479,6 +524,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       }]
     },
     {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Empfindlichkeit.Untersuchungsmethode",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Kultur.Empfindlichkeit.Untersuchungsmethode",
+      "short" : "Untersuchungsmethode",
+      "definition" : "Eingesetztes Testverfahren, z. B. Mikrodilution oder Agardiffusion (SNOMED CT).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
       "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung",
       "short" : "Bestimmung",
@@ -504,7 +560,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Untersuchungscode",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Untersuchungscode",
       "short" : "Untersuchungscode",
-      "definition" : "Kodierung der Untersuchung; hier fest: Nachweis eines Mikroorganismus oder Agens in der Probe (LOINC).",
+      "definition" : "Kodierung der Untersuchung (LOINC), bevorzugt 41852-5.",
       "min" : 1,
       "max" : "1",
       "type" : [{
@@ -515,7 +571,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Ergebnis",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Ergebnis",
       "short" : "Ergebnis",
-      "definition" : "Identifizierter Mikroorganismus bzw. identifiziertes Agens (SNOMED CT).",
+      "definition" : "Identifizierter Mikroorganismus bzw. identifiziertes Agens, Normalflora, wenn nur sie gewachsen ist, oder nicht nachgewiesen (SNOMED CT).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -531,6 +587,46 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.BewertungNormalflora",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.BewertungNormalflora",
+      "short" : "Bewertung als Normalflora",
+      "definition" : "Normalflora (SNOMED CT 23506009), wenn das Labor das Ergebnis als Normalflora bewertet.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Menge[x]",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.Menge[x]",
+      "short" : "Menge",
+      "definition" : "Nur bei mikroskopischer Identifizierung: wie viel des identifizierten Erregers gesehen wurde, als semiquantitativer Wert oder Zählung.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      },
+      {
+        "code" : "Quantity"
+      },
+      {
+        "code" : "Range"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.ZugehoerigeKeimzahl",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.AllgemeineBestimmung.ZugehoerigeKeimzahl",
+      "short" : "Zugehörige Keimzahl",
+      "definition" : "Keimzahl des identifizierten Erregers, als eigene Untersuchung geführt.",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung"]
       }]
     },
     {
@@ -567,6 +663,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       }]
     },
     {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Menge",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Menge",
+      "short" : "Menge",
+      "definition" : "Semiquantitativer Wert eines Nachweises: gering, mäßig oder hoch (SNOMED CT); schwach positiv ist gering.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
       "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Untersuchungsmethode",
       "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Untersuchungsmethode",
       "short" : "Untersuchungsmethode",
@@ -575,6 +682,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungsdauer",
+      "short" : "Bebrütungsdauer",
+      "definition" : "Nur bei kulturellem Nachweis: wie lange bebrütet wurde (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.Bestimmung.SpezifischeBestimmung.Bebruetungstemperatur",
+      "short" : "Bebrütungstemperatur",
+      "definition" : "Nur bei kulturellem Nachweis: bei welcher Temperatur bebrütet wurde, in Grad Celsius (UCUM).",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
       }]
     },
     {
@@ -670,7 +799,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.Virulenzfaktor.Ergebnis",
       "path" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.Virulenzfaktor.Ergebnis",
       "short" : "Ergebnis",
-      "definition" : "Nachgewiesen oder nicht nachgewiesen (SNOMED CT).",
+      "definition" : "Nachgewiesen, nicht nachgewiesen oder nicht eindeutig (SNOMED CT).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -703,7 +832,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.ResistenzmechanismenDeterminanten.Ergebnis",
       "path" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.ResistenzmechanismenDeterminanten.Ergebnis",
       "short" : "Ergebnis",
-      "definition" : "Nachgewiesen oder nicht nachgewiesen (SNOMED CT).",
+      "definition" : "Nachgewiesen, nicht nachgewiesen oder nicht eindeutig (SNOMED CT).",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -755,10 +884,22 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       }]
     },
     {
+      "id" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.MRGNKlasse.Grundlage",
+      "path" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.MRGNKlasse.Grundlage",
+      "short" : "Grundlage",
+      "definition" : "Untersuchungen, aus denen die Einstufung abgeleitet wurde: Empfindlichkeit, ggf. Identifikation.",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung"]
+      }]
+    },
+    {
       "id" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.VoraussichtlicheEmpfindlichkeit",
       "path" : "mii-lm-mikrobio-untersuchungsarten.WeitereEigenschaften.VoraussichtlicheEmpfindlichkeit",
       "short" : "Voraussichtliche Empfindlichkeit",
-      "definition" : "Aus genotypischen Nachweisen abgeleitete erwartete Empfindlichkeit oder Resistenz gegenüber antimikrobiellen Substanzen.",
+      "definition" : "Aus dem Nachweis von Resistenzmechanismen, Genen oder Proteinen abgeleitete erwartete Empfindlichkeit oder Resistenz gegenüber antimikrobiellen Substanzen.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -828,7 +969,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "min" : 0,
       "max" : "*",
       "type" : [{
-        "code" : "BackboneElement"
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung"]
       }]
     },
     {

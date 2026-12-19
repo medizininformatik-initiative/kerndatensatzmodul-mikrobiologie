@@ -4,15 +4,24 @@
   <id value="mii-vs-mikrobio-ct-wert-loinc"/>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-ct-wert-loinc</b></p><a name="mii-vs-mikrobio-ct-wert-loinc"> </a><a name="hcmii-vs-mikrobio-ct-wert-loinc"> </a><ul><li>Include codes from<a href="http://loinc.org"><code>http://loinc.org</code></a><span title="Version is explicitly stated to be 2.82"> version &#x1F4CD;2.82</span> where PROPERTY  = LP188772-0 (ThreshNum), CLASS  = LP7819-8 (MICRO) and STATUS  = ACTIVE</li></ul></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-ct-wert-loinc</b></p><a name="mii-vs-mikrobio-ct-wert-loinc"> </a><a name="hcmii-vs-mikrobio-ct-wert-loinc"> </a><ul><li>Include codes from<a href="http://loinc.org"><code>http://loinc.org</code></a><span title="Version is explicitly stated to be 2.83"> version &#x1F4CD;2.83</span> where PROPERTY  = LP188772-0 (ThreshNum), CLASS  = LP7819-8 (MICRO) and STATUS  = ACTIVE</li></ul></div>
   </text>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://hl7.org/fhir/spdx-license"/>
+        <code value="CC-BY-4.0"/>
+        <display value="Creative Commons Attribution 4.0 International"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-ct-wert-loinc"/>
-  <version value="2027.0.0-ballot2"/>
+  <version value="2027.0.0"/>
   <name value="MII_VS_Mikrobio_CT_Wert_LOINC"/>
   <title value="MII VS Mikrobio CT Wert [LOINC]"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-14T18:28:36+00:00"/>
+  <date value="2026-11-27"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -32,7 +41,7 @@
   <compose>
     <include>
       <system value="http://loinc.org"/>
-      <version value="2.82"/>
+      <version value="2.83"/>
       <filter>
         <property value="PROPERTY"/>
         <op value="="/>

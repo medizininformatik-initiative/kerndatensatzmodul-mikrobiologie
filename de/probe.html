@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Probe - MII Implementation Guide Microbiology v2027.0.0-ballot2</title>
+    <title>Probe - MII Implementation Guide Microbiology v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.7"}
     h3,h4,h5,h6{--heading-prefix:"2.7"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
-          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Microbiology</span>
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Mikrobiologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot2 - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -174,7 +177,7 @@
      Keep the href targets IDENTICAL to the source menu; translate only labels.
      Structure notes (OPTIONAL entries, link-only entries, the interim
      meta-wiki links) are documented in the source menu's header and in
-     docs/page-structure.md / docs/optional-pages.md. -->
+     mii-kds-module-template/docs/page-structure.md and docs/optional-pages.md. -->
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
   <li><a href="index.html">Startseite</a></li>
   <li class="dropdown">
@@ -245,18 +248,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/probe.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/probe.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -267,7 +272,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='guidance.html'><b>Anleitung</b></a></li><li><b>Probe</b></li>
@@ -290,11 +295,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Microbiology - Local Development build (v2027.0.0-ballot2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Microbiology (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Probe</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -309,33 +322,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#befund---probe" id="markdown-toc-befund---probe">Befund - Probe</a></li>
-  <li><a href="#specimenprocessing-färbung" id="markdown-toc-specimenprocessing-färbung"><code class="language-plaintext highlighter-rouge">Specimen.processing</code>: Färbung</a></li>
-  <li><a href="#bebrütungsdauer-und--temperatur" id="markdown-toc-bebrütungsdauer-und--temperatur">Bebrütungsdauer und -temperatur</a></li>
+  <li><a href="#suche" id="markdown-toc-suche">Suche</a></li>
+  <li><a href="#isolat-als-eigene-probe" id="markdown-toc-isolat-als-eigene-probe">Isolat als eigene Probe</a></li>
+  <li><a href="#färbung-und-bebrütung-an-der-observation" id="markdown-toc-färbung-und-bebrütung-an-der-observation">Färbung und Bebrütung: an der Observation</a></li>
 </ul>
 
 </div>
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Technische-Implementierung/FHIR-Profile/Probe.page.md  -->
 <h3 id="befund---probe">Befund - Probe</h3>
 
-<p><a id="ballot-question-1"></a></p>
-
-<p class="bg-warning"><strong>Ballotfrage 1 — können Sie zu jedem Befund eine Specimen-Ressource liefern?</strong>
-Jedes Untersuchungsprofil dieses Moduls verlangt <code class="language-plaintext highlighter-rouge">Observation.specimen</code>, wie die
-HL7 EU Lab Semantic Workgroup es auch tut — sie verlangt eine ausdrückliche
-Specimen-Ressource selbst dann, wenn der LOINC-Code das Material bereits trägt.</p>
-
-<p>Aus der deutschen Laborpraxis kommt die Rückmeldung, dass eine
-Specimen-Ressource häufig nicht erzeugt wird. Trifft das breit zu, weisen die
-beiden Auswege in entgegengesetzte Richtungen: <code class="language-plaintext highlighter-rouge">Observation.specimen</code> auf <code class="language-plaintext highlighter-rouge">0..1</code>
-lockern und präkoordinierte LOINC-Codes das Material tragen lassen, oder die
-Pflicht beibehalten und hinnehmen, dass manche Sender nicht konform sein
-können.</p>
-
 <p>Proben werden über <a href="StructureDefinition-mii-pr-mikrobio-probe.html">Probe</a>
 abgebildet, das von
-<a href="https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core">MII_PR_Biobank_Specimen_Bioprobe_Core</a>
-aus dem <a href="https://simplifier.net/medizininformatikinitiative-modulbiobank">MII Modul
-Biobank</a>
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html">MII_PR_Biobank_Specimen_Bioprobe_Core</a>
+aus dem <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/">MII-Basismodul</a>
 ableitet — einem Basisprofil, das genau dafür geschrieben ist, dass Module davon
 ableiten statt es direkt zu implementieren. <code class="language-plaintext highlighter-rouge">Observation.specimen</code> jedes
 Untersuchungsprofils verweist darauf.</p>
@@ -345,17 +344,26 @@ folgende Elemente relevant:</p>
 
 <ul>
   <li>
-    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.type[sct]</code></strong><br />
-Soll mit dem Probentyp befüllt werden. Dies gilt auch dann, wenn die
+    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.type.coding:sct</code></strong><br />
+Pflicht (geerbt). Der Probentyp ist auch dann anzugeben, wenn die
 Materialangabe bereits im verwendeten LOINC-Code präkoordiniert
 enthalten ist, um den Probentyp strukturiert und unabhängig vom
 Observation-Code verfügbar zu machen.</p>
   </li>
   <li>
+    <p><strong><code class="language-plaintext highlighter-rouge">Specimen.container.type</code></strong><br />
+Wird befüllt, wenn das Gefäß etwas zur Untersuchung aussagt, vor allem bei
+Blutkulturflaschen, z. B. <code class="language-plaintext highlighter-rouge">767385003 |Aerobic blood culture bottle|</code>; bei Abstrichen
+bleibt es leer. <code class="language-plaintext highlighter-rouge">Specimen.type</code> darf präkoordiniert sein, etwa <code class="language-plaintext highlighter-rouge">866033003 |Blood specimen
+in aerobic blood culture bottle|</code>, muss dann aber zu <code class="language-plaintext highlighter-rouge">container.type</code> passen.</p>
+  </li>
+  <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.collection.collected[x]</code></strong><br />
-Gibt den Zeitpunkt der Probenentnahme an. Ist dieser nicht bekannt,
-kann ersatzweise der Zeitpunkt des Probeneingangs dokumentiert
-werden.</p>
+Gibt den Zeitpunkt der Probenentnahme an; Pflicht (geerbt <code class="language-plaintext highlighter-rouge">1..1</code>). Ist er
+nicht bekannt, trägt <code class="language-plaintext highlighter-rouge">collectedDateTime</code> die DataAbsentReason-Extension mit
+<code class="language-plaintext highlighter-rouge">unknown</code>, wie es die <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Konformitätsregeln des Meta-Moduls</a>
+für Pflichtelemente verlangen, und der Probeneingang steht in
+<code class="language-plaintext highlighter-rouge">Specimen.receivedTime</code>.</p>
   </li>
   <li>
     <p><strong><code class="language-plaintext highlighter-rouge">Specimen.parent</code></strong><br />
@@ -365,52 +373,80 @@ weiterverarbeiteten oder aus Primärproben gewonnenen Materialien.</p>
   </li>
 </ul>
 
-<h3 id="specimenprocessing-färbung"><code class="language-plaintext highlighter-rouge">Specimen.processing</code>: Färbung</h3>
+<h3 id="suche">Suche</h3>
 
-<p>Bis <code class="language-plaintext highlighter-rouge">2027.0.0-ballot.rc2</code> verlangte das Bioproben-Basisprofil die Extension
-<code class="language-plaintext highlighter-rouge">temperaturbedingungen</code> an jedem <code class="language-plaintext highlighter-rouge">Specimen.processing</code>-Element — eine Pflicht aus
-der Lagerung von Bioproben, ohne Aussage für die Aufarbeitung im Labor, und eine,
-die ein abgeleitetes Profil nicht lockern konnte. Dieser Leitfaden hat sie als
-Ballotfrage aufgeworfen; das Basisprofil hat sie in seinem <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>, von
-dem dieses Modul jetzt abhängt, auf <code class="language-plaintext highlighter-rouge">0..1</code> gelockert, und damit ist die Frage
-erledigt.</p>
+<p>Jede Frage hat ein Element:</p>
 
-<p>Die Färbetechnik wird dennoch <strong>nicht</strong> unter
-<code class="language-plaintext highlighter-rouge">Specimen.processing.procedure</code> angegeben, wie die HL7 EU Lab Semantic Workgroup
-es vorschlägt, sondern in einer Extension an der Observation,
-<a href="StructureDefinition-mii-ex-mikrobio-faerbung.html"><code class="language-plaintext highlighter-rouge">extension[faerbung]</code></a>, mit
-denselben Codes — siehe
-<a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html">Mikroskopie</a>, wo
-Ballotfrage 2 die Begründung enthält.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Frage</th>
+      <th>Element</th>
+      <th>Beispiel</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Material (Blut, Pleurapunktat, Wundabstrich)</td>
+      <td><code class="language-plaintext highlighter-rouge">Specimen.type</code>, mit Subsumption</td>
+      <td>alles unter <code class="language-plaintext highlighter-rouge">119297000 \|Blood specimen\|</code>; das schließt präkoordinierte Codes wie <code class="language-plaintext highlighter-rouge">866033003</code> ein</td>
+    </tr>
+    <tr>
+      <td>Gefäß (Blutkulturflasche)</td>
+      <td><code class="language-plaintext highlighter-rouge">Specimen.container.type</code></td>
+      <td>alles unter <code class="language-plaintext highlighter-rouge">878860002 \|Blood culture bottle\|</code></td>
+    </tr>
+    <tr>
+      <td>Aerob / anaerob</td>
+      <td><code class="language-plaintext highlighter-rouge">Observation.method</code> der Kultur</td>
+      <td><code class="language-plaintext highlighter-rouge">703750006 \|Aerobic culture technique\|</code>, <code class="language-plaintext highlighter-rouge">703751005 \|Anaerobic culture technique\|</code></td>
+    </tr>
+  </tbody>
+</table>
 
-<h3 id="bebrütungsdauer-und--temperatur">Bebrütungsdauer und -temperatur</h3>
+<h3 id="isolat-als-eigene-probe">Isolat als eigene Probe</h3>
 
-<p><a id="ballot-question-3"></a></p>
+<p><a id="isolate-specimen"></a></p>
 
-<p class="bg-warning"><strong>Ballotfrage 3 — ist die Bebrütung über <code class="language-plaintext highlighter-rouge">Specimen.processing</code> darstellbar?</strong>
-FHIR sieht sie dort vor und die MII hat die Bausteine, die Modellierung ist also
-geklärt. Wir fragen, ob sie an Ihrem Standort umsetzbar ist.</p>
-
-<p>Die Elemente, gemessen an R4 Core und am Biobank-Modul am 2026-09-10:</p>
+<p>Ein Isolat kann als eigene Probe abgebildet werden, wie im Modell der HL7 EU Lab
+Semantic Workgroup. Das ist optional.</p>
 
 <ul>
-  <li><strong>Dauer</strong> — <code class="language-plaintext highlighter-rouge">Specimen.processing.time[x]</code> als <code class="language-plaintext highlighter-rouge">Period</code>. <code class="language-plaintext highlighter-rouge">Specimen.processing</code>
-hat kein eigenes <code class="language-plaintext highlighter-rouge">Duration</code>-Element (<code class="language-plaintext highlighter-rouge">Specimen.collection.duration</code> meint die
-Entnahme), Start und Ende sind also die FHIR-eigene Form. Genau das verlangt
-das europäische Datenmodell, wenn es zu seinem Kandidaten-Code <code class="language-plaintext highlighter-rouge">80581-2</code>
-vermerkt „mandates for start/enddate" — mit einem <code class="language-plaintext highlighter-rouge">Period</code> ist die Anforderung
-erfüllt und kein neuer LOINC-Code nötig.</li>
-  <li><strong>Temperatur</strong> — die Extension <code class="language-plaintext highlighter-rouge">MII_EX_Biobank_Temperaturbedingungen</code>, deren
-Context <code class="language-plaintext highlighter-rouge">Specimen.processing</code> ist und deren Wert ein <code class="language-plaintext highlighter-rouge">Range</code> ist. Das richtige
-Element und der richtige Datentyp für „35–37 °C", und seit dem
-<code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code> des Basisprofils optional.</li>
+  <li><code class="language-plaintext highlighter-rouge">type</code>: <code class="language-plaintext highlighter-rouge">119303007 |Microbial isolate|</code></li>
+  <li><code class="language-plaintext highlighter-rouge">parent</code>: die Probe, aus der es gewonnen wurde</li>
+  <li><code class="language-plaintext highlighter-rouge">collection.collected[x]</code>: deren Entnahmezeitpunkt</li>
 </ul>
 
-<p>Wird keine Specimen-Ressource
-erzeugt (Ballotfrage 1), ist <code class="language-plaintext highlighter-rouge">Specimen.processing</code> unerreichbar, und die
-Alternative wären Extensions auf <code class="language-plaintext highlighter-rouge">Observation.method</code>, die das Verfahren in der
-Ressource qualifizieren, die das Ergebnis berichtet. Dieses Modul bildet die
-Bebrütung nicht ab, solange die Antwort fehlt.</p>
+<p>Die Untersuchungen eines Erregers — Identifizierung, Empfindlichkeit,
+MRGN-Klasse, Resistenzkategorie-Status, Voraussichtliche Empfindlichkeit, am
+Isolat bestimmte Resistenzmechanismen und Virulenzfaktoren — referenzieren dann
+das Isolat. Kultur und Keimzahl bleiben an der Ursprungsprobe. So ist die
+Zuordnung zum Erreger auch ohne Verweise eindeutig; das
+<a href="profilauswahl-und-abgrenzung.html#chain-general-culture">Urin-Beispiel</a>
+zeigt es.</p>
+
+<h3 id="färbung-und-bebrütung-an-der-observation">Färbung und Bebrütung: an der Observation</h3>
+
+<p>Beide stehen nicht in <code class="language-plaintext highlighter-rouge">Specimen.processing</code>. Aus einer Probe legt das Labor oft
+mehrere Präparate und mehrere Kulturen an (aerob, anaerob, Pilze), ohne
+Unterproben zu führen; nur an der Observation bleibt erkennbar, welche Färbung
+oder welche Bebrütung zu welchem Befund gehört.</p>
+
+<ul>
+  <li><strong>Färbung</strong> —
+<a href="StructureDefinition-mii-ex-mikrobio-faerbung.html"><code class="language-plaintext highlighter-rouge">extension[faerbung]</code></a>,
+mit den Codes, die die HL7 EU Lab Semantic Workgroup unter
+<code class="language-plaintext highlighter-rouge">Specimen.processing.procedure</code> verwendet; siehe
+<a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html#staining-observation">Mikroskopie</a>.</li>
+  <li><strong>Bebrütung</strong> —
+<a href="StructureDefinition-mii-ex-mikrobio-bebruetung.html"><code class="language-plaintext highlighter-rouge">extension[bebruetung]</code></a>
+an der <a href="StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html">Allgemeinen Kultur</a>
+und, bei einer gezielten Kultur, an der
+<a href="StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html">Spezifischen Bestimmung</a>:
+die Dauer als <code class="language-plaintext highlighter-rouge">Duration</code>, die Temperatur als <code class="language-plaintext highlighter-rouge">Range</code> in °C, beide optional.
+Bei einem negativen Ergebnis ist die Dauer die Zeit, nach der nichts
+gewachsen ist. Die HL7 EU Lab Semantic Workgroup codiert die Bebrütung nicht.</li>
+</ul>
 
 
 
@@ -426,9 +462,11 @@ Bebrütung nicht ab, solange die Antwort fehlt.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -436,8 +474,12 @@ Bebrütung nicht ab, solange die Antwort fehlt.</p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 18:28+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-19 13:51:00 +0000">
+    2026-12-19
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -447,9 +489,8 @@ Bebrütung nicht ab, solange die Antwort fehlt.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -460,10 +501,25 @@ Bebrütung nicht ab, solange die Antwort fehlt.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

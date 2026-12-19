@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Startseite - MII Implementation Guide Microbiology v2027.0.0-ballot2</title>
+    <title>Startseite - MII Implementation Guide Microbiology v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"1"}
     h3,h4,h5,h6{--heading-prefix:"1"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
-          <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Microbiology</span>
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Mikrobiologie</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot2 - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -174,7 +177,7 @@
      Keep the href targets IDENTICAL to the source menu; translate only labels.
      Structure notes (OPTIONAL entries, link-only entries, the interim
      meta-wiki links) are documented in the source menu's header and in
-     docs/page-structure.md / docs/optional-pages.md. -->
+     mii-kds-module-template/docs/page-structure.md and docs/optional-pages.md. -->
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
   <li><a href="index.html">Startseite</a></li>
   <li class="dropdown">
@@ -245,18 +248,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/index.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/index.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -267,7 +272,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Startseite</b></li>
@@ -290,22 +295,27 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Microbiology - Local Development build (v2027.0.0-ballot2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Microbiology (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Startseite</h2>
   
 
 
 
 
-
-
-  <table class="colsi">
+  <table class="colsi" data-fhir="generated">
 
     <tr>
       <td colspan="4"><i>Offizielle URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie<button title="Klicken zum Kopieren der URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">2027.0.0-ballot2<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie|2027.0.0-ballot2"/></span>
+      <span class="copy-text">2027.0.0<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie|2027.0.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Aktivieren Sie dies, um Änderungen seit der letzten offiziellen Veröffentlichung zu sehen">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Textänderungen hervorheben?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
       </td>
     </tr>
 
@@ -317,13 +327,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-      <td colspan="4">
+      <td colspan="5">
         
           Active
           
 
             Stand: 
-2026-09-14
+2026-12-18
 
           
         
@@ -341,6 +351,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
+
+
 
 
 
@@ -352,7 +372,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#einleitung" id="markdown-toc-einleitung">Einleitung</a></li>
   <li><a href="#zielgruppe" id="markdown-toc-zielgruppe">Zielgruppe</a></li>
-  <li><a href="#ballotfragen" id="markdown-toc-ballotfragen">Ballotfragen</a></li>
   <li><a href="#inhalt-dieses-leitfadens" id="markdown-toc-inhalt-dieses-leitfadens">Inhalt dieses Leitfadens</a></li>
   <li><a href="#verwandte-leitfäden" id="markdown-toc-verwandte-leitfäden">Verwandte Leitfäden</a></li>
   <li><a href="#impressum" id="markdown-toc-impressum">Impressum</a></li>
@@ -374,10 +393,6 @@ FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen
 Form. Der MII-Kerndatensatz dient der standardisierten Nutzung klinischer
 Routinedaten für die medizinische Forschung.</p>
 
-<!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Index.page.md  -->
-<p>Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz Moduls 'Mikrobiologie' der Medizininformatik-Initiative.
-Im Folgenden werden die Use-Case des Moduls sowie die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.</p>
-
 <p>Das Modul beschreibt die Untersuchungen, die in Laboratorien zum Nachweis, zur
 Identifizierung und zur Charakterisierung von Mikroorganismen und deren
 Eigenschaften durchgeführt werden. Es ist von entscheidender Bedeutung, da es die
@@ -394,10 +409,7 @@ den europäischen Kontext (EHDS) ausgeweitet.</p>
   <p>Dieses europäische Modell ist <strong>noch nicht final</strong>. Der vorliegende Release bildet
 seinen aktuellen Stand so genau ab, wie es eine implementierbare Spezifikation
 zulässt: Wo die zugrunde liegenden Abstimmungen eine Frage offen lassen, benennt
-dieser Leitfaden die getroffene Entscheidung und ihre Begründung. Bewusst offen
-gelassene Punkte stehen unter <a href="#ballotfragen">Ballotfragen</a>, zu denen wir um
-Rückmeldung bitten. Implementierende sollten in den betroffenen Bereichen mit
-Änderungen rechnen.</p>
+dieser Leitfaden die getroffene Entscheidung und ihre Begründung.</p>
 </div>
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Beschreibung-Modul-Mikrobiologie.page.md  -->
@@ -406,7 +418,7 @@ Rückmeldung bitten. Implementierende sollten in den betroffenen Bereichen mit
 <p>Dieser Implementierungsleitfaden richtet sich an:</p>
 
 <div class="ig-highlight ig-highlight-blue">
-  <h5>Implementierende</h5>
+  <h4>Implementierende</h4>
   <p>Für Datenmanagement und Integration in Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.</p>
 
   <ul>
@@ -417,7 +429,7 @@ Rückmeldung bitten. Implementierende sollten in den betroffenen Bereichen mit
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-  <h5>Forschende</h5>
+  <h4>Forschende</h4>
   <p>Für Wissenschaftler:innen, die mit MII-Daten arbeiten.</p>
 
   <ul>
@@ -433,8 +445,8 @@ eigenständige Observationen. Die wichtigsten Domänen sind:</p>
 <ul>
   <li>Kultur (allgemein, Mikroskopie inkl. Bartlett-/Nugent-Score, Keimzahl, Empfindlichkeit)</li>
   <li>Bestimmung (allgemein/spezifisch, Ct-Wert)</li>
-  <li>Quantitative tests (Antigen/Antikoerper, Titer, molekulare Pathogenlast)</li>
-  <li>Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet)</li>
+  <li>Quantitative Tests (Antigen/Antikörper, Titer, molekulare Pathogenlast)</li>
+  <li>Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität)</li>
 </ul>
 
 <p>Komponenten aus Observationen wurden in dieser Version fachlich in separate
@@ -450,11 +462,11 @@ Profile überführt.</p>
   <tbody>
     <tr>
       <td>Datum</td>
-      <td>noch nicht veröffentlicht</td>
+      <td>2026-12-18</td>
     </tr>
     <tr>
       <td>Version</td>
-      <td>2027.0.0-ballot2 (CalVer <code class="language-plaintext highlighter-rouge">JJJJ.n.n</code>)</td>
+      <td>2027.0.0 (CalVer <code class="language-plaintext highlighter-rouge">JJJJ.n.n</code>)</td>
     </tr>
     <tr>
       <td>Status</td>
@@ -466,33 +478,6 @@ Profile überführt.</p>
     </tr>
   </tbody>
 </table>
-
-<h3 id="ballotfragen">Ballotfragen</h3>
-
-<p>Dies ist ein Ballot-Kandidat. Die folgenden Punkte sind bewusst offen gelassen;
-wir bitten während des Ballots um Rückmeldung dazu. Jeder ist auf der Seite
-vollständig dargestellt, zu der er gehört.</p>
-
-<ol>
-  <li><strong><a href="probe.html#ballot-question-1">Entsteht immer eine Specimen-Ressource?</a></strong> — jedes
-Untersuchungsprofil dieses Moduls verlangt <code class="language-plaintext highlighter-rouge">Observation.specimen</code>.</li>
-  <li><strong><a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html#ballot-question-2">Wohin gehört die Färbetechnik?</a></strong>
-— dieses Modul führt sie in einer Extension und weicht damit von der
-europäischen Abstimmung ab, die sie an die Probe legt.</li>
-  <li><strong><a href="probe.html#ballot-question-3">Sind Bebrütungsdauer und -temperatur über <code class="language-plaintext highlighter-rouge">Specimen.processing</code> darstellbar?</a></strong>
-— FHIR und die MII liefern die Bausteine; die Frage ist, ob Standorte sie
-befüllen können.</li>
-  <li><strong><a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html#ballot-question-4">Können Sie eine Komponente für eine semiquantitative Menge verarbeiten?</a></strong>
-— das Modul folgt hier der europäischen Abstimmung, und die Komponente dreht
-eine Entscheidung dieses Zyklus zurück.</li>
-  <li><strong><a href="profilauswahl-und-abgrenzung.html#ballot-question-5">Können Sie zu jedem Befund <code class="language-plaintext highlighter-rouge">Observation.method</code> liefern?</a></strong>
-— die HL7 EU Lab Semantic Workgroup verlangt es immer, dieser Leitfaden empfiehlt es nur, und Ihre
-Antwort entscheidet mehr als eine Frage.</li>
-  <li><strong><a href="StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html#ballot-question-6">Genügt <code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code> für eine zielgerichtete Kultur?</a></strong>
-— ein Profil deckt jetzt den zielgerichteten Nachweis unabhängig vom Verfahren
-ab; die europäische Abstimmung bindet für die Kultur Wachstumscodes, dieser
-Leitfaden weicht davon ab.</li>
-</ol>
 
 <h3 id="inhalt-dieses-leitfadens">Inhalt dieses Leitfadens</h3>
 
@@ -520,10 +505,10 @@ Abhängigkeiten sind unter
 beschrieben.</p>
 
 <p>Dieses Modul baut auf dem
-<a href="https://simplifier.net/medizininformatikinitiative-modullabor">KDS-Modul Laborbefund</a>
+<a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/">KDS-Modul Laborbefund</a>
 auf; die formale Abhängigkeit steht als <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.laborbefund</code>
-in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>. Die Bezüge zu den Modulen Molekulargenetischer
-Befundbericht, Biobank, Fall und Strukturdaten beschreibt die Seite
+in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer
+Befundbericht, Basis und Strukturdaten beschreibt die Seite
 <a href="implementer-guidance.html">Anleitung für Implementierende</a>.</p>
 
 <h3 id="impressum">Impressum</h3>
@@ -542,6 +527,8 @@ Anmerkungen und Kritik werden als <em>Issues</em> auf
 <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/issues">GitHub</a> entgegengenommen.</p>
 
 <!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Index.page.md  -->
+<p>Ansprechpartnerinnen:</p>
+
 <ul>
   <li>Eugenia Rinaldi, Charité</li>
   <li>Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte
@@ -604,9 +591,11 @@ aus dem Inhalt dieser Spezifikation entstehen könnten.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -614,8 +603,12 @@ aus dem Inhalt dieser Spezifikation entstehen könnten.</p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 18:28+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-19 13:51:00 +0000">
+    2026-12-19
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -625,9 +618,8 @@ aus dem Inhalt dieser Spezifikation entstehen könnten.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -638,10 +630,25 @@ aus dem Inhalt dieser Spezifikation entstehen könnten.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

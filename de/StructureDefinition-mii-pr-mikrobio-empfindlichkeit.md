@@ -1,18 +1,6 @@
-# MII PR Mikrobio Empfindlichkeit - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Mikrobio Empfindlichkeit**
+# MII PR Mikrobio Empfindlichkeit - MII Implementation Guide Microbiology v2027.0.0
 
 ## Ressourcenprofil: MII PR Mikrobio Empfindlichkeit 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_Mikrobio_Empfindlichkeit |
-
- 
-Empfindlichkeit beschreibt das Ergebnis der phänotypischen Resistenztestung eines Erregers gegenüber antimikrobiellen Substanzen unter Bezug auf ein Normsystem. 
 
 Empfindlichkeit beschreibt das Ergebnis der phänotypischen Resistenztestung eines Erregers gegenüber antimikrobiellen Substanzen unter Bezug auf ein Normsystem.
 
@@ -22,11 +10,11 @@ Die Resistenz eines bereits identifizierten Erregers gegen eine einzelne Substan
 
 Ein Ergebnis kann als Messwert oder als Kategorie angegeben werden. Steht die Kategorie im Wert, sitzt die Norm, aus der sie gebildet wurde, an derselben Stelle: `valueCodeableConcept.extension[Norm]` ist `1..1`. Steht die Kategorie stattdessen in `Observation.interpretation` — der übliche Fall neben einer gemessenen MHK —, sitzt die Norm dort, `interpretation.extension[Norm]`, ebenfalls `1..1`. So oder so kann eine Kategorie nicht berichtet werden, ohne das Regelwerk zu nennen, aus dem sie stammt, und sie muss nicht mehr doppelt geschrieben werden, nur damit die Norm einen Platz hat.
 
-Zwei Abweichungen von der europäischen Abstimmung seien hier benannt. Sie verlangt Untersuchungscodes ohne präkoordiniertes Verfahren, und dieser Leitfaden bevorzugt sie ebenfalls — `100044-7 |Cefcapene [Susceptibility]|` statt der Variante „… by Broth dilution", weil das Verfahren nach `Observation.method` gehört. Die methodentragenden Codes bleiben aber zulässig, weil Labore bereits so kodieren; welche bevorzugt sind, sagt der `code`-Kurztext. Und eine kategoriale Angabe in `value[x]` ist überhaupt zugelassen, was die Abstimmung für den Fall regelt, dass kein Messwert vorliegt.
+Zwei Abweichungen vom Modell der HL7 EU Lab Semantic Workgroup seien hier benannt. Es verlangt Untersuchungscodes ohne präkoordiniertes Verfahren, und dieser Leitfaden bevorzugt sie ebenfalls — `100044-7 |Cefcapene [Susceptibility]|` statt der Variante „… by Broth dilution", weil das Verfahren nach `Observation.method` gehört. Die methodentragenden Codes bleiben aber zulässig, weil Labore bereits so kodieren; welche bevorzugt sind, sagt der `code`-Kurztext. Und eine kategoriale Angabe in `value[x]` ist überhaupt zugelassen, was die Abstimmung für den Fall regelt, dass kein Messwert vorliegt.
 
 ### Stellung in der diagnostischen Kette
 
-Die Empfindlichkeitstestung folgt der Identifizierung des Erregers, den sie bewertet, und verweist über die `triggeredBy`-Extension mit `type = reflex` auf sie zurück. Fand keine eigene Identifizierung statt, weil der Nachweis bereits erregerspezifisch war, verweist sie unmittelbar auf diesen Nachweis.
+Die Empfindlichkeitstestung folgt der Identifizierung des Erregers, den sie bewertet, und verweist über die `triggeredBy`-Extension mit `type = reflex` auf sie zurück. Fand keine eigene Identifizierung statt, weil der Nachweis bereits erregerspezifisch war, verweist sie unmittelbar auf diesen Nachweis. Bei mehreren Erregern aus einer Probe ist dieser Verweis Pflicht, sofern nicht dieselbe Isolat-Probe referenziert wird.
 
 [Resistenzkategorie-Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md) und [MRGN-Klasse](StructureDefinition-mii-pr-mikrobio-mrgn-klasse.md) stehen am Ende der Kette und verweisen über `derivedFrom` auf die Empfindlichkeitsbefunde, aus denen sie abgeleitet wurden, nicht über `triggeredBy`: Sie sind fachliche Ableitungen und keine ausgelöste Folgediagnostik.
 
@@ -44,9 +32,9 @@ Beispiel (minimal):
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md)
-* Examples for this Profile: [Observation/mii-exa-mikrobio-empfindlichkeit-nur-kategorie](Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.md), [Observation/mii-exa-mikrobio-empfindlichkeit](Observation-mii-exa-mikrobio-empfindlichkeit.md) and [Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)
-* CapabilityStatements using this Profile: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
+* Refer to this Profil: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md)
+* Examples for this Profil: [Observation/mii-exa-mikrobio-empfindlichkeit-nur-kategorie](Observation-mii-exa-mikrobio-empfindlichkeit-nur-kategorie.md), [Observation/mii-exa-mikrobio-empfindlichkeit](Observation-mii-exa-mikrobio-empfindlichkeit.md), [Observation/mii-exa-mikrobio-mrgn-negativ-cefotaxim](Observation-mii-exa-mikrobio-mrgn-negativ-cefotaxim.md), [Observation/mii-exa-mikrobio-mrgn-negativ-ciprofloxacin](Observation-mii-exa-mikrobio-mrgn-negativ-ciprofloxacin.md)... Show 8 more, [Observation/mii-exa-mikrobio-mrgn-negativ-meropenem](Observation-mii-exa-mikrobio-mrgn-negativ-meropenem.md), [Observation/mii-exa-mikrobio-mrgn-negativ-piperacillin](Observation-mii-exa-mikrobio-mrgn-negativ-piperacillin.md), [Observation/mii-exa-mikrobio-vre-negativ-vancomycin](Observation-mii-exa-mikrobio-vre-negativ-vancomycin.md), [Observation/mii-exa-mikrobio-workflow-urin-04-cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md), [Observation/mii-exa-mikrobio-workflow-urin-04-ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md), [Observation/mii-exa-mikrobio-workflow-urin-04-meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md), [Observation/mii-exa-mikrobio-workflow-urin-04-piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.md) and [Observation/mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)
+* CapabilityStatements using this Profil: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-pr-mikrobio-empfindlichkeit.json)
 
@@ -64,7 +52,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laboruntersuchung.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -74,25 +62,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://simpl
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab) 
-
-** Summary **
-
-Mandatory: 2 elements(4 nested mandatory elements)
- Must-Support: 4 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Mikrobio Probe (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe)](StructureDefinition-mii-pr-mikrobio-probe.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy](StructureDefinition-ext-R5-Observation.triggeredBy.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm](StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.md)
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laboruntersuchung.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -102,7 +72,7 @@ This structure refers to these extensions:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laboruntersuchung.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -114,25 +84,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://simpl
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab) 
-
-** Summary **
-
-Mandatory: 2 elements(4 nested mandatory elements)
- Must-Support: 4 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Mikrobio Probe (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe)](StructureDefinition-mii-pr-mikrobio-probe.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy](StructureDefinition-ext-R5-Observation.triggeredBy.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm](StructureDefinition-mii-ex-mikrobio-empfindlichkeit-norm.md)
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laboruntersuchung](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laboruntersuchung.html) 
 
  
 
@@ -274,12 +226,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Empfindlichkeit",
   "title" : "MII PR Mikrobio Empfindlichkeit",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -311,6 +263,31 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
   }],
   "purpose" : "Dieses Profil beschreibt die phänotypische Empfindlichkeitstestung. Die Resistenz eines bereits identifizierten Erregers gegen eine einzelne Substanz wird hier abgebildet, z. B. ein linezolidresistenter Enterococcus über 29258-1 |Linezolid [Susceptibility]| mit interpretation R; der Negativfall ist interpretation S. Der zielgerichtete Nachweis eines resistenten Erregers als solchen gehört dagegen nach MII_PR_Mikrobio_Spezifische_Bestimmung.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -327,6 +304,18 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
         "expression" : "value.ofType(Quantity).exists() implies interpretation.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit"
       }]
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",

@@ -1,18 +1,6 @@
-# MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]**
+# MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Allgemeine_Bestimmung_Methode_SNOMED |
-
- 
-Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-bestimmung-methode-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Allgemeine_Bestimmung_Methode_SNOMED",
   "title" : "MII VS Mikrobio Allgemeine Bestimmung Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +62,7 @@ Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa Mikroskopie oder MALDI-TOF.",
+  "description" : "Methoden-ValueSet für die allgemeine Bestimmung: Verfahren zur Identifikation eines Erregers ohne vordefiniertes Ziel, etwa MALDI-TOF, Mikroskopie oder Sequenzierung.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -75,22 +73,34 @@ Methoden-ValueSet für die allgemeine Bestimmung: nicht kulturbasierte Verfahren
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "278289002",
-        "display" : "Microscopy technique (qualifier value)"
+        "display" : "Microscopy technique"
       },
       {
         "code" : "83581000052107",
-        "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique (qualifier value)"
+        "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
       },
       {
         "code" : "258083009",
-        "display" : "Visual estimation (qualifier value)"
+        "display" : "Visual estimation"
       },
       {
         "code" : "1304162005",
-        "display" : "Nucleic acid sequencing technique (qualifier value)"
+        "display" : "Nucleic acid sequencing technique"
+      },
+      {
+        "code" : "53465007",
+        "display" : "Microbial identification, automated and semiautomated methods"
+      },
+      {
+        "code" : "264788002",
+        "display" : "Biotyping"
+      },
+      {
+        "code" : "258075003",
+        "display" : "Serotyping"
       }]
     }]
   }

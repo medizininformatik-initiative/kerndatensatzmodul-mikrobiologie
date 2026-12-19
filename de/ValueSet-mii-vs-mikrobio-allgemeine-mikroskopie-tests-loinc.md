@@ -1,18 +1,6 @@
-# MII VS Mikrobio Allgemeine Mikroskopie Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Allgemeine Mikroskopie Tests [LOINC]**
+# MII VS Mikrobio Allgemeine Mikroskopie Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Allgemeine Mikroskopie Tests [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-mikroskopie-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Allgemeine_Mikroskopie_Tests_LOINC |
-
- 
-Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikroskopischen Beobachtung, deren Ergebnis die gesehene Morphologie ist. Bevorzugt wird 105059-0, weil es methodenneutral ist; die Codes mit Färbung im Namen (Gram, säurefest, Rhodamin-Auramin) sind gleichwertig zulässig und halten dafür Observation.method frei. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikrosk
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-allgemeine-mikroskopie-tests-loinc",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-mikroskopie-tests-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Allgemeine_Mikroskopie_Tests_LOINC",
   "title" : "MII VS Mikrobio Allgemeine Mikroskopie Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-27",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +62,7 @@ Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikrosk
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikroskopischen Beobachtung, deren Ergebnis die gesehene Morphologie ist. Bevorzugt wird 105059-0, weil es methodenneutral ist; die Codes mit Färbung im Namen (Gram, säurefest, Rhodamin-Auramin) sind gleichwertig zulässig und halten dafür Observation.method frei.",
+  "description" : "Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikroskopischen Beobachtung, deren Ergebnis die gesehene Morphologie ist. Empfohlen ist 105059-0, weil er methodenneutral ist. Codes mit einer Färbung im Namen (Gram, säurefest, Rhodamin-Auramin, Methylenblau nach Löffler) sind ebenfalls zulässig; die Färbung wird dann trotzdem in extension[faerbung] angegeben.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -75,7 +73,7 @@ Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikrosk
   "compose" : {
     "include" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "concept" : [{
         "code" : "105059-0",
         "display" : "Microscopic observation [Identifier] in Specimen"
@@ -91,6 +89,10 @@ Tests-ValueSet für die allgemeine Mikroskopie: nominale LOINC-Codes der mikrosk
       {
         "code" : "676-7",
         "display" : "Microscopic observation [Identifier] in Specimen by Rhodamine-auramine fluorochrome stain"
+      },
+      {
+        "code" : "671-8",
+        "display" : "Microscopic observation [Identifier] in Specimen by Methylene blue stain.Loeffler"
       }]
     }]
   }

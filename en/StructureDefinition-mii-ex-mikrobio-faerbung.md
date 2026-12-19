@@ -1,17 +1,6 @@
-# MII EX Mikrobio Färbung - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Mikrobio Färbung**
+# MII EX Mikrobio Färbung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Extension: MII EX Mikrobio Färbung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_EX_Mikrobio_Faerbung |
-
-Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -40,13 +29,23 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-f
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mikrobio-faerbung",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Mikrobio_Faerbung",
   "title" : "MII EX Mikrobio Färbung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -68,7 +67,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mikrobio-f
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Staining technique used for the microscopic examination, coded with the same SNOMED CT hierarchy as the European laboratory coordination.",
+  "description" : "Staining technique used for the microscopic examination: the SNOMED CT microbial stain methods below 37926009, as used by the HL7 EU Lab Semantic Workgroup, plus microbiological stains that SNOMED CT places only below 127790008 |Staining method|, such as Ziehl-Neelsen and auramine.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

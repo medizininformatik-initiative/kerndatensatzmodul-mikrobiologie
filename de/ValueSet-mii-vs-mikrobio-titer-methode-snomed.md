@@ -1,18 +1,6 @@
-# MII VS Mikrobio Titer Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Titer Methode [SNOMED]**
+# MII VS Mikrobio Titer Methode [SNOMED] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Titer Methode [SNOMED] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-titer-methode-snomed | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Titer_Methode_SNOMED |
-
- 
-Methoden-ValueSet für die Titerbestimmung: Verfahren serieller Verdünnungsreihen. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Methoden-ValueSet für die Titerbestimmung: Verfahren serieller Verdünnungsreih
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-titer-methode-snomed",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-titer-methode-snomed",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Titer_Methode_SNOMED",
   "title" : "MII VS Mikrobio Titer Methode [SNOMED]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,18 +73,18 @@ Methoden-ValueSet für die Titerbestimmung: Verfahren serieller Verdünnungsreih
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "708104000",
-        "display" : "Agglutination technique (qualifier value)"
+        "display" : "Agglutination technique"
       },
       {
         "code" : "726449005",
-        "display" : "Immunoassay technique (qualifier value)"
+        "display" : "Immunoassay technique"
       },
       {
         "code" : "703458000",
-        "display" : "Neutralization method (qualifier value)"
+        "display" : "Neutralization method"
       }]
     }]
   }

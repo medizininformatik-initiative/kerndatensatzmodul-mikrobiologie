@@ -1,18 +1,6 @@
-# MII PR Mikrobio Allgemeine Kultur - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Allgemeine Kultur**
+# MII PR Mikrobio Allgemeine Kultur - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Allgemeine Kultur 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_Allgemeine_Kultur |
-
- 
-Allgemeine Kultur beschreibt das Ergebnis einer nicht zielgerichteten mikrobiologischen Kultur, die prüft, ob in der Probe irgendein Mikroorganismus wächst, ohne die Analyse auf einen vordefinierten Erreger zu beschränken. 
 
 General culture describes the result of a non-targeted microbiological culture that tests whether any microorganism grows in the specimen, without restricting the analysis to a predefined pathogen.
 
@@ -20,9 +8,13 @@ General culture describes the result of a non-targeted microbiological culture t
 
 Preferred is `11475-1 |Microorganism identified in Specimen by Culture|`, which names the technique itself. `41852-5 |Microorganism or agent identified in Specimen|` is equally valid: the European data model prefers it here because it keeps the technique out of the test code and in `Observation.method`. It is the same code that [General determination](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md) prefers, so an investigation using it is recognisable as a culture only by its method - which the invariant `allgemeine-kultur-method-with-neutral-code` therefore makes mandatory for this one code. Where aerobic and anaerobic incubation are not distinguished, `702658000 |Microbial culture technique|` is available. [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) sets out how the two profiles stay distinguishable.
 
+### Incubation
+
+Duration and temperature of the incubation are optional and go into [`extension[bebruetung]`](StructureDefinition-mii-ex-mikrobio-bebruetung.md) on this Observation, not into the specimen: one specimen is often cultured several times under different conditions. With `No growth` the duration states after how long nothing grew.
+
 ### Position in the diagnostic chain
 
-The general culture is normally the first step: it establishes that something grows, not what it is. Naming the organism is a separate investigation — [General determination](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md) — which points back at this culture through the `triggeredBy` extension with `type = reflex`. The culture itself carries no reference to what follows it; the relationship is always recorded on the later investigation. [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) shows the chain as a whole.
+The general culture is normally the first step: it establishes that something grows, not what it is. Naming the organism is a separate investigation — [General determination](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md) — which points back at this culture through the `triggeredBy` extension with `type = reflex`. The culture itself carries no reference to what follows it; the relationship is always recorded on the later investigation. [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md#chain-general-culture) shows the chain as a whole, with a complete example from the urine culture to the MRGN class.
 
 ### Examples
 
@@ -30,17 +22,21 @@ Example (minimal):
 
 [mii-exa-mikrobio-allgemeine-kultur](Observation-mii-exa-mikrobio-allgemeine-kultur.md)
 
+No growth after 48 hours at 35-37 °C, with the method-neutral test code:
+
+[mii-exa-mikrobio-allgemeine-kultur-methodenneutral](Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.md)
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md)
-* Examples for this Profile: [Observation/mii-exa-mikrobio-allgemeine-kultur-methodenneutral](Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.md) and [Observation/mii-exa-mikrobio-allgemeine-kultur](Observation-mii-exa-mikrobio-allgemeine-kultur.md)
+* Examples for this Profile: [Observation/mii-exa-mikrobio-allgemeine-kultur-methodenneutral](Observation-mii-exa-mikrobio-allgemeine-kultur-methodenneutral.md), [Observation/mii-exa-mikrobio-allgemeine-kultur](Observation-mii-exa-mikrobio-allgemeine-kultur.md) and [Observation/mii-exa-mikrobio-workflow-urin-01-kultur](Observation-mii-exa-mikrobio-workflow-urin-01-kultur.md)
 * CapabilityStatements using this Profile: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -182,12 +178,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Allgemeine_Kultur",
   "title" : "MII PR Mikrobio Allgemeine Kultur",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -219,6 +215,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
   }],
   "purpose" : "Dieses Profil beschreibt die allgemeine Kulturdiagnostik ohne vordefiniertes Ziel.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -235,6 +256,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
         "expression" : "code.coding.where(system = 'http://loinc.org' and code = '41852-5').exists() implies method.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur"
       }]
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",
@@ -259,6 +292,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
       "path" : "Observation.extension.extension",
       "sliceName" : "type",
       "short" : "Beschreibt die Art der Auslösung einer Untersuchung im diagnostischen Zusammenhang; insbesondere kennzeichnet der Wert „reflex“ eine durch das Ergebnis einer vorangegangenen Untersuchung ausgelöste Folgediagnostik."
+    },
+    {
+      "id" : "Observation.extension:bebruetung",
+      "path" : "Observation.extension",
+      "sliceName" : "bebruetung",
+      "short" : "Bebruetungsdauer und -temperatur dieser Kultur. Bei 'No growth' die Dauer, nach der kein Wachstum festgestellt wurde.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung"]
+      }]
     },
     {
       "id" : "Observation.category",
@@ -316,6 +361,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
         "strength" : "extensible",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-data-absent-reason"
       }
+    },
+    {
+      "id" : "Observation.interpretation",
+      "path" : "Observation.interpretation",
+      "comment" : "Die Kultur braucht keine Interpretation: Wachstum oder kein Wachstum ist selbst das Ergebnis. Normalflora meldet die folgende Allgemeine Bestimmung."
     },
     {
       "id" : "Observation.method",

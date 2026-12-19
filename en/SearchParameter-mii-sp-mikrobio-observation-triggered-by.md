@@ -1,18 +1,6 @@
-# mii-sp-mikrobio-observation-triggered-by - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-mikrobio-observation-triggered-by**
+# mii-sp-mikrobio-observation-triggered-by - MII Implementation Guide Microbiology v2027.0.0
 
 ## SearchParameter: mii-sp-mikrobio-observation-triggered-by 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_SP_Mikrobio_Observation_TriggeredBy |
-
- 
-Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat. 
 
 
 
@@ -22,12 +10,22 @@ Suche nach der Observation, die eine mikrobiologische Observation ausgelöst hat
 {
   "resourceType" : "SearchParameter",
   "id" : "mii-sp-mikrobio-observation-triggered-by",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-triggered-by",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Mikrobio_Observation_TriggeredBy",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-19T13:51:15+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

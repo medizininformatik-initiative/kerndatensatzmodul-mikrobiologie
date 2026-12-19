@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Allgemeine Bestimmung - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Allgemeine Bestimmung**
+# MII EXA Mikrobio Allgemeine Bestimmung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Observation: MII EXA Mikrobio Allgemeine Bestimmung
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md)
+Profil: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 > **R5: Triggering observation(s) (new)**
 * observation: [Observation Microorganism identified in Specimen by Culture](Observation-mii-exa-mikrobio-allgemeine-kultur.md)
@@ -30,11 +28,11 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: Pseudomonas aeruginosa
 
-**method**: Microscopy technique
+**method**: Matrix assisted laser desorption ionization time of flight mass spectrometry technique
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-1; status = available; type = Specimen; receivedTime = 2026-04-02 08:30:00+0100](Specimen-mii-exa-mikrobio-probe.md)
 
@@ -47,7 +45,12 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-allgemeine-bestimmung",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "extension" : [{
     "extension" : [{
@@ -84,7 +87,7 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -98,7 +101,7 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "41852-5",
       "display" : "Microorganism or agent identified in Specimen"
     }]
@@ -113,7 +116,7 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "52499004",
       "display" : "Pseudomonas aeruginosa"
     }]
@@ -121,9 +124,9 @@ Profile: [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)](StructureDefi
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-      "code" : "278289002",
-      "display" : "Microscopy technique"
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
+      "code" : "83581000052107",
+      "display" : "Matrix assisted laser desorption ionization time of flight mass spectrometry technique"
     }]
   },
   "specimen" : {

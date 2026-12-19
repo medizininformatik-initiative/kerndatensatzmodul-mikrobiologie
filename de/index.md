@@ -1,32 +1,24 @@
-# Startseite - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII Implementation Guide Microbiology v2027.0.0
 
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_IG_Mikrobiologie |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einleitung
 
 Diese Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-(KDS-)Moduls **Mikrobiologie** der Medizininformatik-Initiative (MII). Sie beschreibt die Anwendungsfälle des Moduls sowie die zugehörigen FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen Form. Der MII-Kerndatensatz dient der standardisierten Nutzung klinischer Routinedaten für die medizinische Forschung.
 
-Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz Moduls 'Mikrobiologie' der Medizininformatik-Initiative. Im Folgenden werden die Use-Case des Moduls sowie die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
-
 Das Modul beschreibt die Untersuchungen, die in Laboratorien zum Nachweis, zur Identifizierung und zur Charakterisierung von Mikroorganismen und deren Eigenschaften durchgeführt werden. Es ist von entscheidender Bedeutung, da es die Grundlage für eine gemeinsame Untersuchung von Infektionskrankheiten und Antibiotikaresistenzen bildet, die zu globalen Gesundheitsnotfällen führen und zu den Hauptprioritäten der [WHO](http://www.who.int) gehören.
 
 **Hinweis zum Stand des zugrunde liegenden Modells.** Im Rahmen eines Harmonisierungsprozesses zwischen dem RKI, MIO42 und der MII wurde das Mikrobiologie-Datenmodell grundlegend überarbeitet; die Abstimmungen wurden auf den europäischen Kontext (EHDS) ausgeweitet.
 
-Dieses europäische Modell ist **noch nicht final**. Der vorliegende Release bildet seinen aktuellen Stand so genau ab, wie es eine implementierbare Spezifikation zulässt: Wo die zugrunde liegenden Abstimmungen eine Frage offen lassen, benennt dieser Leitfaden die getroffene Entscheidung und ihre Begründung. Bewusst offen gelassene Punkte stehen unter [Ballotfragen](#ballotfragen), zu denen wir um Rückmeldung bitten. Implementierende sollten in den betroffenen Bereichen mit Änderungen rechnen.
+Dieses europäische Modell ist **noch nicht final**. Der vorliegende Release bildet seinen aktuellen Stand so genau ab, wie es eine implementierbare Spezifikation zulässt: Wo die zugrunde liegenden Abstimmungen eine Frage offen lassen, benennt dieser Leitfaden die getroffene Entscheidung und ihre Begründung.
 
 ### Zielgruppe
 
 Dieser Implementierungsleitfaden richtet sich an:
 
-##### Implementierende
+#### Implementierende
 
 Für Datenmanagement und Integration in Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
 
@@ -34,7 +26,7 @@ Für Datenmanagement und Integration in Datenintegrationszentren (DIZ), Software
 * → [Anleitung für Implementierende](implementer-guidance.md) — Konformität, Artefakte, Validierung
 * → [Logische Modelle](logical-models.md) und [UML-Diagramme](uml-diagrams.md) — die konzeptuelle Sicht
 
-##### Forschende
+#### Forschende
 
 Für Wissenschaftler:innen, die mit MII-Daten arbeiten.
 
@@ -46,28 +38,17 @@ Das Erweiterungsmodul Mikrobiologie 2027 modelliert mikrobiologische Befunde als
 
 * Kultur (allgemein, Mikroskopie inkl. Bartlett-/Nugent-Score, Keimzahl, Empfindlichkeit)
 * Bestimmung (allgemein/spezifisch, Ct-Wert)
-* Quantitative tests (Antigen/Antikoerper, Titer, molekulare Pathogenlast)
-* Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet)
+* Quantitative Tests (Antigen/Antikörper, Titer, molekulare Pathogenlast)
+* Weitere Eigenschaften (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität)
 
 Komponenten aus Observationen wurden in dieser Version fachlich in separate Profile überführt.
 
 | | |
 | :--- | :--- |
-| Datum | noch nicht veröffentlicht |
-| Version | 2027.0.0-ballot2 (CalVer`JJJJ.n.n`) |
+| Datum | 2026-12-18 |
+| Version | 2027.0.0 (CalVer`JJJJ.n.n`) |
 | Status | active |
 | Realm | DE |
-
-### Ballotfragen
-
-Dies ist ein Ballot-Kandidat. Die folgenden Punkte sind bewusst offen gelassen; wir bitten während des Ballots um Rückmeldung dazu. Jeder ist auf der Seite vollständig dargestellt, zu der er gehört.
-
-1. **[Entsteht immer eine Specimen-Ressource?](probe.md#ballot-question-1)**— jedes Untersuchungsprofil dieses Moduls verlangt`Observation.specimen`.
-1. **[Wohin gehört die Färbetechnik?](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#ballot-question-2)**— dieses Modul führt sie in einer Extension und weicht damit von der europäischen Abstimmung ab, die sie an die Probe legt.
-1. **[Sind Bebrütungsdauer und -temperatur über `Specimen.processing` darstellbar?](probe.md#ballot-question-3)**— FHIR und die MII liefern die Bausteine; die Frage ist, ob Standorte sie befüllen können.
-1. **[Können Sie eine Komponente für eine semiquantitative Menge verarbeiten?](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#ballot-question-4)**— das Modul folgt hier der europäischen Abstimmung, und die Komponente dreht eine Entscheidung dieses Zyklus zurück.
-1. **[Können Sie zu jedem Befund `Observation.method` liefern?](profilauswahl-und-abgrenzung.md#ballot-question-5)**— die HL7 EU Lab Semantic Workgroup verlangt es immer, dieser Leitfaden empfiehlt es nur, und Ihre Antwort entscheidet mehr als eine Frage.
-1. **[Genügt `Detected` / `Not detected` für eine zielgerichtete Kultur?](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md#ballot-question-6)**— ein Profil deckt jetzt den zielgerichteten Nachweis unabhängig vom Verfahren ab; die europäische Abstimmung bindet für die Kultur Wachstumscodes, dieser Leitfaden weicht davon ab.
 
 ### Inhalt dieses Leitfadens
 
@@ -81,7 +62,7 @@ Dies ist ein Ballot-Kandidat. Die folgenden Punkte sind bewusst offen gelassen; 
 
 Dieses Modul ist Teil des MII-Kerndatensatzes; die weiteren KDS-Module und ihre Abhängigkeiten sind unter [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/) beschrieben.
 
-Dieses Modul baut auf dem [KDS-Modul Laborbefund](https://simplifier.net/medizininformatikinitiative-modullabor) auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. Die Bezüge zu den Modulen Molekulargenetischer Befundbericht, Biobank, Fall und Strukturdaten beschreibt die Seite [Anleitung für Implementierende](implementer-guidance.md).
+Dieses Modul baut auf dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/) auf; die formale Abhängigkeit steht als `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. Die Bezüge zu den Modulen Laborbefund, Molekulargenetischer Befundbericht, Basis und Strukturdaten beschreibt die Seite [Anleitung für Implementierende](implementer-guidance.md).
 
 ### Impressum
 
@@ -90,6 +71,8 @@ Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden 
 ### Ansprechpartner
 
 Fragen zu dieser Publikation können im HL7-FHIR-Zulip [chat.fhir.org](https://chat.fhir.org) im Stream `german/mi-initiative` oder im MII-Zulip [mii.zulipchat.com](https://mii.zulipchat.com/) im Stream `MII-Kerndatensatz` gestellt werden. Anmerkungen und Kritik werden als **Issues** auf [GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/issues) entgegengenommen.
+
+Ansprechpartnerinnen:
 
 * Eugenia Rinaldi, Charité
 * Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.

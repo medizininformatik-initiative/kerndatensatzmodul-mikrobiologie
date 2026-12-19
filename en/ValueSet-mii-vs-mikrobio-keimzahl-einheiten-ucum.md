@@ -1,18 +1,6 @@
-# MII VS Mikrobio Keimzahl Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Keimzahl Einheiten [UCUM]**
+# MII VS Mikrobio Keimzahl Einheiten [UCUM] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Keimzahl Einheiten [UCUM] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum | *Version*:2027.0.0-ballot2 |
-| Active as of 2023-03-02 | *Computable Name*:MII_VS_Mikrobio_Keimzahl_Einheiten_UCUM |
-
- 
-Einheiten-ValueSet für die Keimzahlbestimmung (UCUM): koloniebildende Einheiten je Volumen, je Masse oder als Anzahl je Probe. 
 
  **References** 
 
@@ -24,7 +12,7 @@ Einheiten-ValueSet für die Keimzahlbestimmung (UCUM): koloniebildende Einheiten
 
 ### Expansion
 
-No Expansion for this valueset (Unknown Code System)
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -38,8 +26,18 @@ No Expansion for this valueset (Unknown Code System)
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-keimzahl-einheiten-ucum",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-keimzahl-einheiten-ucum",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Keimzahl_Einheiten_UCUM",
   "title" : "MII VS Mikrobio Keimzahl Einheiten [UCUM]",
   "status" : "active",

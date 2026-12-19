@@ -1,18 +1,6 @@
-# MII VS Mikrobio Empfindlichkeit Phenotyp [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Mikrobio Empfindlichkeit Phenotyp [LOINC]**
+# MII VS Mikrobio Empfindlichkeit Phenotyp [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Empfindlichkeit Phenotyp [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-phenotyp-loinc | *Version*:2027.0.0-ballot2 |
-| Active as of 2023-03-02 | *Computable Name*:MII_VS_Mikrobio_Empfindlichkeit_Phenotyp_LOINC |
-
- 
-Tests-ValueSet für die phänotypische Empfindlichkeitstestung: LOINC-Codes der getesteten antimikrobiellen Substanz. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Tests-ValueSet für die phänotypische Empfindlichkeitstestung: LOINC-Codes der 
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-empfindlichkeit-phenotyp-loinc",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-empfindlichkeit-phenotyp-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Empfindlichkeit_Phenotyp_LOINC",
   "title" : "MII VS Mikrobio Empfindlichkeit Phenotyp [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-03-02T00:00:00Z",
+  "date" : "2026-11-27",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -75,7 +73,7 @@ Tests-ValueSet für die phänotypische Empfindlichkeitstestung: LOINC-Codes der 
   "compose" : {
     "include" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "filter" : [{
         "property" : "CLASS",
         "op" : "=",
@@ -94,7 +92,7 @@ Tests-ValueSet für die phänotypische Empfindlichkeitstestung: LOINC-Codes der 
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "concept" : [{
         "code" : "106843-6",
         "display" : "Cefotaxime+Cloxacillin [Susceptibility] in Isolate by Disk diffusion (KB)"

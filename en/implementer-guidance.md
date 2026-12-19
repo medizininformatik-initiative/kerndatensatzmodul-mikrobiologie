@@ -1,8 +1,4 @@
-# Guidance for Implementers - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
+# Guidance for Implementers - MII Implementation Guide Microbiology v2027.0.0
 
 ## Guidance for Implementers
 
@@ -36,12 +32,12 @@ The conformance rules apply across the whole Core Dataset and are maintained by 
 
 ### Technical Artifacts
 
-* [Profiles](profiles.md) — the 22 profiles with their constraints, one per investigation type plus the report and the specimen
-* [Extensions](extensions.md) — the norm behind a susceptibility assessment, and the R5 backport that carries the triggering investigation
-* [Value Sets](value-sets.md) — the 48 value sets the module defines
-* [Code Systems](code-systems.md) — the four the module defines itself, among them the interim codes for which no LOINC or SNOMED code exists yet
+* [Profiles](profiles.md) — the profiles with their constraints, one per investigation type plus the report and the specimen
+* [Extensions](extensions.md) — the module's extensions (susceptibility norm, staining, incubation) and the HL7 cross-version extension for the triggering investigation
+* [Value Sets](value-sets.md) — the value sets the module defines
+* [Code Systems](code-systems.md) — the code systems the module defines itself, among them the interim codes for which no LOINC or SNOMED code exists yet
 * [Capability Statements](capability-statements.md) — the REST requirements, including interactions and search parameters
-* [Search Parameters](search-parameters.md) — the four the module defines, including the one for the triggering investigation
+* [Search Parameters](search-parameters.md) — the search parameters the module defines, including the one for the triggering investigation
 * [Examples](examples.md) — sample resources
 * [ImplementationGuide resource](ImplementationGuide-mii-ig-mikrobiologie.md) — the package versions this guide actually resolves to, the global profiles and the expansion parameters
 
@@ -51,20 +47,20 @@ Four subjects are described separately for implementation:
 
 * [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) — which profile carries which statement, how the four kinds of negative result are distinguished, and how the steps of a diagnostic workflow are linked
 * [Interpretation](interpretation.md) — the susceptibility categories, the norm they rest on, and how a measured value and its assessment relate
-* [FHIR Profiles – Modelling Notes](fhir-profile.md) — the conventions behind the profiles: post-coordination, the method axis, and the representation of diagnostic chains
-* [Specimen](probe.md) — the representation of specimen material via the Biobank module
+* [FHIR Profiles – Modelling Notes](fhir-profile.md) — the representation of diagnostic chains
+* [Specimen](probe.md) — the representation of specimen material via the base module
 
 ### Context within the overall project - relations to other modules
 
-This KDS module is closely related to the [KDS module Laboratory report](https://simplifier.net/medizininformatikinitiative-modullabor), although all Observations and DiagnosticReports are specific to microbiology.
+This KDS module is closely related to the [KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/), although all Observations and DiagnosticReports are specific to microbiology.
 
 The genetic investigations are likewise specific to the microbiological domain and therefore differ from the [KDS module Molecular genetic report](https://simplifier.net/medizininformatikinitiative-modulomics).
 
-For the description of the specimen we refer to the [KDS module Biobank - biosample data](https://simplifier.net/medizininformatikinitiative-modulbiobank). For the description of the encounter and the organisation, see the [KDS module Case](https://simplifier.net/medizininformatikinitiative-modulfall) and the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten).
+For the description of the specimen we refer to [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) of the [KDS base module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/). For the description of the encounter, see [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) of the KDS base module; for the organisation, the [KDS module Structural data](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten).
 
 ### References
 
-The model is based on conventions agreed with the RKI, MIO42 and HL7 Europe and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).
+The model is based on conventions agreed with the RKI, MIO42 and the HL7 EU Lab Semantic Workgroup and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).
 
 It was produced with the involvement of domain representatives from the university hospitals and was discussed with a representative of the German Society for Hygiene and Microbiology.
 
@@ -82,7 +78,7 @@ For value set expansion and code validation, use the MII terminology server:
 
 * **URL:** [https://www.ontoserver.mii-termserv.de/](https://www.ontoserver.mii-termserv.de/)
 
-Access is client-certificate-gated and granted to entities in Germany. The versions this guide is pinned to are declared in its [expansion parameters](Parameters-mii-param-mikrobio-manifest.md) — SNOMED CT `20260701` and LOINC `2.82` at the time of writing. Expanding against a different version can yield a different set of codes; this module's value sets are built from LOINC axis filters, so a version change moves membership rather than only displays.
+Access is client-certificate-gated and granted to entities in Germany. The versions this guide is pinned to are declared in its [expansion parameters](Parameters-mii-param-mikrobio-manifest.md). Expanding against a different version can yield a different set of codes; this module's value sets are built from LOINC axis filters, so a version change moves membership rather than only displays.
 
 **Validation**
 

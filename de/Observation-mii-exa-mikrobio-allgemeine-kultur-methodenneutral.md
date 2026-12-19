@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code**
+# MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Observation: MII EXA Mikrobio Allgemeine Kultur methodenneutraler Code
 
@@ -12,7 +8,13 @@
 
 -------
 
-Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md)
+Profil: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
+
+> **MII EX Mikrobio Bebrütung**
+* dauer: 48 hour (Details: UCUM codeh = 'h')
+* temperatur: 35-37 °C
 
 **identifier**: Observation Instance Identifier/allg-kultur-2
 
@@ -26,11 +28,11 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
-**value**: No growth (qualifier value)
+**value**: No growth
 
-**method**: Microbial culture technique
+**method**: Microbial culture
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-1; status = available; type = Specimen; receivedTime = 2026-04-02 08:30:00+0100](Specimen-mii-exa-mikrobio-probe.md)
 
@@ -43,8 +45,42 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-allgemeine-kultur-methodenneutral",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
+  "extension" : [{
+    "extension" : [{
+      "url" : "dauer",
+      "valueDuration" : {
+        "value" : 48,
+        "unit" : "hour",
+        "system" : "http://unitsofmeasure.org",
+        "code" : "h"
+      }
+    },
+    {
+      "url" : "temperatur",
+      "valueRange" : {
+        "low" : {
+          "value" : 35,
+          "unit" : "°C",
+          "system" : "http://unitsofmeasure.org",
+          "code" : "Cel"
+        },
+        "high" : {
+          "value" : 37,
+          "unit" : "°C",
+          "system" : "http://unitsofmeasure.org",
+          "code" : "Cel"
+        }
+      }
+    }],
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-bebruetung"
+  }],
   "identifier" : [{
     "type" : {
       "coding" : [{
@@ -67,7 +103,7 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -81,7 +117,7 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "41852-5",
       "display" : "Microorganism or agent identified in Specimen"
     }]
@@ -96,17 +132,17 @@ Profile: [MII PR Mikrobio Allgemeine Kultur](StructureDefinition-mii-pr-mikrobio
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "264868006",
-      "display" : "No growth (qualifier value)"
+      "display" : "No growth"
     }]
   },
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "702658000",
-      "display" : "Microbial culture technique"
+      "display" : "Microbial culture"
     }]
   },
   "specimen" : {

@@ -1,18 +1,12 @@
-# FHIR Profiles - Modelling Notes - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **FHIR Profiles - Modelling Notes**
+# FHIR Profiles - Modelling Notes - MII Implementation Guide Microbiology v2027.0.0
 
 ## FHIR Profiles - Modelling Notes
 
-The model is based on conventions agreed with the RKI, MIO42 and HL7 Europe and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).
+The model is based on conventions agreed with the RKI, MIO42 and the HL7 EU Lab Semantic Workgroup and takes developments in the European context into account, in particular within the European Health Data Space (EHDS).
 
 ### Representing diagnostic chains
 
-Diagnostic chains are represented, in agreement with HL7 Europe (in the EHDS context), via the R5 backport extension `extension-Observation.triggeredBy`. This modelling is more appropriate than `derivedFrom` because it describes a triggering or procedural relationship between investigations (e.g. reflex testing following a previous result). `derivedFrom` semantically implies a direct derivation of one result from another Observation; that is not correct for many microbiological use cases.
+Diagnostic chains are represented, in agreement with the HL7 EU Lab Semantic Workgroup (in the EHDS context), via the R5 backport extension `extension-Observation.triggeredBy`. This modelling is more appropriate than `derivedFrom` because it describes a triggering or procedural relationship between investigations (e.g. reflex testing following a previous result). `derivedFrom` semantically implies a direct derivation of one result from another Observation; that is not correct for many microbiological use cases.
 
-| | |
-| :--- | :--- |
-| **!** | For elements that are mandatory or marked must-support, we refer to the corresponding[rules of the IPS](https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support), which apply to this implementation guide as well. |
+Must Support and the handling of mandatory elements follow the KDS-wide [Conformance rules of the Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms).
 

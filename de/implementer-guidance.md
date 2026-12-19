@@ -1,10 +1,8 @@
-# Anleitung für Implementierende - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
+# Anleitung für Implementierende - MII Implementation Guide Microbiology v2027.0.0
 
 ## Anleitung für Implementierende
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese Seite sammelt, was zur Umsetzung des Moduls **Mikrobiologie** in FHIR-basierten Systemen benötigt wird (ETL aus Primärsystemen, FHIR-API, Validierung).
 
@@ -36,12 +34,12 @@ Die Konformitätsregeln gelten für den gesamten Kerndatensatz und werden vom Me
 
 ### Technische Artefakte
 
-* [Profile](profiles.md) — die 22 Profile mit ihren Einschränkungen, je eines pro Untersuchungsart sowie Befund und Probe
-* [Extensions](extensions.md) — die Norm hinter einer Empfindlichkeitsbewertung und der R5-Backport, der die auslösende Untersuchung trägt
-* [ValueSets](value-sets.md) — die 48 ValueSets, die das Modul definiert
-* [CodeSysteme](code-systems.md) — die vier, die das Modul selbst definiert, darunter die Interimscodes für Fälle, in denen noch kein LOINC- oder SNOMED-Code existiert
+* [Profile](profiles.md) — die Profile mit ihren Einschränkungen, je eines pro Untersuchungsart sowie Befund und Probe
+* [Extensions](extensions.md) — die Extensions des Moduls (Empfindlichkeitsnorm, Färbung, Bebrütung) und die HL7-Cross-Version-Extension für die auslösende Untersuchung
+* [ValueSets](value-sets.md) — die ValueSets, die das Modul definiert
+* [CodeSysteme](code-systems.md) — die CodeSysteme, die das Modul selbst definiert, darunter die Interimscodes für Fälle, in denen noch kein LOINC- oder SNOMED-Code existiert
 * [Capability Statements](capability-statements.md) — die REST-Anforderungen einschließlich Interaktionen und Suchparametern
-* [Suchparameter](search-parameters.md) — die vier, die das Modul definiert, darunter der für die auslösende Untersuchung
+* [Suchparameter](search-parameters.md) — die Suchparameter, die das Modul definiert, darunter der für die auslösende Untersuchung
 * [Beispiele](examples.md) — Musterressourcen
 * [ImplementationGuide-Ressource](ImplementationGuide-mii-ig-mikrobiologie.md) — die Paketversionen, auf die dieser Leitfaden tatsächlich auflöst, die globalen Profile und die Expansionsparameter
 
@@ -51,20 +49,20 @@ Vier Themen sind für die Umsetzung gesondert beschrieben:
 
 * [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.md) — welches Profil welche Aussage trägt, wie die vier Arten negativer Ergebnisse unterschieden werden und wie die Schritte eines diagnostischen Ablaufs verknüpft sind
 * [Interpretation](interpretation.md) — die Empfindlichkeitskategorien, die Norm, auf der sie beruhen, und das Verhältnis von Messwert und Bewertung
-* [FHIR-Profile – Hinweise zur Modellierung](fhir-profile.md) — die Konventionen hinter den Profilen: Postkoordination, die Methodenachse und die Abbildung diagnostischer Ketten
-* [Probe](probe.md) — die Abbildung des Probenmaterials über das Biobank-Modul
+* [FHIR-Profile – Modellierungshinweise](fhir-profile.md) — die Abbildung diagnostischer Ketten
+* [Probe](probe.md) — die Abbildung des Probenmaterials über das Basismodul
 
 ### Kontext im Gesamtprojekt – Bezüge zu anderen Modulen
 
-Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://simplifier.net/medizininformatikinitiative-modullabor) verbunden, wobei jedoch alle Observations und DiagnosticReports spezifisch für die Mikrobiologie sind.
+Dieses KDS-Modul ist eng mit dem [KDS-Modul Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/) verbunden, wobei jedoch alle Observations und DiagnosticReports spezifisch für die Mikrobiologie sind.
 
 Auch die genetischen Untersuchungen sind spezifisch für den mikrobiologischen Bereich und unterscheiden sich daher vom [KDS-Modul Molekulargenetischer Befundbericht](https://simplifier.net/medizininformatikinitiative-modulomics).
 
-Für die Beschreibung des Präparats verweisen wir auf das [KDS-Modul Biobank – Bioprobendaten](https://simplifier.net/medizininformatikinitiative-modulbiobank). Für die Beschreibung des Falles und der Organisation wird auf das [KDS-Modul Fall](https://simplifier.net/medizininformatikinitiative-modulfall) bzw. [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) verwiesen.
+Für die Beschreibung des Probenmaterials verweisen wir auf [SpecimenCore](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-biobank-specimen-core.html) des [KDS-Basismoduls](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/). Für die Beschreibung des Falles wird auf [KontaktGesundheitseinrichtung](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html) des KDS-Basismoduls, für die Organisation auf das [KDS-Modul Strukturdaten](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) verwiesen.
 
 ### Referenzen
 
-Das Modell basiert auf fachlich abgestimmten Konventionen mit dem RKI, MIO42 und HL7 Europe und berücksichtigt Entwicklungen im europäischen Kontext, insbesondere im Rahmen des European Health Data Space (EHDS).
+Das Modell basiert auf fachlich abgestimmten Konventionen mit dem RKI, MIO42 und der HL7 EU Lab Semantic Workgroup und berücksichtigt Entwicklungen im europäischen Kontext, insbesondere im Rahmen des European Health Data Space (EHDS).
 
 Die Erstellung erfolgte unter Einbeziehung von Fachvertreterinnen und Fachvertretern der Universitätsklinika und wurde mit einer Vertreterin der Deutschen Gesellschaft für Hygiene und Mikrobiologie diskutiert.
 
@@ -82,7 +80,7 @@ Für die Expansion von ValueSets und die Validierung von Codes wird der MII-Term
 
 * **URL:** [https://www.ontoserver.mii-termserv.de/](https://www.ontoserver.mii-termserv.de/)
 
-Der Zugang ist über Clientzertifikate geschützt und wird an Einrichtungen in Deutschland vergeben. Die Versionen, auf die dieser Leitfaden gepinnt ist, stehen in seinen [Expansionsparametern](Parameters-mii-param-mikrobio-manifest.md) — derzeit SNOMED CT `20260701` und LOINC `2.82`. Eine Expansion gegen eine andere Version kann eine andere Codemenge ergeben; die ValueSets dieses Moduls werden über LOINC-Achsenfilter gebildet, ein Versionswechsel verschiebt also die Mitgliedschaft und nicht nur die Anzeige.
+Der Zugang ist über Clientzertifikate geschützt und wird an Einrichtungen in Deutschland vergeben. Die Versionen, auf die dieser Leitfaden gepinnt ist, stehen in seinen [Expansionsparametern](Parameters-mii-param-mikrobio-manifest.md). Eine Expansion gegen eine andere Version kann eine andere Codemenge ergeben; die ValueSets dieses Moduls werden über LOINC-Achsenfilter gebildet, ein Versionswechsel verschiebt also die Mitgliedschaft und nicht nur die Anzeige.
 
 **Validierung**
 

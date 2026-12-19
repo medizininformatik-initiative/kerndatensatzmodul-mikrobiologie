@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Resistenzkategorie VRE negativ - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Resistenzkategorie VRE negativ**
+# MII EXA Mikrobio Resistenzkategorie VRE negativ - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Observation: MII EXA Mikrobio Resistenzkategorie VRE negativ
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md)
+Profil: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/reskat-vre-neg
 
@@ -26,7 +24,7 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
 
 **effective**: 2026-04-03 15:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
 **value**: Negative
 
@@ -34,8 +32,8 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
 
 **derivedFrom**: 
 
-* [Observation Microorganism or agent identified in Specimen](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
-* [Observation Cefcapene [Susceptibility]](Observation-mii-exa-mikrobio-empfindlichkeit.md)
+* [Observation Microorganism or agent identified in Specimen](Observation-mii-exa-mikrobio-vre-negativ-identifikation.md)
+* [Observation Vancomycin [Susceptibility]](Observation-mii-exa-mikrobio-vre-negativ-vancomycin.md)
 
 
 
@@ -46,7 +44,12 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-resistenzkategorie-vre-negativ",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {
@@ -70,7 +73,7 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -98,7 +101,7 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "260385009",
       "display" : "Negative"
     }]
@@ -107,10 +110,10 @@ Profile: [MII PR Mikrobio Resistenzkategorie Status](StructureDefinition-mii-pr-
     "reference" : "Specimen/mii-exa-mikrobio-probe"
   },
   "derivedFrom" : [{
-    "reference" : "Observation/mii-exa-mikrobio-workflow-vre-02-identifikation"
+    "reference" : "Observation/mii-exa-mikrobio-vre-negativ-identifikation"
   },
   {
-    "reference" : "Observation/mii-exa-mikrobio-empfindlichkeit"
+    "reference" : "Observation/mii-exa-mikrobio-vre-negativ-vancomycin"
   }]
 }
 

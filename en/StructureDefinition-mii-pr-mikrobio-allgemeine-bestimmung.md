@@ -1,18 +1,6 @@
-# MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)**
+# MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_Allgemeine_Bestimmung |
-
- 
-Allgemeine Bestimmung beschreibt die Identifikation eines Mikroorganismus oder infektiösen Agens in einer Probe, ohne Einschränkung auf ein vordefiniertes Ziel. 
 
 General determination describes the identification of a microorganism or infectious agent in a specimen, without restriction to a predefined target.
 
@@ -22,13 +10,13 @@ Preferred is `41852-5 |Microorganism or agent identified in Specimen|`. The same
 
 ### Result
 
-The result is the identified microorganism from `mii-vs-mikrobio-organismen-snomedct`. If the specimen was examined but no pathogen was identified, `260415000 |Not detected|` is given - not the omission of the Observation.
+The result is the identified microorganism from `mii-vs-mikrobio-organismen-snomedct`. Where the identification found no pathogen, `260415000 |Not detected|` is given. Where nothing grows in culture, no identification takes place; the negative result is then `No growth` in general culture.
 
 To be distinguished from the neighbouring negative cases:
 
 | | | |
 | :--- | :--- | :--- |
-| No pathogen identified | General determination | `260415000 \|Not detected\|` |
+| Identification found no pathogen | General determination | `260415000 \|Not detected\|` |
 | No growth in culture | [General culture](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md) | `264868006 \|No growth\|` |
 | A specific pathogen was sought and not found | [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) | `260415000 \|Not detected\|` |
 
@@ -36,7 +24,7 @@ To be distinguished from the neighbouring negative cases:
 
 ### Position in the diagnostic chain
 
-The general determination normally follows a culture whose growth it names, and points back at it through the `triggeredBy` extension with `type = reflex`; the [example](Observation-mii-exa-mikrobio-allgemeine-bestimmung.md) shows this. Susceptibility testing in turn follows the identification and points back here in the same way. [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) shows the chain as a whole.
+The general determination normally follows a culture whose growth it names, and points back at it through the `triggeredBy` extension with `type = reflex`; the [example](Observation-mii-exa-mikrobio-allgemeine-bestimmung.md) shows this. Susceptibility testing in turn follows the identification and points back here in the same way. The identification carries the colony count of its organism through `hasMember`. With a microscopic identification the amount seen is given in `component[menge]`, as in microscopy. [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) shows the chain as a whole.
 
 ### Examples
 
@@ -44,17 +32,21 @@ Example (minimal):
 
 [mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.md)
 
+Only normal flora grown, without naming an organism ([Normal flora](profilauswahl-und-abgrenzung.md#normal-flora)):
+
+[mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md)
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md)
-* Examples for this Profile: [Observation/mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.md) and [Observation/mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
+* Examples for this Profile: [Observation/mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md), [Observation/mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md), [Observation/mii-exa-mikrobio-allgemeine-bestimmung](Observation-mii-exa-mikrobio-allgemeine-bestimmung.md), [Observation/mii-exa-mikrobio-mrgn-negativ-identifikation](Observation-mii-exa-mikrobio-mrgn-negativ-identifikation.md)... Show 3 more, [Observation/mii-exa-mikrobio-vre-negativ-identifikation](Observation-mii-exa-mikrobio-vre-negativ-identifikation.md), [Observation/mii-exa-mikrobio-workflow-urin-02-identifikation](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.md) and [Observation/mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
 * CapabilityStatements using this Profile: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -196,12 +188,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Allgemeine_Bestimmung",
   "title" : "MII PR Mikrobio Allgemeine Bestimmung (Identifizierung)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -232,6 +224,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
     }]
   }],
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -241,6 +258,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",
@@ -307,7 +336,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
       "id" : "Observation.value[x]:valueCodeableConcept",
       "path" : "Observation.value[x]",
       "sliceName" : "valueCodeableConcept",
-      "short" : "Identifizierter Mikroorganismus oder 'Not detected', wenn kein Erreger identifiziert wurde. Ein unbestimmbares Ergebnis wird ueber dataAbsentReason abgebildet.",
+      "short" : "Identifizierter Mikroorganismus; 23506009 'Normal flora' oder ein spezifischeres Kind, wenn nur Normalflora gewachsen ist; oder 'Not detected', wenn die Identifizierung keinen Erreger ergab. Waechst in der Kultur nichts, ist das 'No growth' in der Allgemeinen Kultur. Unbestimmbar: dataAbsentReason.",
       "type" : [{
         "code" : "CodeableConcept"
       }],
@@ -325,6 +354,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
       }
     },
     {
+      "id" : "Observation.interpretation",
+      "path" : "Observation.interpretation",
+      "short" : "Als Normalflora bewertet: 23506009 'Normal flora' — bei reiner Normalflora zusaetzlich zum Wert, bei einem benannten Erreger als dessen Bewertung."
+    },
+    {
       "id" : "Observation.method",
       "path" : "Observation.method",
       "binding" : {
@@ -340,6 +374,126 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-a
         "code" : "Reference",
         "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-probe"]
       }]
+    },
+    {
+      "id" : "Observation.hasMember",
+      "path" : "Observation.hasMember",
+      "short" : "Keimzahl des identifizierten Erregers",
+      "comment" : "Die Keimzahl ist eine eigene Observation (MII_PR_Mikrobio_Keimzahl) und keine Komponente: Sie hat eine eigene Methode und oft einen eigenen Zeitpunkt. Die Identifizierung verweist mit hasMember auf sie; bei mehreren Erregern aus einer Probe ist das die Zuordnung der Zahl zu ihrem Erreger und Pflicht."
+    },
+    {
+      "id" : "Observation.component",
+      "path" : "Observation.component",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this.code"
+        }],
+        "description" : "Slicing nach dem Komponenten-Code.",
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.component:menge",
+      "path" : "Observation.component",
+      "sliceName" : "menge",
+      "short" : "Nur bei mikroskopischer Identifizierung: wie viel des Erregers gesehen wurde, z. B. 441517005 'Present two plus out of three plus'.",
+      "definition" : "Wie viel des Befunds gesehen wurde: als semiquantitativer Wert, als Zaehlung je Gesichtsfeld oder als Intervall einer solchen Zaehlung.",
+      "min" : 0,
+      "max" : "1",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:menge.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "103392008"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:menge.value[x]",
+      "path" : "Observation.component.value[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      },
+      "type" : [{
+        "code" : "Quantity"
+      },
+      {
+        "code" : "CodeableConcept"
+      },
+      {
+        "code" : "Range"
+      }]
+    },
+    {
+      "id" : "Observation.component:menge.value[x]:valueCodeableConcept",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueCodeableConcept",
+      "short" : "Semiquantitativer Wert, z. B. 'Few' oder 'Present two plus out of three plus'.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikroskopie-semiquantitativ-snomed"
+      }
+    },
+    {
+      "id" : "Observation.component:menge.value[x]:valueQuantity",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueQuantity",
+      "short" : "Zaehlung je Gesichtsfeld, UCUM-Einheit /[HPF]. Fuer offene Grenzen wird Quantity.comparator verwendet, z. B. '<10/GF' als comparator = '<', value = 10.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "Observation.component:menge.value[x]:valueQuantity.code",
+      "path" : "Observation.component.value[x].code",
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum"
+      }
+    },
+    {
+      "id" : "Observation.component:menge.value[x]:valueRange",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueRange",
+      "short" : "Zaehlung je Gesichtsfeld als Intervall, UCUM-Einheit /[HPF] — z. B. '10-25/GF' als low = 10, high = 25.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }]
+    },
+    {
+      "id" : "Observation.component:menge.value[x]:valueRange.low.code",
+      "path" : "Observation.component.value[x].low.code",
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum"
+      }
+    },
+    {
+      "id" : "Observation.component:menge.value[x]:valueRange.high.code",
+      "path" : "Observation.component.value[x].high.code",
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikroskopie-gesichtsfeld-einheiten-ucum"
+      }
     }]
   }
 }

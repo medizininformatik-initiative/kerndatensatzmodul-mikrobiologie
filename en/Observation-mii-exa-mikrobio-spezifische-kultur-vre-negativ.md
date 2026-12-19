@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Spezifische Kultur VRE negativ - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Spezifische Kultur VRE negativ**
+# MII EXA Mikrobio Spezifische Kultur VRE negativ - MII Implementation Guide Microbiology v2027.0.0
 
 ## Example Observation: MII EXA Mikrobio Spezifische Kultur VRE negativ
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md)
+Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/spez-kultur-vre-neg-1
 
@@ -26,9 +24,9 @@ Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mik
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
-**value**: Not detected (qualifier value)
+**value**: Not detected
 
 **method**: Organism specific culture
 
@@ -43,7 +41,12 @@ Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mik
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-spezifische-kultur-vre-negativ",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {
@@ -67,7 +70,7 @@ Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mik
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -81,7 +84,7 @@ Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mik
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "13316-5",
       "display" : "Vancomycin resistant enterococcus [Presence] in Specimen by Organism specific culture"
     }]
@@ -96,15 +99,15 @@ Profile: [MII PR Mikrobio Spezifische Bestimmung](StructureDefinition-mii-pr-mik
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "260415000",
-      "display" : "Not detected (qualifier value)"
+      "display" : "Not detected"
     }]
   },
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "703752003",
       "display" : "Organism specific culture"
     }]

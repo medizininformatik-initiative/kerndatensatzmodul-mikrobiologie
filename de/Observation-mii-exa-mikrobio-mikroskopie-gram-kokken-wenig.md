@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken**
+# MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken - MII Implementation Guide Microbiology v2027.0.0
 
 ## Beispiel Observation: MII EXA Mikrobio Allgemeine Mikroskopie wenig grampositive Kokken
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.md)
+Profil: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mikrobio-mikroskopie.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **MII EX Mikrobio Färbung**: Gram stain method
 
@@ -28,9 +26,9 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
-**value**: Gram-positive cocci in clusters (finding)
+**value**: Gram-positive cocci in clusters
 
 **specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimen#probe-1; status = available; type = Specimen; receivedTime = 2026-04-02 08:30:00+0100](Specimen-mii-exa-mikrobio-probe.md)
 
@@ -50,14 +48,19 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-mikroskopie-gram-kokken-wenig",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-faerbung",
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "62777006",
         "display" : "Gram stain method"
       }]
@@ -85,7 +88,7 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -99,7 +102,7 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "664-3",
       "display" : "Microscopic observation [Identifier] in Specimen by Gram stain"
     }]
@@ -114,9 +117,9 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "70003006",
-      "display" : "Gram-positive cocci in clusters (finding)"
+      "display" : "Gram-positive cocci in clusters"
     }]
   },
   "specimen" : {
@@ -126,7 +129,7 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "103392008",
         "display" : "Semi-quantitative value"
       }]
@@ -134,7 +137,7 @@ Profile: [MII PR Mikrobio Allgemeine Mikroskopie](StructureDefinition-mii-pr-mik
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "57176003",
         "display" : "Few"
       }]

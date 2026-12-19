@@ -1,8 +1,4 @@
-# MII EXA Mikrobio Resistenzmechanismen Determinanten - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Mikrobio Resistenzmechanismen Determinanten**
+# MII EXA Mikrobio Resistenzmechanismen Determinanten - MII Implementation Guide Microbiology v2027.0.0
 
 ## Example Observation: MII EXA Mikrobio Resistenzmechanismen Determinanten
 
@@ -12,7 +8,9 @@
 
 -------
 
-Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md)
+Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Observation Instance Identifier/res-mech-1
 
@@ -20,15 +18,15 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
 
 **category**: Laboratory, Microbiology
 
-**code**: Microorganism gene tested for [Identifier] by Molecular method
+**code**: Methicillin resistance mecA gene [Presence] by Molecular method
 
 **subject**: [Anonymous Patient (no stated gender), DoB Unknown ( https://example.org/fhir/sid/test-patient#111)](Patient-mii-exa-mikrobio-patient.md)
 
 **effective**: 2026-04-02 10:00:00+0100
 
-**performer**: [Organization Universitätsklinikum Musterstadt](Organization-mii-exa-mikrobio-labor.md)
+**performer**: [Universitätsklinikum Musterstadt (https://example.org/fhir/sid/test-organizations#mibi-labor-1)](Organization-mii-exa-mikrobio-labor.md)
 
-**value**: Detected (qualifier value)
+**value**: Detected
 
 **method**: Polymerase chain reaction technique
 
@@ -43,7 +41,12 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
   "resourceType" : "Observation",
   "id" : "mii-exa-mikrobio-resistenzmechanismen-determinanten",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "identifier" : [{
     "type" : {
@@ -67,7 +70,7 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "code" : "26436-6",
       "display" : "Laboratory studies (set)"
     }]
@@ -81,9 +84,9 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
-      "code" : "92249-2",
-      "display" : "Microorganism gene tested for [Identifier] by Molecular method"
+      "version" : "2.83",
+      "code" : "48813-0",
+      "display" : "Methicillin resistance mecA gene [Presence] by Molecular method"
     }]
   },
   "subject" : {
@@ -96,15 +99,15 @@ Profile: [MII PR Mikrobio Resistenzmechanismen Determinanten](StructureDefinitio
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "260373001",
-      "display" : "Detected (qualifier value)"
+      "display" : "Detected"
     }]
   },
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "258066000",
       "display" : "Polymerase chain reaction technique"
     }]

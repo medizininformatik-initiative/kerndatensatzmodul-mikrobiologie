@@ -1,18 +1,6 @@
-# MII PR Mikrobio Allgemeine Mikroskopie - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Allgemeine Mikroskopie**
+# MII PR Mikrobio Allgemeine Mikroskopie - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Allgemeine Mikroskopie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_Allgemeine_Mikroskopie |
-
- 
-Allgemeine Mikroskopie beschreibt die morphologische Beobachtung von Mikroorganismen in einer Probe mittels mikroskopischer Untersuchung, optional mit Färbetechniken (z. B. Gramfärbung). Das Ergebnis ist eine morphologische Gruppe, keine Spezies. 
 
 General microscopy describes the morphological observation of microorganisms in a specimen by microscopic examination, optionally with staining techniques (e.g. Gram stain). The result is a morphological group, not a species.
 
@@ -22,19 +10,15 @@ It is the open half of microscopy: the code asks what is there to see, and the a
 
 The stain is carried in `extension[faerbung]`, coded with the descendants of `37926009 |Microbial stain method (procedure)|` — the same codes the HL7 EU Lab Semantic Workgroup uses. Give it whenever a stain was used, including where the test code already names it: it is then readable in one place, whichever code a laboratory chooses. `Observation.method` carries the microscopy technique only, which for native microscopy without a stain is the one statement to be made.
 
-**Ballot question 2 — where does the staining technique belong?** This module deviates from the model under discussion in the HL7 EU Lab Semantic Workgroup: it carries the stain in `extension[faerbung]` on the Observation, not in `Specimen.processing.procedure`. The codes are the same. Can your site supply the stain on the Specimen, or do you need the extension?
+### Staining on the Observation
 
-What keeps this module from relying on the Specimen is that it presupposes a Specimen resource, which ballot question 1 puts in doubt. Because the terminology is the same on either route, a later move changes the element and nothing else.
+The stain is carried in `extension[faerbung]`, not in `Specimen.processing` as in the model of the HL7 EU Lab Semantic Workgroup; the codes are the same. The reason: a specimen is often stained several times without the LIS creating sub-specimens. Only on the Observation does it stay clear which stain belongs to which finding. For the EU model, one derived specimen is created per stain.
 
 ### Morphology together with its amount
 
 The most common Gram finding needs two statements at once — **few** Gram-positive cocci — and `value[x]` can carry only one of them. The morphology is the value and the amount is a component, `component[menge]`. The same component, with the same code and the same answers, carries the amount in [Specific microscopy](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.md).
 
-Its code is `103392008 |Semi-quantitative value|`, the concept the HL7 EU Lab Semantic Workgroup proposes for this component. A LOINC code has been requested for the same purpose and will take its place once it exists. Besides the semiquantitative grade the component takes a count per high power field, as a `Quantity` or as a `Range`.
-
-**Ballot question 4 — can you process a component for the amount?** Both microscopy profiles carry the amount in `component[menge]`, following the HL7 EU Lab Semantic Workgroup, which uses a component for the amount of a single finding and `hasMember` to group several findings of one examination.
-
-The component reverses a decision of this release cycle: `2027.0.0-alpha.1` removed components from this very profile and moved them into standalone Observations.
+Its code is `103392008 |Semi-quantitative value|`, the concept the HL7 EU Lab Semantic Workgroup proposes for this component. A LOINC code has been requested for the same purpose and will take its place once it exists. Besides the semi-quantitative value the component takes a count per field of view (`/[HPF]` or `/[LPF]`), as a `Quantity` or as a `Range`.
 
 ### Examples
 
@@ -52,7 +36,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -194,12 +178,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Allgemeine_Mikroskopie",
   "title" : "MII PR Mikrobio Allgemeine Mikroskopie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-17",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -231,6 +215,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
   }],
   "purpose" : "Dieses Profil beschreibt mikroskopische Beobachtungen der Morphologie.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -240,6 +249,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",
@@ -302,7 +323,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
     {
       "id" : "Observation.code",
       "path" : "Observation.code",
-      "short" : "Bevorzugt 105059-0 'Microscopic observation [Identifier] in Specimen', weil es die Faerbung nicht in den Code zieht. 664-3 '... by Gram stain' ist gleichwertig zulaessig; die Faerbung wird in beiden Faellen zusaetzlich in extension[faerbung] angegeben, damit sie unabhaengig von der Codewahl an einer Stelle auswertbar ist.",
+      "short" : "Empfohlen: 105059-0 'Microscopic observation [Identifier] in Specimen', weil der Code die Faerbung nicht enthaelt. Zulaessig sind auch die Codes mit Faerbung im Namen, z. B. 664-3 '... by Gram stain'. Die Faerbung wird in jedem Fall in extension[faerbung] angegeben, damit sie unabhaengig von der Codewahl an einer Stelle auswertbar ist.",
       "binding" : {
         "strength" : "extensible",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-allgemeine-mikroskopie-tests-loinc"
@@ -371,7 +392,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
       "path" : "Observation.component",
       "sliceName" : "menge",
       "short" : "Semiquantitative Menge oder Zaehlung des berichteten Befunds",
-      "definition" : "Wie viel des Befunds gesehen wurde: als semiquantitative Stufe, als Zaehlung je Gesichtsfeld oder als Intervall einer solchen Zaehlung.",
+      "definition" : "Wie viel des Befunds gesehen wurde: als semiquantitativer Wert, als Zaehlung je Gesichtsfeld oder als Intervall einer solchen Zaehlung.",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
@@ -411,7 +432,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-m
       "id" : "Observation.component:menge.value[x]:valueCodeableConcept",
       "path" : "Observation.component.value[x]",
       "sliceName" : "valueCodeableConcept",
-      "short" : "Semiquantitative Stufe, z. B. 'Few' oder 'Present two plus out of three plus'.",
+      "short" : "Semiquantitativer Wert, z. B. 'Few' oder 'Present two plus out of three plus'.",
       "min" : 0,
       "max" : "1",
       "type" : [{

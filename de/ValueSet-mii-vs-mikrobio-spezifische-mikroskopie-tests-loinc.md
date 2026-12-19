@@ -1,18 +1,6 @@
-# MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC]**
+# MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC] - MII Implementation Guide Microbiology v2027.0.0
 
 ## ValueSet: MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-spezifische-mikroskopie-tests-loinc | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_VS_Mikrobio_Spezifische_Mikroskopie_Tests_LOINC |
-
- 
-Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen das gesuchte Objekt und die Färbetechnik im Code benannt sind; das Ergebnis ist der Nachweis, die Menge steht in der Mengenkomponente. 
 
  **References** 
 
@@ -36,13 +24,23 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
 {
   "resourceType" : "ValueSet",
   "id" : "mii-vs-mikrobio-spezifische-mikroskopie-tests-loinc",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-spezifische-mikroskopie-tests-loinc",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Mikrobio_Spezifische_Mikroskopie_Tests_LOINC",
   "title" : "MII VS Mikrobio Spezifische Mikroskopie Tests [LOINC]",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -64,7 +62,7 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen das gesuchte Objekt und die Färbetechnik im Code benannt sind; das Ergebnis ist der Nachweis, die Menge steht in der Mengenkomponente.",
+  "description" : "Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen das gesuchte Objekt und die Färbetechnik oder die Mikroskopie als Verfahren im Code benannt sind; das Ergebnis ist der Nachweis, die Menge steht in der Mengenkomponente.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -75,7 +73,7 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
   "compose" : {
     "include" : [{
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "filter" : [{
         "property" : "PROPERTY",
         "op" : "=",
@@ -99,7 +97,7 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "filter" : [{
         "property" : "PROPERTY",
         "op" : "=",
@@ -123,7 +121,7 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
     },
     {
       "system" : "http://loinc.org",
-      "version" : "2.82",
+      "version" : "2.83",
       "filter" : [{
         "property" : "PROPERTY",
         "op" : "=",
@@ -143,6 +141,72 @@ Tests-ValueSet für die spezifische Mikroskopie: ordinale LOINC-Codes, bei denen
         "property" : "STATUS",
         "op" : "=",
         "value" : "ACTIVE"
+      }]
+    },
+    {
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "filter" : [{
+        "property" : "CLASS",
+        "op" : "=",
+        "value" : "LP7819-8"
+      },
+      {
+        "property" : "PROPERTY",
+        "op" : "=",
+        "value" : "LP217195-9"
+      },
+      {
+        "property" : "SCALE_TYP",
+        "op" : "=",
+        "value" : "LP7751-3"
+      },
+      {
+        "property" : "METHOD_TYP",
+        "op" : "=",
+        "value" : "LP6393-5"
+      },
+      {
+        "property" : "STATUS",
+        "op" : "=",
+        "value" : "ACTIVE"
+      }]
+    },
+    {
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "filter" : [{
+        "property" : "CLASS",
+        "op" : "=",
+        "value" : "LP7819-8"
+      },
+      {
+        "property" : "PROPERTY",
+        "op" : "=",
+        "value" : "LP217195-9"
+      },
+      {
+        "property" : "SCALE_TYP",
+        "op" : "=",
+        "value" : "LP7751-3"
+      },
+      {
+        "property" : "METHOD_TYP",
+        "op" : "=",
+        "value" : "LP6398-4"
+      },
+      {
+        "property" : "STATUS",
+        "op" : "=",
+        "value" : "ACTIVE"
+      }]
+    },
+    {
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "concept" : [{
+        "code" : "107527-4",
+        "display" : "Clue cells [Presence] in Vaginal fluid"
       }]
     }]
   }

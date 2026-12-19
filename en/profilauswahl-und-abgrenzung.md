@@ -1,8 +1,4 @@
-# Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Profile Selection and Delimitation**
+# Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0
 
 ## Profile Selection and Delimitation
 
@@ -12,7 +8,7 @@ Detection, susceptibility testing and classification are different diagnostic st
 
 ### Which profiles belong to my laboratory area
 
-A profile appears under more than one area on purpose. The model is method-neutral: how an investigation was performed is stated in `Observation.method`, not by choosing a different profile. Specific determination therefore serves the molecular bench and the serology bench alike.
+A profile appears under more than one area on purpose. The model is method-neutral: how an investigation was performed is stated in `Observation.method`, not by choosing a different profile. Specific determination therefore serves the molecular bench and the serology bench alike. Microscopy is the one exception; see [below](#own-profile).
 
 **Culture**
 
@@ -63,8 +59,9 @@ A profile is defined by the **question asked and the type of its result**, not b
 * **Qualitative detection** has one result space — `Detected` / `Not detected` — whether the target was found by PCR or by immunoassay. One profile suffices, and `Observation.method` says which technique produced it.
 * **Quantitative measurement** does not. Copies per millilitre, a concentration and a dilution step are different result spaces with different units, so molecular pathogen load, quantitative antigen/antibody testing and titre are separate profiles.
 * **Culture** is separate again for the same reason: its result is neither an organism nor detected/not-detected, but growth or no growth.
+* **Microscopy** is the exception. A targeted microscopic detection also answers `Detected` / `Not detected`, but it carries the stain and an amount related to the field of view, and its target is often not a pathogen (leukocytes, clue cells). It is therefore specific microscopy even when the code names a pathogen, such as **Giardia** or **Plasmodium**. Immunofluorescence counts as an immunological technique and belongs to specific determination, even though it is read under the microscope.
 
-So the rule is the same in each case; only the number of distinct result spaces differs.
+Apart from microscopy, the rule is the same in each case; only the number of distinct result spaces differs.
 
 ### One test code, two profiles
 
@@ -92,7 +89,7 @@ The argument against pre-coordination is code explosion — a culture code multi
 
 The exemption covers [Titre](StructureDefinition-mii-pr-mikrobio-titer.md), [Avidity](StructureDefinition-mii-pr-mikrobio-aviditaet.md), [Antigen/antibody quantitative](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.md) and the **serological use** of [Specific determination](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) — that last profile serves the molecular bench as well, where the convention continues to apply, so the exemption there attaches to the use and not to the profile.
 
-A Specimen resource is still expected in every case: ballot question 1 is unaffected. What the exemption permits is a test code that names serum; it does not permit leaving `Observation.specimen` empty.
+A Specimen resource is still required in every case. What the exemption permits is a test code that names serum; it does not permit leaving `Observation.specimen` empty.
 
 One further trait of serological reporting is worth knowing: the diagnosis often follows from several results read together rather than from any one of them. That statement belongs in `DiagnosticReport.conclusion` — see [Diagnostic report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md).
 
@@ -105,10 +102,6 @@ The HL7 EU Lab Semantic Workgroup puts this as a core principle and states it mo
 So the method is to be given even where the test code already carries it — a culture reported under `11475-1 |… by Culture|` should still name whether it was aerobic or anaerobic. In microscopy the stain is not part of the method: it is given in [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.md), also where the test code names it, and `Observation.method` keeps the microscopy technique.
 
 This guide states that as a **recommendation**, not as a requirement. `Observation.method` is `0..1` Must Support in the laboratory base profile, and making it mandatory across every investigation profile would invalidate conformant data that exists today. The one place it is enforced is where the statement is otherwise ambiguous: General culture with the method-neutral code `41852-5`.
-
-**Ballot question 5 — can you supply `Observation.method` for every result?** The HL7 EU Lab Semantic Workgroup asks for it always; this guide only recommends it. Would making it mandatory be deliverable at your site?
-
-Two things follow from a yes. A later version can raise `Observation.method` to `1..1`, and the special-case invariant on General culture becomes unnecessary — `41852-5` plus a method is then unambiguous everywhere, so the recommendation to prefer the method-bearing `11475-1` largely falls away.
 
 ### Two granularities on the same axis
 
@@ -125,20 +118,37 @@ From that follows a consequence worth knowing. SNOMED holds `(finding)` codes on
 
 For a consumer that means one rule: **read the granularity from the profile or the test code, never from `value[x]` alone.** A query for identified organisms that filters only on the value will also return morphological groups from microscopy. The test codes are disjoint — the microscopy codes against `41852-5` — so no ambiguity arises; only a query written carelessly gets more than it asked for.
 
-A species identification never belongs in microscopy, even when it was made down a microscope.
+An undirected species identification does not belong in general microscopy, even when it was made down a microscope: it is a general determination with the method microscopy, and the amount is given there in `component[menge]`. Where the search was targeted and the code names the organism, it is specific microscopy.
+
+#### Assigning microscopy findings
+
+Whether an amount is present does not change the profile; the amount always goes in `component[menge]`.
+
+| | | | | |
+| :--- | :--- | :--- | :--- | :--- |
+| Gram-negative cocci | General microscopy | `105059-0` | `18383003 \|Gram-negative coccus\|` | – |
+| Gram-negative cocci, ++ of +++ | General microscopy | `105059-0` | `18383003 \|Gram-negative coccus\|` | `441517005 \|Present two plus out of three plus\|` |
+| Giardia, sought specifically under the microscope | Specific microscopy | `104404-9`(cysts),`104405-6`(trophozoites) | `260373001 \|Detected\|` | optional |
+| Giardia, open investigation | General determination | `41852-5` | `78181009 \|Giardia duodenalis\|`, method microscopy | – |
+| **P. falciparum**in a blood smear, ++ | General determination | `41852-5` | `30020004 \|Plasmodium falciparum\|`, method microscopy | `441517005 \|Present two plus out of three plus\|` |
+| no bacteria | General determination | `23667-9` | `260415000 \|Not detected\|`, method microscopy | – |
+| no yeasts, Gram stain | Specific microscopy | `74759-2` | `260415000 \|Not detected\|` | – |
 
 ### Delimitation of the three statement types
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| Is a predefined target detectable? (non-culture) | Specific determination | LOINC detection test, e.g.`105904-7` | `Detected`/`Not detected` |
+| Is a predefined target detectable? (molecular, immunological or biochemical) | Specific determination | LOINC detection test, e.g.`105904-7` | `Detected`/`Not detected` |
+| Is a predefined object visible under the microscope? | Specific microscopy | LOINC presence code with a stain or microscopy, e.g.`104404-9` | `Detected`/`Not detected` |
 | Is a predefined microorganism there, sought by culture? | Specific determination | LOINC culture test, e.g.`13316-5` | `Detected`/`Not detected` |
 | Is a resistance gene detectable? | Resistance mechanisms / determinants | LOINC determinant, e.g.`48813-0` | `Detected`/`Not detected` |
-| How susceptible is an identified isolate to a substance? | Susceptibility | LOINC`[Susceptibility]`, e.g.`29258-1` | MIC as`Quantity`, assessment in`interpretation`(S / I / R) |
+| How susceptible is an identified isolate to a substance? | Susceptibility | LOINC`[Susceptibility]`, e.g.`29258-1` | MIC as`Quantity`, assessment in`interpretation`(S / I / R); without a measured value, the category in`valueCodeableConcept` |
 | Which MRGN class does an identified Gram-negative isolate belong to? | MRGN class | `99780-9` | Classification value, e.g.`3MRGN`, or`keine-mrgn-klasse` |
 | Does a detected pathogen meet the criteria of a defined resistance category? | Resistance category status | `mrsa-status`,`vre-status`,`lre-status`,`lvre-status`(MII) | `Positive`/`Negative` |
 
 ### Negative results
+
+Negative results are preferably reported explicitly, for example as `Not detected` or `No growth`. A missing Observation is ambiguous: it may mean "negative" or "not examined". Reporting negative results is not mandatory, however.
 
 #### Negative targeted pathogen detection
 
@@ -178,6 +188,8 @@ The three cases in direct comparison, each for VRE:
 | VRE was sought and not found (molecular) | Specific determination | `105904-7` | `Not detected` |
 | An**Enterococcus**present is not a VRE | Resistance category status | `vre-status` | `Negative` |
 
+"No MRGN class" and status `Negative` are likewise preferably reported but not mandatory: many LIS record them only for resistant organisms.
+
 ### Resistance categories
 
 The resistance category status always assesses **one** named category. Including a category must be justified on domain grounds; not every individual antimicrobial resistance is a resistance category. In particular, no implicit derivation from the SNOMED subtree "antimicrobial resistant organism" takes place.
@@ -203,29 +215,41 @@ Observation: Bacterial susceptibility panel (29576-6), no value
 
 ```
 
+`hasMember` also links an identification to the colony count of its organism:
+
+```
+Organism identified (41852-5): Escherichia coli
+  hasMember → Colony count (49223-1): 10⁵ [CFU]/mL
+
+```
+
+As a component of the identification the colony count would share its method and time, but it is a step of its own. The rule: a component where the amount is produced in the same step as the finding (microscopy); an Observation of its own linked through `hasMember` where it is not (colony count).
+
 The three mechanisms have distinct jobs and should not be substituted for one another:
 
 | | |
 | :--- | :--- |
-| `hasMember` | grouping — a panel or battery held together by an organizer |
+| `hasMember` | grouping of findings that belong together: a panel under an organizer, or an identification with its colony count |
 | `triggeredBy` | reflex — the later investigation points back at what caused it |
 | `derivedFrom` | derivation — a result computed or interpreted from another result |
 
 `triggeredBy` in particular is not a grouping mechanism. And `derivedFrom` runs from the derived result to its basis, not the other way round: a qualitative detection carries `derivedFrom` pointing at the [Ct value](StructureDefinition-mii-pr-mikrobio-ct-wert.md) it was read from, never the reverse.
 
-This guide describes the pattern but does not profile it. `Observation.hasMember` is available unconstrained from the laboratory base profile, and an organizer profile would create a canonical of its own for something FHIR already settles.
+This guide describes the organizer but does not profile it. `Observation.hasMember` is available unconstrained from the laboratory base profile, and an organizer profile would create a canonical of its own for something FHIR already settles.
 
 ### Diagnostic chain on positive detection
 
-A positive targeted detection can trigger follow-up diagnostics:
+The chain depends on how the target was detected.
+
+**Direct detection** (molecular, antigen): the result is there first and can trigger follow-up diagnostics.
 
 ```
-Positive targeted detection
-(Specific determination, any technique)
+Specific determination, direct detection
+  e.g. 105904-7, real-time PCR: Detected
         │
         │ triggeredBy (reflex)
         ▼
-possibly further identification
+possibly culture and identification of the isolate
         │
         │ triggeredBy (reflex)
         ▼
@@ -241,25 +265,99 @@ Resistance category status
 
 ```
 
-Where the detection is already pathogen-specific, the target is defined in the test code. After `MRSA detected` or `VRE detected`, no separate identification need follow. If it is omitted, the susceptibility refers directly to the detection and the resistance category status does not list it in `derivedFrom`.
+Where the detection is pathogen-specific, such as `MRSA detected` by PCR, the identification may be omitted; the susceptibility then refers to the detection directly.
 
-For the triggering relationship, the R5 backport extension `extension-Observation.triggeredBy` with `type = reflex` is used, as described under [FHIR Profiles - Modelling Notes](fhir-profile.md). The last step is the exception named there: the resistance category status is **derived** from several investigations and is not a triggered follow-up investigation - here `derivedFrom` captures the semantics. Those investigations SHOULD be given so that the basis of the assessment remains traceable.
+**Detection by culture** (targeted culture): the follow-up steps refer to the culture. Its `Detected` is settled only after identification and testing, as the final version of the same Observation. Here the identification is not optional.
 
-Complete example of a chain:
+```
+Specific determination, targeted culture
+  e.g. 13316-5 VRE [Presence] … by Organism specific culture
+  final result: Detected, after the two following steps
+        │
+        │ triggeredBy (reflex)
+        ▼
+Identification of the isolate that grew (General determination)
+  e.g. Enterococcus faecium, MALDI-TOF
+        │
+        │ triggeredBy (reflex)
+        ▼
+Susceptibility
+  e.g. vancomycin R
+        │
+        ├── possibly resistance mechanisms / determinants
+        │
+        │ derivedFrom
+        ▼
+Resistance category status
+  e.g. VRE status
+  Positive / Negative
 
-Step 1 - positive VRE detection by pathogen-specific culture:
+```
 
-[mii-exa-mikrobio-workflow-vre-01-kultur](Observation-mii-exa-mikrobio-workflow-vre-01-kultur.md)
+Linking the workflow is optional. Where more than one organism was identified from a specimen, however, it MUST be recognisable which organism a result belongs to: through a shared [isolate specimen](probe.md#isolate-specimen) or through the reference. With a single organism the reference SHOULD be given.
 
-Step 2 - further identification of the isolate (optional):
+| | |
+| :--- | :--- |
+| Colony count | the identification carries it through`hasMember`(only this way, not through the isolate specimen) |
+| Susceptibility, resistance mechanisms/determinants | `triggeredBy`to the identification |
+| MRGN class, resistance category status | `derivedFrom`to their basis; derived, not triggered |
 
-[mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
+Example chain, detection by culture:
 
-Step 3 - susceptibility testing:
+1. [mii-exa-mikrobio-workflow-vre-01-kultur](Observation-mii-exa-mikrobio-workflow-vre-01-kultur.md)— VRE culture, final result Detected
+1. [mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)— identification of the isolate
+1. [mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)— susceptibility
+1. [mii-exa-mikrobio-resistenzkategorie-vre-positiv](Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.md)— VRE status
 
-[mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)
+### Diagnostic chain in general culture
 
-Step 4 - derived resistance category status:
+The most common workflow: the culture shows growth, the identification names the organism, and colony count and susceptibility refer to it.
 
-[mii-exa-mikrobio-resistenzkategorie-vre-positiv](Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.md)
+```
+General culture
+  e.g. 11475-1: Organism growth
+        │
+        │ triggeredBy (reflex)
+        ▼
+Identification of the isolate that grew (General determination)
+  e.g. Escherichia coli, MALDI-TOF
+        │
+        ├── hasMember: colony count, e.g. 10⁵ [CFU]/mL
+        │
+        │ triggeredBy (reflex)
+        ▼
+Susceptibility, one Observation per antimicrobial
+        │
+        │ derivedFrom (identification and susceptibilities)
+        ▼
+MRGN class
+  e.g. 3MRGN
+
+```
+
+The rules of the previous section on the link to the organism apply.
+
+Example chain, urine culture with **Escherichia coli**:
+
+* Specimens: [urine](Specimen-mii-exa-mikrobio-probe-urin.md), [isolate](Specimen-mii-exa-mikrobio-probe-urin-isolat.md)
+
+1. [Culture](Observation-mii-exa-mikrobio-workflow-urin-01-kultur.md)
+1. [Identification](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.md)
+1. [Colony count](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.md)
+1. Susceptibility:[piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.md),[cefotaxime](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md),[ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md),[meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md)
+1. [MRGN class](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.md)
+
+### Normal flora
+
+Normal flora is reported by the identification, not by the culture, as in the model of the HL7 EU Lab Semantic Workgroup. The value is `23506009 |Normal flora|` or a more specific child, e.g. `1003772006 |Normal flora of pharynx|`; `interpretation` always carries `23506009`. The culture has no `interpretation`.
+
+| | | |
+| :--- | :--- | :--- |
+| only normal flora, e.g. urethral flora in urine | `365698005 \|Organism growth\|` | `value``31021000087105 \|Normal urogenital microbiota\|`,`interpretation``23506009` |
+| **S. aureus**, besides normal flora | `365698005 \|Organism growth\|` | one per component:**S. aureus**; normal flora as above |
+| organism assessed as normal flora, e.g.**S. epidermidis**in a wound swab | `365698005 \|Organism growth\|` | `value`the organism,`interpretation``23506009` |
+
+`23506009` is not in the organism hierarchy; a query on `interpretation` `23506009` finds everything assessed as normal flora.
+
+Examples: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md) (only normal flora), [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md) (**S. epidermidis** assessed as normal flora)
 

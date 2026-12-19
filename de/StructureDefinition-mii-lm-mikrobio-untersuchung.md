@@ -1,18 +1,6 @@
-# MII LM Mikrobio Untersuchung - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Mikrobio Untersuchung**
+# MII LM Mikrobio Untersuchung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logisches Modell: MII LM Mikrobio Untersuchung ( Abstrakt ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_LM_Mikrobio_Untersuchung |
-
- 
-Gemeinsame Angaben aller mikrobiologischen Untersuchungen [DE] 
 
 **Usages:**
 
@@ -25,33 +13,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(7 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII LM Mikrobio Untersuchung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung)](StructureDefinition-mii-lm-mikrobio-untersuchung.md)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -62,16 +33,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(7 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII LM Mikrobio Untersuchung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung)](StructureDefinition-mii-lm-mikrobio-untersuchung.md)
 
  
 
@@ -86,16 +47,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-mikrobio-untersuchung",
   "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics",
     "valueCode" : "can-be-target"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Untersuchung",
   "title" : "MII LM Mikrobio Untersuchung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -176,7 +147,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "id" : "mii-lm-mikrobio-untersuchung.Probenmaterial",
       "path" : "mii-lm-mikrobio-untersuchung.Probenmaterial",
       "short" : "Probenmaterial",
-      "definition" : "Untersuchtes Probenmaterial. Die Probenart wird über das Probenmaterial abgebildet und nicht über präkoordinierte Untersuchungscodes.",
+      "definition" : "Untersuchtes Probenmaterial. Die Probenart wird über das Probenmaterial abgebildet und nicht über präkoordinierte Untersuchungscodes. Für Untersuchungen eines Erregers kann es ein Isolat sein, das auf die Ursprungsprobe verweist.",
       "min" : 1,
       "max" : "1",
       "type" : [{
@@ -215,6 +186,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       "max" : "1",
       "type" : [{
         "code" : "dateTime"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchung.Untersuchungsmethode",
+      "path" : "mii-lm-mikrobio-untersuchung.Untersuchungsmethode",
+      "short" : "Untersuchungsmethode",
+      "definition" : "Eingesetztes Untersuchungsverfahren. Bindet das Profil einer Untersuchungsart ein eigenes ValueSet, ist die Methode dort näher beschrieben.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
       }]
     },
     {

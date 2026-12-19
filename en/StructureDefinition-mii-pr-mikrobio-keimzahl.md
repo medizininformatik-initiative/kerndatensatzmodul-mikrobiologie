@@ -1,20 +1,16 @@
-# MII PR Mikrobio Keimzahl - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Keimzahl**
+# MII PR Mikrobio Keimzahl - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Keimzahl 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_Keimzahl |
+Colony count describes the determination of viable microorganisms in a specimen: quantitatively as colony-forming units per volume, per mass or per specimen, or semi-quantitatively (+ to ++++), for example from a streaked swab.
 
- 
-Keimzahl beschreibt die quantitative Bestimmung lebensfähiger Mikroorganismen in einer Probe als koloniebildende Einheiten je Volumen, je Masse oder als Anzahl je Probe. 
+### Count or semi-quantitative value
 
-Colony count describes the quantitative determination of viable microorganisms in a specimen as colony-forming units per volume or mass.
+A count is given with a quantitative code such as `49223-1` as a `Quantity` in `value[x]`, its assessment in `interpretation`. Where nothing was counted (+ to ++++), the semi-quantitative value is given with the ordinal code `565-2` in `value[x]`; the quantitative codes require a number.
+
+### Link to the organism
+
+The identification of the organism carries the colony count through `hasMember`; where several organisms grew from one specimen this is required.
 
 ### Examples
 
@@ -22,17 +18,21 @@ Example (minimal):
 
 [mii-exa-mikrobio-keimzahl](Observation-mii-exa-mikrobio-keimzahl.md)
 
+Semi-quantitative, without a count:
+
+[mii-exa-mikrobio-keimzahl-semiquantitativ](Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.md)
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Mikrobio Diagnostic Report](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md)
-* Examples for this Profile: [Observation/mii-exa-mikrobio-keimzahl-katheterspitze](Observation-mii-exa-mikrobio-keimzahl-katheterspitze.md) and [Observation/mii-exa-mikrobio-keimzahl](Observation-mii-exa-mikrobio-keimzahl.md)
+* Examples for this Profile: [Observation/mii-exa-mikrobio-keimzahl-katheterspitze](Observation-mii-exa-mikrobio-keimzahl-katheterspitze.md), [Observation/mii-exa-mikrobio-keimzahl-semiquantitativ](Observation-mii-exa-mikrobio-keimzahl-semiquantitativ.md), [Observation/mii-exa-mikrobio-keimzahl](Observation-mii-exa-mikrobio-keimzahl.md) and [Observation/mii-exa-mikrobio-workflow-urin-03-keimzahl](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.md)
 * CapabilityStatements using this Profile: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-pr-mikrobio-keimzahl.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -174,12 +174,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Keimzahl",
   "title" : "MII PR Mikrobio Keimzahl",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -201,7 +201,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Keimzahl beschreibt die quantitative Bestimmung lebensfähiger Mikroorganismen in einer Probe als koloniebildende Einheiten je Volumen, je Masse oder als Anzahl je Probe.",
+  "description" : "Keimzahl beschreibt die Bestimmung lebensfähiger Mikroorganismen in einer Probe: quantitativ als koloniebildende Einheiten je Volumen, je Masse oder je Probe, oder semiquantitativ (+ bis ++++), etwa beim Ausstrich.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -211,6 +211,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
   }],
   "purpose" : "Dieses Profil beschreibt die Keimzahlbestimmung.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "sct-concept",
+    "uri" : "http://snomed.info/conceptdomain",
+    "name" : "SNOMED CT Concept Domain Binding"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "sct-attr",
+    "uri" : "http://snomed.org/attributebinding",
+    "name" : "SNOMED CT Attribute Binding"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
@@ -220,6 +245,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
+    },
+    {
+      "id" : "Observation.extension",
+      "path" : "Observation.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
     },
     {
       "id" : "Observation.extension:triggeredBy-r5",
@@ -279,6 +316,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
       "path" : "Observation.value[x]",
       "type" : [{
         "code" : "Quantity"
+      },
+      {
+        "code" : "CodeableConcept"
       }]
     },
     {
@@ -299,6 +339,19 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
       }
     },
     {
+      "id" : "Observation.value[x]:valueCodeableConcept",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueCodeableConcept",
+      "short" : "Semiquantitativer Wert, wenn nicht gezaehlt wurde, mit dem ordinalen Code 565-2. Die quantitativen Codes verlangen eine Zaehlung als Quantity.",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ"
+      }
+    },
+    {
       "id" : "Observation.dataAbsentReason",
       "path" : "Observation.dataAbsentReason",
       "binding" : {
@@ -309,9 +362,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-k
     {
       "id" : "Observation.interpretation",
       "path" : "Observation.interpretation",
+      "short" : "Semiquantitative Einordnung einer Zaehlung. Sind value und interpretation beide semiquantitativ, nennen sie denselben Wert.",
       "binding" : {
         "strength" : "extensible",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-labor-laborergebnis-semiquantitativ"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ"
       }
     },
     {

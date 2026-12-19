@@ -1,17 +1,14 @@
-# Anleitung - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Anleitung**
+# Anleitung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Anleitung
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Das Modul **Mikrobiologie** fokussiert den Nachweis, die Charakterisierung und Beschreibung von Mikroorganismen (z. B. Bakterien, Viren, Pilzen, Prionen und Protozoen). Das Informationsmodell ermöglicht eine gemeinsame und standardisierte Beschreibung verschiedener Untersuchungen in Form von FHIR Observations. Ziel ist die Abdeckung der häufigsten mikrobiologischen Laborverfahren.
 
 Die Ergebnisse von Empfindlichkeitstests können sowohl gemäß den Definitionen des European Committee on Antimicrobial Susceptibility Testing ([EUCAST](https://www.eucast.org/)) als auch des Clinical & Laboratory Standards Institute ([CLSI](https://clsi.org/)) angegeben werden. Ein eigener DiagnosticReport fasst die Ergebnisse zusammen, die zu einem mikrobiologischen Befund gehören.
 
-Für alle Untersuchungen, die dieses Informationsmodell nicht abdeckt, kann das [KDS-Modul Labor](https://simplifier.net/medizininformatikinitiative-modullabor) verwendet werden.
+Für alle Untersuchungen, die dieses Informationsmodell nicht abdeckt, kann das [KDS-Modul Labor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/de/) verwendet werden.
 
 Die ausführlich behandelten Themen haben eigene Seiten:
 

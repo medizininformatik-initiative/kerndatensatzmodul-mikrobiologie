@@ -1,4 +1,3 @@
-<!-- MIGRATED verbatim from Simplifier page: MIIIGModulMikrobiologie/Technische-Implementierung/FHIR-Profile/Kultur/Empfindlichkeit.page.md  -->
 Empfindlichkeit beschreibt das Ergebnis der phänotypischen Resistenztestung eines Erregers gegenüber antimikrobiellen Substanzen unter Bezug auf ein Normsystem.
 
 Die Resistenz eines bereits identifizierten Erregers gegen eine einzelne Substanz wird hier abgebildet, etwa ein linezolidresistenter Enterococcus über `29258-1 |Linezolid [Susceptibility]|` mit `interpretation` R; der Negativfall ist `interpretation` S. Der zielgerichtete Nachweis eines resistenten Erregers als solchen gehört dagegen in die Nachweisprofile — siehe [Profilauswahl und Abgrenzung](profilauswahl-und-abgrenzung.html).
@@ -14,7 +13,7 @@ gemessenen MHK —, sitzt die Norm dort, `interpretation.extension[Norm]`, ebenf
 zu nennen, aus dem sie stammt, und sie muss nicht mehr doppelt geschrieben werden,
 nur damit die Norm einen Platz hat.
 
-Zwei Abweichungen von der europäischen Abstimmung seien hier benannt. Sie verlangt
+Zwei Abweichungen vom Modell der HL7 EU Lab Semantic Workgroup seien hier benannt. Es verlangt
 Untersuchungscodes ohne präkoordiniertes Verfahren, und dieser Leitfaden bevorzugt
 sie ebenfalls — `100044-7 |Cefcapene [Susceptibility]|` statt der Variante
 „… by Broth dilution", weil das Verfahren nach `Observation.method` gehört. Die
@@ -28,7 +27,9 @@ kein Messwert vorliegt.
 Die Empfindlichkeitstestung folgt der Identifizierung des Erregers, den sie
 bewertet, und verweist über die `triggeredBy`-Extension mit `type = reflex` auf
 sie zurück. Fand keine eigene Identifizierung statt, weil der Nachweis bereits
-erregerspezifisch war, verweist sie unmittelbar auf diesen Nachweis.
+erregerspezifisch war, verweist sie unmittelbar auf diesen Nachweis. Bei
+mehreren Erregern aus einer Probe ist dieser Verweis Pflicht, sofern nicht
+dieselbe Isolat-Probe referenziert wird.
 
 [Resistenzkategorie-Status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.html)
 und [MRGN-Klasse](StructureDefinition-mii-pr-mikrobio-mrgn-klasse.html) stehen am

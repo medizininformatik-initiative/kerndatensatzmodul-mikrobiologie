@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Extensions - MII Implementation Guide Microbiology v2027.0.0-ballot2</title>
+    <title>Extensions - MII Implementation Guide Microbiology v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"5"}
     h3,h4,h5,h6{--heading-prefix:"5"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Microbiology</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot2 - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -181,10 +184,11 @@
      only one sub-menu level is supported.
 
      STRUCTURE: this menu implements the TF-KDS-agreed module menu (see
-     docs/page-structure.md for the full structure with cardinalities).
+     mii-kds-module-template/docs/page-structure.md for the full structure with cardinalities).
      Entries marked OPTIONAL (0..1) below may be removed per module — the
-     removal procedure per entry is in docs/optional-pages.md in this
-     repository. Entries without a marker are mandatory (1..1).
+     removal procedure per entry is in
+     mii-kds-module-template/docs/optional-pages.md. Entries without a marker are
+     mandatory (1..1).
 
      LINK-ONLY ENTRIES (no page of their own):
      - "Datasets and Descriptions" points at the Logical Models page
@@ -196,13 +200,13 @@
        (#structures-logical-models) is invisible to the IG Publisher's link
        validator — it injects a marker anchor into the menu (rendered as an
        EMPTY menu entry) and logs a broken-link ERROR on every page's QA.
-       Full analysis: docs/page-structure.md, "Datasets and Descriptions".
+       Full analysis: mii-kds-module-template/docs/page-structure.md, "Datasets and Descriptions".
      - The four Conformance entries point at the KDS-wide conformance rules of
        the Meta module (kerndatensatz-meta). INTERIM: the Meta module has no
        published IG rendering yet (only a CI build with no conformance pages),
        so these link to the authoritative meta-wiki sections; switch them to
        the Meta IG's menu entries once a stable rendering exists (Gate item in
-       docs/page-structure.md). -->
+       mii-kds-module-template/docs/page-structure.md). -->
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
   <li><a href="index.html">Home</a></li>
   <li class="dropdown">
@@ -277,9 +281,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -292,6 +297,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -299,7 +305,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Extensions</b></li>
@@ -322,9 +328,10 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Microbiology - Local Development build (v2027.0.0-ballot2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Microbiology (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Extensions</h2>
   
+
 
 
 
@@ -341,6 +348,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#mii-ex-mikrobio-empfindlichkeit-norm" id="markdown-toc-mii-ex-mikrobio-empfindlichkeit-norm">MII EX Mikrobio Empfindlichkeit Norm</a></li>
+  <li><a href="#mii-ex-mikrobio-färbung" id="markdown-toc-mii-ex-mikrobio-färbung">MII EX Mikrobio Färbung</a></li>
+  <li><a href="#mii-ex-mikrobio-bebrütung" id="markdown-toc-mii-ex-mikrobio-bebrütung">MII EX Mikrobio Bebrütung</a></li>
   <li><a href="#r5-triggering-observations" id="markdown-toc-r5-triggering-observations">R5: Triggering observation(s)</a></li>
 </ul>
 
@@ -350,10 +359,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      menu structure (one page per artifact type).
      German mirror: input/translations/de/pagecontent/extensions.md. -->
 
-<p>The module defines <strong>one</strong> extension of its own, following the MII naming
-convention <code class="language-plaintext highlighter-rouge">MII_EX_&lt;Module&gt;_&lt;Name&gt;</code>, and vendors <strong>one</strong> HL7 cross-version
-extension it cannot yet obtain from a package. The profiles that use them are on
-the <a href="profiles.html">Profiles</a> page.</p>
+<p>The module defines <strong>three</strong> extensions of its own, following the MII naming
+convention <code class="language-plaintext highlighter-rouge">MII_EX_&lt;Module&gt;_&lt;Name&gt;</code>, and uses <strong>one</strong> HL7 cross-version
+extension. The profiles that use them are on the <a href="profiles.html">Profiles</a> page.</p>
 
 <h3 id="mii-ex-mikrobio-empfindlichkeit-norm">MII EX Mikrobio Empfindlichkeit Norm</h3>
 
@@ -362,27 +370,46 @@ names the normative system on whose breakpoints a susceptibility category rests 
 <code class="language-plaintext highlighter-rouge">EUCAST</code>, <code class="language-plaintext highlighter-rouge">CLSI</code> or <code class="language-plaintext highlighter-rouge">Andere</code>, from
 <a href="ValueSet-mii-vs-mikrobio-susceptibility-norm.html">MII VS Mikrobio Susceptibility Norm</a>.</p>
 
-<p>Its context is <code class="language-plaintext highlighter-rouge">Observation.interpretation</code>, not the Observation, and that is the
+<p>Its context is <code class="language-plaintext highlighter-rouge">Observation.interpretation</code> and, where only the category is
+reported, <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, never the Observation itself, and that is the
 point: a category is meaningless without the breakpoints behind it, and the same
 MIC is susceptible under one norm and resistant under another. Hanging on the
 assessment lets one measured MIC carry a EUCAST and a CLSI category side by side,
 each with its own norm. <a href="StructureDefinition-mii-pr-mikrobio-empfindlichkeit.html">Susceptibility</a>
-requires it once per interpretation (<code class="language-plaintext highlighter-rouge">1..1 MS</code>). The reasoning is set out under
-<a href="interpretation.html">Interpretation</a>, including the open point that the norm's
-<em>version</em> is not yet expressible.</p>
+requires it once per assessment (<code class="language-plaintext highlighter-rouge">1..1 MS</code>). The reasoning is set out under
+<a href="interpretation.html">Interpretation</a>.</p>
+
+<h3 id="mii-ex-mikrobio-färbung">MII EX Mikrobio Färbung</h3>
+
+<p><a href="StructureDefinition-mii-ex-mikrobio-faerbung.html">mii-ex-mikrobio-faerbung</a>
+gives the stain used for a microscopic examination, coded like the HL7 EU Lab
+Semantic Workgroup codes it. Its context is the Observation, not
+<code class="language-plaintext highlighter-rouge">Specimen.processing</code>: one specimen is often stained several times without
+sub-specimens, and only the Observation shows which stain belongs to which
+finding. <a href="StructureDefinition-mii-pr-mikrobio-mikroskopie.html">General microscopy</a>
+and <a href="StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.html">Specific microscopy</a>
+use it.</p>
+
+<h3 id="mii-ex-mikrobio-bebrütung">MII EX Mikrobio Bebrütung</h3>
+
+<p><a href="StructureDefinition-mii-ex-mikrobio-bebruetung.html">mii-ex-mikrobio-bebruetung</a>
+gives how long and at which temperature a culture was incubated: <code class="language-plaintext highlighter-rouge">dauer</code> as a
+<code class="language-plaintext highlighter-rouge">Duration</code>, <code class="language-plaintext highlighter-rouge">temperatur</code> as a <code class="language-plaintext highlighter-rouge">Range</code> in °C, both optional. A single set
+temperature goes into <code class="language-plaintext highlighter-rouge">low</code> and <code class="language-plaintext highlighter-rouge">high</code> alike, e.g. 36 °C as 36–36 °C. It sits on the
+Observation for the same reason as the stain: one specimen is often cultured
+several times under different conditions. With a negative result the duration
+states after how long nothing grew.
+<a href="StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.html">General culture</a>
+and <a href="StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.html">Specific determination</a>
+use it, the latter for a targeted culture.</p>
 
 <h3 id="r5-triggering-observations">R5: Triggering observation(s)</h3>
 
-<p><a href="StructureDefinition-ext-R5-Observation.triggeredBy.html">ext-R5-Observation.triggeredBy</a>
-is <strong>not</strong> an MII extension. It is a copy of the HL7 cross-version extension
-<code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy</code>,
-which backports the R5 element <code class="language-plaintext highlighter-rouge">Observation.triggeredBy</code> to R4, kept under its
-original canonical, publisher and work group.</p>
-
-<p>It is vendored because Simplifier did not support the <code class="language-plaintext highlighter-rouge">xver</code> packages, which broke
-snapshot generation. Once the module can depend on the package again, this copy is
-removed and the dependency restored — the canonical does not change, so consumers
-are unaffected.</p>
+<p><a href="https://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Observation.triggeredBy.html">ext-R5-Observation.triggeredBy</a>
+is <strong>not</strong> an MII extension. It is the HL7 cross-version extension
+<code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy</code>
+from the package <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.xver-r5.r4</code> 0.1.0, which backports the R5 element
+<code class="language-plaintext highlighter-rouge">Observation.triggeredBy</code> to R4.</p>
 
 <p>The module uses it to model the reflex chain: an investigation records the
 investigation that triggered it, with <code class="language-plaintext highlighter-rouge">type = reflex</code>. See
@@ -406,9 +433,11 @@ makes the chain searchable.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -416,8 +445,12 @@ makes the chain searchable.</p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Sep 14, 2026 18:28+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-19 13:51:00 +0000">
+    2026-12-19
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -427,9 +460,8 @@ makes the chain searchable.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -440,10 +472,25 @@ makes the chain searchable.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

@@ -1,8 +1,4 @@
-# Guidance for Researchers - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Researchers**
+# Guidance for Researchers - MII Implementation Guide Microbiology v2027.0.0
 
 ## Guidance for Researchers
 
@@ -43,8 +39,10 @@ Four subjects decide whether microbiological data is read correctly:
 
 * [Profile Selection and Delimitation](profilauswahl-und-abgrenzung.md) — which profile carries which statement. This matters most for negative findings, because "negative" is four different statements here: no growth in culture, a target sought and not found, an assessed pathogen that does not meet a resistance category, and an investigation that yielded no usable result at all. Counting them together produces a wrong denominator.
 * [Interpretation](interpretation.md) — how a susceptibility result is assessed, and the norm the assessment rests on. S, I and R are only comparable between sites when the underlying rule set is known, which is why it travels with the result.
-* [FHIR Profiles – Modelling Notes](fhir-profile.md) — how the steps of a diagnostic workflow are linked. Any query that follows an isolate from culture to susceptibility depends on these relations, and the three of them mean different things: `triggeredBy` a triggered follow-up investigation, `derivedFrom` a derived result, `hasMember` a panel.
+* [FHIR Profiles – Modelling Notes](fhir-profile.md) — why a triggered follow-up investigation is linked with `triggeredBy` and not with `derivedFrom`.
 * [Specimen](probe.md) — what was measured from, and which module owns that description.
 
 One pitfall is worth naming here, because it cannot be seen from a resource alone: a coarse microscopic morphology such as **Gram-positive coccus** is an organism code in SNOMED CT and therefore also a member of the organism value set used for identification. A query asking "which organisms were identified" must filter by profile or test code rather than by `value[x]` alone, or it will count morphological groups as species. The test codes themselves are disjoint, so no ambiguity remains once the filter is right.
+
+A second pitfall concerns resistance categories such as VRE or MRSA. A VRE detected by culture may appear twice: as a specific determination (e.g. `13316-5` = Detected) and as a resistance category status (`vre-status` = Positive). Both are allowed, because laboratory systems keep the culture result and the MRE classification of the isolate separately. To count cases, query both profiles and count once per patient and specimen, linking an isolate to its original specimen through `Specimen.parent`.
 

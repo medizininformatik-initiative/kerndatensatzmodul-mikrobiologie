@@ -1,9 +1,8 @@
-# Profile - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Profile**
+# Profile - MII Implementation Guide Microbiology v2027.0.0
 
 ## Profile
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese Seite listet die FHIR-Profile des Moduls **Mikrobiologie**. Sie folgen der MII-Namenskonvention `MII_PR_<Modul>_<Name>`. Die Extensions des Moduls stehen auf der Seite [Extensions](extensions.md).
 
@@ -31,7 +30,7 @@ In diesem Abschnitt werden Bestimmungs-Beobachtungen beschrieben (allgemeine/spe
 
 ### Quantitative Tests
 
-In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikoerper, Titer, molekulare Pathogenlast).
+In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikörper, Titer, molekulare Pathogenlast).
 
 * [Antigen/Antikörper, quantitativ](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.md)
 * [Titer](StructureDefinition-mii-pr-mikrobio-titer.md)
@@ -39,7 +38,7 @@ In diesem Abschnitt werden quantitative Tests beschrieben (Antigen/Antikoerper, 
 
 ### Weitere Eigenschaften
 
-In diesem Abschnitt werden weitere Eigenschaften als eigenständige Observationen beschrieben (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, MRE Klasse, Aviditaet).
+In diesem Abschnitt werden weitere Eigenschaften als eigenständige Observationen beschrieben (Virulenz, Resistenzmechanismus, MRGN, voraussichtliche Empfindlichkeit, Resistenzkategorie-Status, Avidität).
 
 * [Virulenzfaktor](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.md)
 * [Resistenzmechanismen / Determinanten](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md)

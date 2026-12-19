@@ -1,14 +1,6 @@
-# Home - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII Implementation Guide Microbiology v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ImplementationGuide/mii-ig-mikrobiologie | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_IG_Mikrobiologie |
 
 ### Introduction
 
@@ -18,11 +10,11 @@ The module describes the investigations carried out in laboratories to detect, i
 
 **Note on the state of the underlying model.** In the course of a harmonisation process between the RKI, MIO42 and the MII, the microbiology data model was fundamentally revised, and the agreements were extended to the European context (EHDS).
 
-That European model is **not yet final**. This release represents its current state as faithfully as an implementable specification allows: where the underlying agreements leave a question open, this guide states the decision it took and why. Points deliberately left open are listed under [Ballot questions](#ballot-questions), and we ask for comment on them. Implementers should expect changes in the areas concerned.
+That European model is **not yet final**. This release represents its current state as faithfully as an implementable specification allows: where the underlying agreements leave a question open, this guide states the decision it took and why.
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 For data management and integration in data integration centres (DIC), software developers and system architects building FHIR-based solutions.
 
@@ -30,7 +22,7 @@ For data management and integration in data integration centres (DIC), software 
 * → [Guidance for Implementers](implementer-guidance.md) — conformance, artifacts, validation
 * → [Logical Models](logical-models.md) and [UML Diagrams](uml-diagrams.md) — the conceptual view
 
-##### Researchers
+#### Researchers
 
 For scientists working with MII data.
 
@@ -49,21 +41,10 @@ Components of Observations were moved into separate profiles in this version.
 
 | | |
 | :--- | :--- |
-| Date | not yet published |
-| Version | 2027.0.0-ballot2 (CalVer`YYYY.n.n`) |
+| Date | 2026-12-18 |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
-
-### Ballot questions
-
-This is a ballot candidate. The points below are deliberately left open, and we ask for comment on them during the ballot. Each is stated in full on the page it belongs to.
-
-1. **[Is a Specimen resource always available?](probe.md#ballot-question-1)**— every investigation profile in this module requires`Observation.specimen`.
-1. **[Where does the staining technique belong?](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#ballot-question-2)**— this module carries it in an extension and deviates from the European coordination, which places it on the Specimen.
-1. **[Is incubation duration and temperature representable via `Specimen.processing`?](probe.md#ballot-question-3)**— FHIR and the MII provide the pieces; the question is whether sites can supply them.
-1. **[Can you process a component for a semiquantitative amount?](StructureDefinition-mii-pr-mikrobio-mikroskopie.md#ballot-question-4)**— the module follows the European coordination here, and the component reverses a decision of this release cycle.
-1. **[Can you supply `Observation.method` for every result?](profilauswahl-und-abgrenzung.md#ballot-question-5)**— the HL7 EU Lab Semantic Workgroup asks for it always; this guide only recommends it, and your answer decides more than one question.
-1. **[Is `Detected` / `Not detected` enough for a targeted culture?](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md#ballot-question-6)**— one profile now covers targeted detection whatever the technique; the European coordination binds growth codes for culture and this guide deviates.
 
 ### Contents
 
@@ -77,7 +58,7 @@ This is a ballot candidate. The points below are deliberately left open, and we 
 
 This module is part of the MII Core Dataset; the other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
-This module builds on the [KDS module Laboratory report](https://simplifier.net/medizininformatikinitiative-modullabor); the formal dependency is declared as `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. The relations to the Molecular genetic report, Biobank, Case and Structural data modules are described on [Guidance for Implementers](implementer-guidance.md).
+This module builds on the [KDS module Laboratory report](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/); the formal dependency is declared as `de.medizininformatikinitiative.kerndatensatz.laborbefund` in `sushi-config.yaml`. The relations to the Laboratory report, Molecular genetic report, Base and Structural data modules are described on [Guidance for Implementers](implementer-guidance.md).
 
 ### Imprint
 
@@ -86,6 +67,8 @@ This guide was created within the Medical Informatics Initiative and is subject,
 ### Contact
 
 Questions about this publication can be asked on the HL7 FHIR Zulip [chat.fhir.org](https://chat.fhir.org) in the `german/mi-initiative` stream, or on the MII Zulip [mii.zulipchat.com](https://mii.zulipchat.com/) in the `MII-Kerndatensatz` stream. Comments and issues are welcome as **Issues** on [GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-mikrobiologie/issues).
+
+Contact persons:
 
 * Eugenia Rinaldi, Charité
 * Karoline Buckow, TMF - Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.

@@ -1,18 +1,6 @@
-# MII LM Mikrobio Befund - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Mikrobio Befund**
+# MII LM Mikrobio Befund - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logisches Modell: MII LM Mikrobio Befund 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_LM_Mikrobio_Befund |
-
- 
-Logical Model des mikrobiologischen Befunds für die grafische Darstellung des Mikrobiologie-Datenmodells 2027 [DE] 
 
 **Usages:**
 
@@ -24,33 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(4 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII LM Mikrobio Untersuchung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung)](StructureDefinition-mii-lm-mikrobio-untersuchung.md)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -61,16 +32,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(4 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII LM Mikrobio Untersuchung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung)](StructureDefinition-mii-lm-mikrobio-untersuchung.md)
 
  
 
@@ -84,13 +45,23 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-mikrobio-logical-model",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-logical-model-de",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Befund",
   "title" : "MII LM Mikrobio Befund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -212,12 +183,23 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mikro
       }]
     },
     {
+      "id" : "mii-lm-mikrobio-logical-model-de.Beurteilung",
+      "path" : "mii-lm-mikrobio-logical-model-de.Beurteilung",
+      "short" : "Beurteilung",
+      "definition" : "Zusammenfassende Beurteilung des Labors im Freitext, etwa wenn sich die Aussage erst aus mehreren Einzelergebnissen ergibt.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }]
+    },
+    {
       "id" : "mii-lm-mikrobio-logical-model-de.Anforderung",
       "path" : "mii-lm-mikrobio-logical-model-de.Anforderung",
       "short" : "Anforderung",
-      "definition" : "Zugrunde liegende Laboranforderung.",
-      "min" : 0,
-      "max" : "1",
+      "definition" : "Zugrunde liegende Laboranforderung; ein Befund kann mehrere Anforderungen zusammenfassen.",
+      "min" : 1,
+      "max" : "*",
       "type" : [{
         "code" : "Reference",
         "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/ServiceRequest"]

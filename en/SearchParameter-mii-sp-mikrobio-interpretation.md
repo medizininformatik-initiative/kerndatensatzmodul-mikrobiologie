@@ -1,18 +1,6 @@
-# mii-sp-mikrobio-interpretation - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-mikrobio-interpretation**
+# mii-sp-mikrobio-interpretation - MII Implementation Guide Microbiology v2027.0.0
 
 ## SearchParameter: mii-sp-mikrobio-interpretation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-norm-kategorie | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-04-02 | *Computable Name*:MII_SP_Mikrobio_NormKategorie |
-
- 
-Suchparameter für die Normkategorie der Empfindlichkeitsextension 
 
 
 
@@ -22,12 +10,22 @@ Suchparameter für die Normkategorie der Empfindlichkeitsextension
 {
   "resourceType" : "SearchParameter",
   "id" : "mii-sp-mikrobio-interpretation",
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/SearchParameter/Observation-norm-kategorie",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Mikrobio_NormKategorie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-04-02",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -49,7 +47,7 @@ Suchparameter für die Normkategorie der Empfindlichkeitsextension
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Suchparameter für die Normkategorie der Empfindlichkeitsextension",
+  "description" : "Norm (EUCAST, CLSI, andere), auf der die Empfindlichkeitskategorie beruht; an interpretation oder, wenn die Kategorie ohne Messwert in value steht, an valueCodeableConcept.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -60,7 +58,7 @@ Suchparameter für die Normkategorie der Empfindlichkeitsextension
   "code" : "norm-kategorie",
   "base" : ["Observation"],
   "type" : "token",
-  "expression" : "Observation.interpretation.extension('https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm').value.ofType(CodeableConcept)"
+  "expression" : "Observation.interpretation.extension('https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm').value.ofType(CodeableConcept) | Observation.value.ofType(CodeableConcept).extension('https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-ex-mikrobio-empfindlichkeit-norm').value.ofType(CodeableConcept)"
 }
 
 ```

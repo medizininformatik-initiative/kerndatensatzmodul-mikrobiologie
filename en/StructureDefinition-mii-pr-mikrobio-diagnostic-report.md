@@ -1,18 +1,6 @@
-# MII PR Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Mikrobio Diagnostic Report**
+# MII PR Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0
 
 ## Resource Profile: MII PR Mikrobio Diagnostic Report 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Mikrobio_Diagnostic_Report |
-
- 
-Mikrobiologischer Befundbericht zur Zusammenfassung und Kontextualisierung zugehöriger mikrobiologischer Untersuchungsergebnisse. 
 
 Microbiological diagnostic report for summarising and contextualising related microbiological investigation results.
 
@@ -25,7 +13,7 @@ Microbiological diagnostic report for summarising and contextualising related mi
 | `mibi-category` | 1..1 | Marks the report as microbiological:`v2-0074#MB \|Microbiology\|`, mandatory, plus optionally`18725-2 \|Microbiology studies\|` |
 | `mibi-sub-category` | 0..* | Clinical report type from`mii-vs-mikrobio-befundtyp-loinc`, e.g.`92894-5 \|Microbiology - bacterial studies\|` |
 
-The report type is optional. A report that cannot be assigned to any of the study types, or that is to be classified only generally, is represented via `mibi-category` alone - a general report-type code is not needed for that and does not exist in this LOINC family either.
+The report type is optional. A report that cannot be assigned to any of the study types, or that is to be classified only generally, is represented via `mibi-category` alone - a general report-type code is not needed for that and does not exist in this LOINC family either. The same applies where the study type cannot be read from the source data.
 
 If a report covers several study types, for instance detection of bacteria **and** fungi, several sub-types are given:
 
@@ -33,7 +21,7 @@ If a report covers several study types, for instance detection of bacteria **and
 "category": [
   { "coding": [
       { "system": "http://terminology.hl7.org/CodeSystem/v2-0074", "code": "MB", "display": "Microbiology" },
-      { "system": "http://loinc.org", "code": "18725-2", "display": "Mikrobiologie" } ] },
+      { "system": "http://loinc.org", "code": "18725-2", "display": "Microbiology studies" } ] },
   { "coding": [ { "system": "http://loinc.org", "code": "92894-5",
                   "display": "Microbiology - bacterial studies" } ] },
   { "coding": [ { "system": "http://loinc.org", "code": "96398-3",
@@ -71,7 +59,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -213,12 +201,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-d
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Diagnostic_Report",
   "title" : "MII PR Mikrobio Diagnostic Report",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -250,6 +238,21 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-d
   }],
   "purpose" : "Dieses Profil beschreibt den mikrobiologischen DiagnosticReport.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "DiagnosticReport",
@@ -259,11 +262,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mikrobio-d
     "element" : [{
       "id" : "DiagnosticReport",
       "path" : "DiagnosticReport"
-    },
-    {
-      "id" : "DiagnosticReport.basedOn",
-      "path" : "DiagnosticReport.basedOn",
-      "max" : "1"
     },
     {
       "id" : "DiagnosticReport.category",

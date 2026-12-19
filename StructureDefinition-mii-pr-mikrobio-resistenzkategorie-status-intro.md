@@ -28,13 +28,13 @@ The categories are not mutually exclusive: a linezolid- and vancomycin-resistant
 | Value                 | Meaning |
 |-----------------------|---|
 | `10828004 - Positive` | The assessed pathogen meets the criteria of the category given in `code`. |
-| `260385009- Negative` | The pathogen was sufficiently assessed on the basis of the investigations relevant to this category and does not meet the criteria. |
+| `260385009 - Negative` | The pathogen was sufficiently assessed on the basis of the investigations relevant to this category and does not meet the criteria. |
 
 `Negative` explicitly does **not** mean: negative targeted pathogen detection, no resistance present, pathogen not detected, or insufficient diagnostics performed. If the category could not be assessed sufficiently, `Negative` is not given; `dataAbsentReason` is set instead.
 
 ### Derivation
 
-The category assessment is a derived clinical statement. The underlying investigations are referenced via `Observation.derivedFrom`. Possible inputs are: pathogen identification, susceptibility testing, and resistance mechanisms or resistance determinants.
+The category assessment is a derived clinical statement. The underlying investigations are referenced via `Observation.derivedFrom`; where several organisms grew from one specimen this is required unless the same isolate specimen is referenced. Possible inputs are: pathogen identification, susceptibility testing, and resistance mechanisms or resistance determinants.
 
 These investigations **should** be given so that the basis of the assessment remains traceable.
 

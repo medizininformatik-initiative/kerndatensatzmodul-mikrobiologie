@@ -1,18 +1,16 @@
-# Profilauswahl und Abgrenzung - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Profilauswahl und Abgrenzung**
+# Profilauswahl und Abgrenzung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Profilauswahl und Abgrenzung
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Nachweis, Empfindlichkeitstestung und Klassifikation sind unterschiedliche diagnostische Aussagen und werden in diesem Modul über unterschiedliche Profile abgebildet. Diese Seite beschreibt die Abgrenzung, die Darstellung negativer Ergebnisse und die Verknüpfung der Untersuchungen zu einer diagnostischen Kette.
 
-> **Kernsatz:** Ein negatives Ergebnis eines zielgerichteten Erregernachweises wird unabhängig vom Verfahren über Spezifische Bestimmung bzw. Spezifische Kultur abgebildet. MRGN-Klassifikation und Resistenzkategorie-Status setzen dagegen einen bereits nachgewiesenen Erreger voraus und ersetzen keinen Nachweistest.
+> **Kernsatz:** Ein negatives Ergebnis eines zielgerichteten Erregernachweises wird unabhängig vom Verfahren über die Spezifische Bestimmung abgebildet. MRGN-Klassifikation und Resistenzkategorie-Status setzen dagegen einen bereits nachgewiesenen Erreger voraus und ersetzen keinen Nachweistest.
 
 ### Welche Profile gehören zu meinem Laborbereich?
 
-Dass ein Profil unter mehreren Bereichen auftaucht, ist Absicht. Das Modell ist methodenneutral: **wie** eine Untersuchung durchgeführt wurde, steht in `Observation.method` und nicht in der Wahl eines anderen Profils. Die Spezifische Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen.
+Dass ein Profil unter mehreren Bereichen auftaucht, ist Absicht. Das Modell ist methodenneutral: **wie** eine Untersuchung durchgeführt wurde, steht in `Observation.method` und nicht in der Wahl eines anderen Profils. Die Spezifische Bestimmung bedient deshalb die molekulare Bank und die Serologie gleichermaßen. Einzige Ausnahme ist die Mikroskopie, siehe [unten](#own-profile).
 
 **Kultur**
 
@@ -63,8 +61,9 @@ Ein Profil wird durch die **Fragestellung und den Ergebnistyp** bestimmt, nicht 
 * **Qualitativer Nachweis** hat einen einzigen Ergebnisraum — `Detected` / `Not detected` —, gleich ob das Ziel per PCR oder per Immunoassay gefunden wurde. Ein Profil genügt; `Observation.method` nennt das Verfahren.
 * **Quantitative Messung** nicht. Kopien pro Milliliter, eine Konzentration und eine Verdünnungsstufe sind verschiedene Ergebnisräume mit verschiedenen Einheiten — molekulare Pathogenlast, quantitative Antigen-/Antikörpertests und Titer sind deshalb eigene Profile.
 * **Kultur** ist aus demselben Grund eigenständig: ihr Ergebnis ist weder ein Organismus noch nachgewiesen/nicht nachgewiesen, sondern Wachstum oder kein Wachstum.
+* **Mikroskopie** ist die Ausnahme. Ein gezielter mikroskopischer Nachweis antwortet zwar auch `Detected` / `Not detected`, trägt aber die Färbung und eine Menge bezogen auf das Gesichtsfeld, und sein Ziel ist oft kein Erreger (Leukozyten, Clue Cells). Er ist deshalb Spezifische Mikroskopie, auch wenn der Code einen Erreger nennt, etwa **Giardia** oder **Plasmodium**. Immunfluoreszenz zählt als immunologisches Verfahren zur Spezifischen Bestimmung, auch wenn sie am Mikroskop abgelesen wird.
 
-Die Regel ist also jedes Mal dieselbe; nur die Zahl der unterscheidbaren Ergebnisräume ist verschieden.
+Bis auf die Mikroskopie ist die Regel also jedes Mal dieselbe; nur die Zahl der unterscheidbaren Ergebnisräume ist verschieden.
 
 ### Ein Testcode, zwei Profile
 
@@ -92,7 +91,7 @@ Das Argument gegen Präkoordination ist die Codeexplosion — ein Kulturcode mul
 
 Die Ausnahme gilt für [Titer](StructureDefinition-mii-pr-mikrobio-titer.md), [Avidität](StructureDefinition-mii-pr-mikrobio-aviditaet.md), [Antigen/Antikörper quantitativ](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.md) und die **serologische Anwendung** der [Spezifischen Bestimmung](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md) — jenes Profil bedient auch die molekulare Bank, wo die Konvention weiter gilt, die Ausnahme hängt dort also an der Anwendung und nicht am Profil.
 
-Eine Specimen-Ressource wird trotzdem in jedem Fall erwartet; Ballotfrage 1 bleibt davon unberührt. Die Ausnahme erlaubt einen Untersuchungscode, der Serum benennt — sie erlaubt nicht, `Observation.specimen` leer zu lassen.
+Eine Specimen-Ressource ist trotzdem in jedem Fall Pflicht. Die Ausnahme erlaubt einen Untersuchungscode, der Serum benennt — sie erlaubt nicht, `Observation.specimen` leer zu lassen.
 
 Eine weitere Eigenheit der serologischen Befundung ist zu kennen: Die Diagnose ergibt sich häufig erst aus mehreren Ergebnissen zusammen und nicht aus einem einzelnen. Diese Aussage gehört in `DiagnosticReport.conclusion` — siehe [Befundbericht](StructureDefinition-mii-pr-mikrobio-diagnostic-report.md).
 
@@ -105,10 +104,6 @@ Die HL7 EU Lab Semantic Workgroup führt das als Grundsatz und formuliert es sch
 Die Methode ist also auch dann anzugeben, wenn der Untersuchungscode sie bereits trägt — eine Kultur unter `11475-1 |… by Culture|` soll trotzdem sagen, ob aerob oder anaerob bebrütet wurde. In der Mikroskopie ist die Färbung nicht Teil der Methode: Sie steht in [`extension[faerbung]`](StructureDefinition-mii-ex-mikrobio-faerbung.md), auch wenn der Untersuchungscode sie nennt, und `Observation.method` trägt das Mikroskopieverfahren.
 
 Dieser Leitfaden hält das als **Empfehlung** fest, nicht als Pflicht. `Observation.method` ist im Labor-Basisprofil `0..1` Must Support, und eine modulweite Pflicht würde heute konforme Daten ungültig machen. Erzwungen wird sie an der einen Stelle, an der die Aussage sonst mehrdeutig ist: bei der Allgemeinen Kultur mit dem methodenneutralen Code `41852-5`.
-
-**Ballotfrage 5 — können Sie zu jedem Befund `Observation.method` liefern?** Die HL7 EU Lab Semantic Workgroup verlangt es immer, dieser Leitfaden empfiehlt es nur. Wäre eine Pflicht an Ihrem Standort erfüllbar?
-
-Aus einem Ja folgt zweierlei. Eine spätere Version kann `Observation.method` auf `1..1` heben, und das Sonderinvariant der Allgemeinen Kultur wird überflüssig — `41852-5` samt Methode ist dann überall eindeutig, und die Empfehlung, den methodentragenden `11475-1` zu bevorzugen, entfällt weitgehend.
 
 ### Zwei Granularitätsstufen auf derselben Achse
 
@@ -125,20 +120,37 @@ Daraus folgt eine Konsequenz, die man kennen sollte. SNOMED führt `(finding)`-C
 
 Für einen Konsumenten folgt daraus eine Regel: **Die Granularität steht im Profil oder im Untersuchungscode, nie in `value[x]` allein.** Eine Abfrage nach identifizierten Organismen, die nur den Wert filtert, bekommt auch Morphologiegruppen aus der Mikroskopie. Die Untersuchungscodes sind disjunkt — die Mikroskopiecodes gegen `41852-5` —, eine Mehrdeutigkeit entsteht also nicht; nur eine nachlässig geschriebene Abfrage bekommt mehr, als sie erfragt hat.
 
-Eine Speziesidentifizierung gehört nie in die Mikroskopie, auch wenn sie am Mikroskop gestellt wurde.
+Eine ungerichtete Speziesidentifizierung gehört nicht in die Allgemeine Mikroskopie, auch wenn sie am Mikroskop gestellt wurde: Sie ist eine Allgemeine Bestimmung mit Methode Mikroskopie, die Menge steht dort in `component[menge]`. Wurde gezielt gesucht und nennt der Code den Erreger, ist es Spezifische Mikroskopie.
+
+#### Mikroskopische Befunde zuordnen
+
+Ob eine Menge vorliegt, ändert das Profil nicht; sie steht immer in `component[menge]`.
+
+| | | | | |
+| :--- | :--- | :--- | :--- | :--- |
+| gramnegative Kokken | Allgemeine Mikroskopie | `105059-0` | `18383003 \|Gram-negative coccus\|` | – |
+| gramnegative Kokken, ++ von +++ | Allgemeine Mikroskopie | `105059-0` | `18383003 \|Gram-negative coccus\|` | `441517005 \|Present two plus out of three plus\|` |
+| Giardia, gezielt mikroskopisch gesucht | Spezifische Mikroskopie | `104404-9`(Zysten),`104405-6`(Trophozoiten) | `260373001 \|Detected\|` | optional |
+| Giardia, offene Untersuchung | Allgemeine Bestimmung | `41852-5` | `78181009 \|Giardia duodenalis\|`, Methode Mikroskopie | – |
+| **P. falciparum**im Blutausstrich, ++ | Allgemeine Bestimmung | `41852-5` | `30020004 \|Plasmodium falciparum\|`, Methode Mikroskopie | `441517005 \|Present two plus out of three plus\|` |
+| keine Bakterien | Allgemeine Bestimmung | `23667-9` | `260415000 \|Not detected\|`, Methode Mikroskopie | – |
+| keine Hefen, Gramfärbung | Spezifische Mikroskopie | `74759-2` | `260415000 \|Not detected\|` | – |
 
 ### Abgrenzung der drei Aussagetypen
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| Ist ein vordefiniertes Ziel nachweisbar? (nicht kulturell) | Spezifische Bestimmung | LOINC-Nachweistest, z. B.`105904-7` | `Detected`/`Not detected` |
-| Ist ein vordefinierter Mikroorganismus da, kulturell gesucht? | Spezifische Bestimmung | LOINC-Kulturtest, z. B.`13316-5` | `Organism growth`/`No growth` |
+| Ist ein vordefiniertes Ziel nachweisbar? (molekular, immunologisch oder biochemisch) | Spezifische Bestimmung | LOINC-Nachweistest, z. B.`105904-7` | `Detected`/`Not detected` |
+| Ist ein vordefiniertes Objekt mikroskopisch nachweisbar? | Spezifische Mikroskopie | LOINC-Präsenzcode mit Färbung oder Mikroskopie, z. B.`104404-9` | `Detected`/`Not detected` |
+| Ist ein vordefinierter Mikroorganismus da, kulturell gesucht? | Spezifische Bestimmung | LOINC-Kulturtest, z. B.`13316-5` | `Detected`/`Not detected` |
 | Ist ein Resistenzgen nachweisbar? | Resistenzmechanismen / Determinanten | LOINC-Determinante, z. B.`48813-0` | `Detected`/`Not detected` |
-| Wie empfindlich ist ein identifiziertes Isolat gegen eine Substanz? | Empfindlichkeit | LOINC`[Susceptibility]`, z. B.`29258-1` | MHK als`Quantity`, Bewertung in`interpretation`(S / I / R) |
+| Wie empfindlich ist ein identifiziertes Isolat gegen eine Substanz? | Empfindlichkeit | LOINC`[Susceptibility]`, z. B.`29258-1` | MHK als`Quantity`, Bewertung in`interpretation`(S / I / R); ohne Messwert die Kategorie in`valueCodeableConcept` |
 | Welcher MRGN-Klasse ist ein identifiziertes gramnegatives Isolat zuzuordnen? | MRGN-Klasse | `99780-9` | Klassifikationswert, z. B.`3MRGN`, oder`keine-mrgn-klasse` |
 | Erfüllt ein nachgewiesener Erreger die Kriterien einer definierten Resistenzkategorie? | Resistenzkategorie-Status | `mrsa-status`,`vre-status`,`lre-status`,`lvre-status`(MII) | `Positive`/`Negative` |
 
 ### Negative Ergebnisse
+
+Negative Ergebnisse werden bevorzugt ausdrücklich berichtet, etwa als `Not detected` oder `No growth`. Eine fehlende Observation ist nicht eindeutig: Sie kann „negativ“ oder „nicht untersucht“ bedeuten. Verpflichtend ist das Berichten negativer Ergebnisse aber nicht.
 
 #### Negativer zielgerichteter Erregernachweis
 
@@ -178,6 +190,8 @@ Die drei Fälle im direkten Vergleich, jeweils für VRE:
 | VRE wurde gesucht und nicht gefunden (molekular) | Spezifische Bestimmung | `105904-7` | `Not detected` |
 | Ein vorliegender**Enterococcus**ist kein VRE | Resistenzkategorie-Status | `vre-status` | `Negative` |
 
+Auch „Keine MRGN-Klasse“ und Status `Negative` werden bevorzugt angegeben, sind aber keine Pflicht: Viele LIS führen sie nur für resistente Erreger.
+
 ### Resistenzkategorien
 
 Der Resistenzkategorie-Status bewertet immer **eine** benannte Kategorie. Die Aufnahme einer Kategorie ist fachlich zu begründen; nicht jede einzelne antimikrobielle Resistenz ist eine Resistenzkategorie. Insbesondere erfolgt keine implizite Ableitung aus dem SNOMED-Unterbaum „antimicrobial resistant organism".
@@ -203,29 +217,41 @@ Observation: Bacterial susceptibility panel (29576-6), ohne Wert
 
 ```
 
+`hasMember` verbindet auch eine Identifizierung mit der Keimzahl ihres Erregers:
+
+```
+Erreger identifiziert (41852-5): Escherichia coli
+  hasMember → Keimzahl (49223-1): 10⁵ [CFU]/mL
+
+```
+
+Als Komponente der Identifizierung teilte die Keimzahl deren Methode und Zeitpunkt, ist aber ein eigener Schritt. Die Regel: Komponente, wenn die Menge im selben Schritt entsteht wie der Befund (Mikroskopie); eigene Observation mit `hasMember`, wenn nicht (Keimzahl).
+
 Die drei Mechanismen haben verschiedene Aufgaben und sind nicht gegeneinander austauschbar:
 
 | | |
 | :--- | :--- |
-| `hasMember` | Gruppierung — ein Panel, das ein Organizer zusammenhält |
+| `hasMember` | Gruppierung zusammengehöriger Befunde: ein Panel unter einem Organizer oder eine Identifizierung mit ihrer Keimzahl |
 | `triggeredBy` | Reflex — die spätere Untersuchung verweist zurück auf ihren Auslöser |
 | `derivedFrom` | Ableitung — ein Ergebnis, das aus einem anderen berechnet oder interpretiert wurde |
 
 `triggeredBy` ist insbesondere **kein** Gruppierungsmechanismus. Und `derivedFrom` läuft vom abgeleiteten Ergebnis zu seiner Grundlage, nicht umgekehrt: Ein qualitativer Nachweis trägt `derivedFrom` auf den [Ct-Wert](StructureDefinition-mii-pr-mikrobio-ct-wert.md), aus dem er abgelesen wurde, niemals andersherum.
 
-Dieser Leitfaden beschreibt das Muster, profiliert es aber nicht. `Observation.hasMember` steht unbeschränkt aus dem Labor-Basisprofil zur Verfügung, und ein Organizer-Profil erzeugte ein eigenes Canonical für etwas, das FHIR bereits regelt.
+Dieser Leitfaden beschreibt den Organizer, profiliert ihn aber nicht. `Observation.hasMember` steht unbeschränkt aus dem Labor-Basisprofil zur Verfügung, und ein Organizer-Profil erzeugte ein eigenes Canonical für etwas, das FHIR bereits regelt.
 
 ### Diagnostische Kette bei positivem Nachweis
 
-Ein positiver zielgerichteter Nachweis kann Folgediagnostik auslösen:
+Die Kette hängt vom Weg des Nachweises ab.
+
+**Direkter Nachweis** (molekular, Antigen): Das Ergebnis liegt zuerst vor und kann Folgediagnostik auslösen.
 
 ```
-Positiver zielgerichteter Nachweis
-(Spezifische Bestimmung, jedes Verfahren)
+Spezifische Bestimmung, direkter Nachweis
+  z. B. 105904-7, Real-time-PCR: Detected
         │
         │ triggeredBy (reflex)
         ▼
-ggf. weiterführende Identifikation
+ggf. Kultur und Identifizierung des Isolats
         │
         │ triggeredBy (reflex)
         ▼
@@ -241,25 +267,99 @@ Resistenzkategorie-Status
 
 ```
 
-Bei einem bereits erregerspezifischen Nachweis ist das Ziel im Testcode definiert. Nach `MRSA detected` oder `VRE detected` muss keine separate Identifikation folgen. Entfällt sie, verweist die Empfindlichkeit direkt auf den Nachweis und der Resistenzkategorie-Status führt sie nicht in `derivedFrom`.
+Ist der Nachweis erregerspezifisch, etwa `MRSA detected` per PCR, kann die Identifizierung entfallen; die Empfindlichkeit verweist dann direkt auf den Nachweis.
 
-Für die auslösende Beziehung wird die R5-Backport-Extension `extension-Observation.triggeredBy` mit `type = reflex` verwendet, wie unter [FHIR-Profile](fhir-profile.md) beschrieben. Der letzte Schritt bildet die dort genannte Ausnahme: Der Resistenzkategorie-Status wird aus mehreren Untersuchungen **abgeleitet** und ist keine ausgelöste Folgeuntersuchung — hier trifft `derivedFrom` die Semantik. Diese Untersuchungen SOLLTEN angegeben werden, damit die Bewertungsgrundlage nachvollziehbar bleibt.
+**Kultureller Nachweis** (zielgerichtete Kultur): Die Folgeschritte verweisen auf die Kultur. Ihr `Detected` steht erst nach Identifizierung und Testung fest, als endgültige Version derselben Observation. Die Identifizierung ist hier nicht optional.
 
-Vollständiges Beispiel einer Kette:
+```
+Spezifische Bestimmung, zielgerichtete Kultur
+  z. B. 13316-5 VRE [Presence] … by Organism specific culture
+  endgültiges Ergebnis: Detected, nach den beiden folgenden Schritten
+        │
+        │ triggeredBy (reflex)
+        ▼
+Identifizierung des gewachsenen Isolats (Allgemeine Bestimmung)
+  z. B. Enterococcus faecium, MALDI-TOF
+        │
+        │ triggeredBy (reflex)
+        ▼
+Empfindlichkeit
+  z. B. Vancomycin R
+        │
+        ├── ggf. Resistenzmechanismen / Determinanten
+        │
+        │ derivedFrom
+        ▼
+Resistenzkategorie-Status
+  z. B. VRE-Status
+  Positive / Negative
 
-Schritt 1 — positiver VRE-Nachweis mittels erregerspezifischer Kultur:
+```
 
-[mii-exa-mikrobio-workflow-vre-01-kultur](Observation-mii-exa-mikrobio-workflow-vre-01-kultur.md)
+Die Verknüpfung des Ablaufs ist optional. Wurden aus einer Probe mehrere Erreger identifiziert, MUSS aber erkennbar sein, zu welchem Erreger ein Ergebnis gehört: über eine gemeinsame [Isolat-Probe](probe.md#isolate-specimen) oder über den Verweis. Bei einem einzigen Erreger SOLLTE verwiesen werden.
 
-Schritt 2 — weiterführende Identifikation des Isolats (optional):
+| | |
+| :--- | :--- |
+| Keimzahl | die Identifizierung führt sie über`hasMember`(nur so, nicht über die Isolat-Probe) |
+| Empfindlichkeit, Resistenzmechanismen/Determinanten | `triggeredBy`auf die Identifizierung |
+| MRGN-Klasse, Resistenzkategorie-Status | `derivedFrom`auf ihre Grundlagen; abgeleitet, nicht ausgelöst |
 
-[mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)
+Beispielkette, kultureller Nachweis:
 
-Schritt 3 — Empfindlichkeitstestung:
+1. [mii-exa-mikrobio-workflow-vre-01-kultur](Observation-mii-exa-mikrobio-workflow-vre-01-kultur.md)— VRE-Kultur, endgültig Detected
+1. [mii-exa-mikrobio-workflow-vre-02-identifikation](Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.md)— Identifizierung des Isolats
+1. [mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)— Empfindlichkeit
+1. [mii-exa-mikrobio-resistenzkategorie-vre-positiv](Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.md)— VRE-Status
 
-[mii-exa-mikrobio-workflow-vre-03-empfindlichkeit](Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.md)
+### Diagnostische Kette bei allgemeiner Kultur
 
-Schritt 4 — abgeleiteter Resistenzkategorie-Status:
+Der häufigste Ablauf: Die Kultur zeigt Wachstum, die Identifizierung benennt den Erreger, Keimzahl und Empfindlichkeit beziehen sich auf ihn.
 
-[mii-exa-mikrobio-resistenzkategorie-vre-positiv](Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.md)
+```
+Allgemeine Kultur
+  z. B. 11475-1: Organism growth
+        │
+        │ triggeredBy (reflex)
+        ▼
+Identifizierung des gewachsenen Isolats (Allgemeine Bestimmung)
+  z. B. Escherichia coli, MALDI-TOF
+        │
+        ├── hasMember: Keimzahl, z. B. 10⁵ [CFU]/mL
+        │
+        │ triggeredBy (reflex)
+        ▼
+Empfindlichkeit, je Substanz eine Observation
+        │
+        │ derivedFrom (Identifizierung und Empfindlichkeiten)
+        ▼
+MRGN-Klasse
+  z. B. 3MRGN
+
+```
+
+Für die Zuordnung zum Erreger gelten die Regeln aus dem vorigen Abschnitt.
+
+Beispielkette, Urinkultur mit **Escherichia coli**:
+
+* Proben: [Urin](Specimen-mii-exa-mikrobio-probe-urin.md), [Isolat](Specimen-mii-exa-mikrobio-probe-urin-isolat.md)
+
+1. [Kultur](Observation-mii-exa-mikrobio-workflow-urin-01-kultur.md)
+1. [Identifizierung](Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.md)
+1. [Keimzahl](Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.md)
+1. Empfindlichkeit:[Piperacillin](Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.md),[Cefotaxim](Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.md),[Ciprofloxacin](Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.md),[Meropenem](Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.md)
+1. [MRGN-Klasse](Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.md)
+
+### Normalflora
+
+Normalflora meldet die Identifizierung, nicht die Kultur, wie im Modell der HL7 EU Lab Semantic Workgroup. Der Wert ist `23506009 |Normal flora|` oder ein spezifischeres Kind, z. B. `1003772006 |Normal flora of pharynx|`; `interpretation` trägt immer `23506009`. An der Kultur steht keine `interpretation`.
+
+| | | |
+| :--- | :--- | :--- |
+| nur Normalflora, z. B. Urethralflora im Urin | `365698005 \|Organism growth\|` | `value``31021000087105 \|Normal urogenital microbiota\|`,`interpretation``23506009` |
+| **S. aureus**, daneben Normalflora | `365698005 \|Organism growth\|` | je Bestandteil eine:**S. aureus**; Normalflora wie oben |
+| Erreger, als Normalflora bewertet, z. B.**S. epidermidis**im Wundabstrich | `365698005 \|Organism growth\|` | `value`der Erreger,`interpretation``23506009` |
+
+`23506009` liegt nicht in der Organismus-Hierarchie; eine Abfrage auf `interpretation` `23506009` findet alles, was als Normalflora bewertet ist.
+
+Beispiele: [mii-exa-mikrobio-allgemeine-bestimmung-normalflora](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.md) (nur Normalflora), [mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger](Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.md) (**S. epidermidis**, als Normalflora bewertet)
 

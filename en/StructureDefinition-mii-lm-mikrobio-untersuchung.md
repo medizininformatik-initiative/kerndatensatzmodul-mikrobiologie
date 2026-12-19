@@ -1,18 +1,6 @@
-# MII LM Mikrobio Untersuchung - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Mikrobio Untersuchung**
+# MII LM Mikrobio Untersuchung - MII Implementation Guide Microbiology v2027.0.0
 
 ## Logical Model: MII LM Mikrobio Untersuchung ( Abstract ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung | *Version*:2027.0.0-ballot2 |
-| Active as of 2026-09-14 | *Computable Name*:MII_LM_Mikrobio_Untersuchung |
-
- 
-Gemeinsame Angaben aller mikrobiologischen Untersuchungen [DE] 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -38,16 +26,26 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-mikrobio-untersuchung",
   "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/spdx-license",
+        "code" : "CC-BY-4.0",
+        "display" : "Creative Commons Attribution 4.0 International"
+      }]
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-type-characteristics",
     "valueCode" : "can-be-target"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-lm-mikrobio-untersuchung",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Mikrobio_Untersuchung",
   "title" : "MII LM Mikrobio Untersuchung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -128,7 +126,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "id" : "mii-lm-mikrobio-untersuchung.Probenmaterial",
       "path" : "mii-lm-mikrobio-untersuchung.Probenmaterial",
       "short" : "Probenmaterial",
-      "definition" : "Untersuchtes Probenmaterial. Die Probenart wird über das Probenmaterial abgebildet und nicht über präkoordinierte Untersuchungscodes.",
+      "definition" : "Untersuchtes Probenmaterial. Die Probenart wird über das Probenmaterial abgebildet und nicht über präkoordinierte Untersuchungscodes. Für Untersuchungen eines Erregers kann es ein Isolat sein, das auf die Ursprungsprobe verweist.",
       "min" : 1,
       "max" : "1",
       "type" : [{
@@ -167,6 +165,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-mikrobio-u
       "max" : "1",
       "type" : [{
         "code" : "dateTime"
+      }]
+    },
+    {
+      "id" : "mii-lm-mikrobio-untersuchung.Untersuchungsmethode",
+      "path" : "mii-lm-mikrobio-untersuchung.Untersuchungsmethode",
+      "short" : "Untersuchungsmethode",
+      "definition" : "Eingesetztes Untersuchungsverfahren. Bindet das Profil einer Untersuchungsart ein eigenes ValueSet, ist die Methode dort näher beschrieben.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
       }]
     },
     {

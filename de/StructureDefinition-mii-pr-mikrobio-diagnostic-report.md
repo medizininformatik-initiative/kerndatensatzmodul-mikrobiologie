@@ -1,18 +1,6 @@
-# MII PR Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0-ballot2
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Mikrobio Diagnostic Report**
+# MII PR Mikrobio Diagnostic Report - MII Implementation Guide Microbiology v2027.0.0
 
 ## Ressourcenprofil: MII PR Mikrobio Diagnostic Report 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report | *Version*:2027.0.0-ballot2 |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_Mikrobio_Diagnostic_Report |
-
- 
-Mikrobiologischer Befundbericht zur Zusammenfassung und Kontextualisierung zugehöriger mikrobiologischer Untersuchungsergebnisse. 
 
 Mikrobiologischer Befundbericht zur Zusammenfassung und Kontextualisierung zugehöriger mikrobiologischer Untersuchungsergebnisse.
 
@@ -25,7 +13,7 @@ Mikrobiologischer Befundbericht zur Zusammenfassung und Kontextualisierung zugeh
 | `mibi-category` | 1..1 | Kennzeichnet den Befund als mikrobiologisch:`v2-0074#MB \|Microbiology\|`, verpflichtend, dazu optional`18725-2 \|Microbiology studies\|` |
 | `mibi-sub-category` | 0..* | Fachlicher Befundtyp aus`mii-vs-mikrobio-befundtyp-loinc`, z. B.`92894-5 \|Microbiology - bacterial studies\|` |
 
-Der Befundtyp ist optional. Ein Befund, der sich keinem der Studientypen zuordnen lässt oder nur allgemein eingeordnet werden soll, wird über `mibi-category` allein abgebildet — ein allgemeiner Befundtyp-Code ist dafür nicht nötig und existiert in dieser LOINC-Familie auch nicht.
+Der Befundtyp ist optional. Ein Befund, der sich keinem der Studientypen zuordnen lässt oder nur allgemein eingeordnet werden soll, wird über `mibi-category` allein abgebildet — ein allgemeiner Befundtyp-Code ist dafür nicht nötig und existiert in dieser LOINC-Familie auch nicht. Dasselbe gilt, wenn sich der Studientyp aus den Quelldaten nicht auslesen lässt.
 
 Umfasst ein Befund mehrere Studientypen, etwa den Nachweis von Bakterien **und** Pilzen, werden mehrere Subtypen angegeben:
 
@@ -64,8 +52,8 @@ Beispiel (minimal):
 
 **Usages:**
 
-* Examples for this Profile: [DiagnosticReport/mii-exa-mikrobio-diagnostic-report](DiagnosticReport-mii-exa-mikrobio-diagnostic-report.md)
-* CapabilityStatements using this Profile: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-mikrobio-diagnostic-report](DiagnosticReport-mii-exa-mikrobio-diagnostic-report.md)
+* CapabilityStatements using this Profil: [MII CPS Mikrobio Metadata](CapabilityStatement-mii-cps-mikrobio-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mikrobiologie|current/StructureDefinition/StructureDefinition-mii-pr-mikrobio-diagnostic-report.json)
 
@@ -83,7 +71,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -91,36 +79,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://simplifier.
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Mikrobio Allgemeine Kultur (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur)](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md)
-* [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md)
-* [MII PR Mikrobio Spezifische Bestimmung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung)](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md)
-* [MII PR Mikrobio Keimzahl (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl)](StructureDefinition-mii-pr-mikrobio-keimzahl.md)
-* [MII PR Mikrobio Empfindlichkeit (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit)](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md)
-* [MII PR Mikrobio Allgemeine Mikroskopie (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie)](StructureDefinition-mii-pr-mikrobio-mikroskopie.md)
-* [MII PR Mikrobio Spezifische Mikroskopie (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie)](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.md)
-* [MII PR Mikrobio Antigen Antikoerper Quantitativ (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-antigen-antikoerper-quantitativ)](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.md)
-* [MII PR Mikrobio Aviditaet (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-aviditaet)](StructureDefinition-mii-pr-mikrobio-aviditaet.md)
-* [MII PR Mikrobio CT Wert (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-ct-wert)](StructureDefinition-mii-pr-mikrobio-ct-wert.md)
-* [MII PR Mikrobio Titer (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer)](StructureDefinition-mii-pr-mikrobio-titer.md)
-* [MII PR Mikrobio Nugent Score (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score)](StructureDefinition-mii-pr-mikrobio-nugent-score.md)
-* [MII PR Mikrobio Bartlett Score (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-bartlett-score)](StructureDefinition-mii-pr-mikrobio-bartlett-score.md)
-* [MII PR Mikrobio Molekulare Pathogenlast (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-molekulare-pathogenlast)](StructureDefinition-mii-pr-mikrobio-molekulare-pathogenlast.md)
-* [MII PR Mikrobio Resistenzmechanismen Determinanten (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten)](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md)
-* [MII PR Mikrobio Virulenzfaktor (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-virulenzfaktor)](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.md)
-* [MII PR Mikrobio Resistenzkategorie Status (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status)](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md)
-* [MII PR Mikrobio MRGN Klasse (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mrgn-klasse)](StructureDefinition-mii-pr-mikrobio-mrgn-klasse.md)
-* [MII PR Mikrobio Voraussichtliche Empfindlichkeit (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit)](StructureDefinition-mii-pr-mikrobio-voraussichtliche-empfindlichkeit.md)
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -130,7 +89,7 @@ This structure refers to these other structures:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab) 
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -140,36 +99,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://simplifier.
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Mikrobio Allgemeine Kultur (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-kultur)](StructureDefinition-mii-pr-mikrobio-allgemeine-kultur.md)
-* [MII PR Mikrobio Allgemeine Bestimmung (Identifizierung) (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-allgemeine-bestimmung)](StructureDefinition-mii-pr-mikrobio-allgemeine-bestimmung.md)
-* [MII PR Mikrobio Spezifische Bestimmung (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-bestimmung)](StructureDefinition-mii-pr-mikrobio-spezifische-bestimmung.md)
-* [MII PR Mikrobio Keimzahl (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl)](StructureDefinition-mii-pr-mikrobio-keimzahl.md)
-* [MII PR Mikrobio Empfindlichkeit (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-empfindlichkeit)](StructureDefinition-mii-pr-mikrobio-empfindlichkeit.md)
-* [MII PR Mikrobio Allgemeine Mikroskopie (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mikroskopie)](StructureDefinition-mii-pr-mikrobio-mikroskopie.md)
-* [MII PR Mikrobio Spezifische Mikroskopie (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-spezifische-mikroskopie)](StructureDefinition-mii-pr-mikrobio-spezifische-mikroskopie.md)
-* [MII PR Mikrobio Antigen Antikoerper Quantitativ (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-antigen-antikoerper-quantitativ)](StructureDefinition-mii-pr-mikrobio-antigen-antikoerper-quantitativ.md)
-* [MII PR Mikrobio Aviditaet (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-aviditaet)](StructureDefinition-mii-pr-mikrobio-aviditaet.md)
-* [MII PR Mikrobio CT Wert (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-ct-wert)](StructureDefinition-mii-pr-mikrobio-ct-wert.md)
-* [MII PR Mikrobio Titer (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-titer)](StructureDefinition-mii-pr-mikrobio-titer.md)
-* [MII PR Mikrobio Nugent Score (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-nugent-score)](StructureDefinition-mii-pr-mikrobio-nugent-score.md)
-* [MII PR Mikrobio Bartlett Score (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-bartlett-score)](StructureDefinition-mii-pr-mikrobio-bartlett-score.md)
-* [MII PR Mikrobio Molekulare Pathogenlast (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-molekulare-pathogenlast)](StructureDefinition-mii-pr-mikrobio-molekulare-pathogenlast.md)
-* [MII PR Mikrobio Resistenzmechanismen Determinanten (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten)](StructureDefinition-mii-pr-mikrobio-resistenzmechanismen-determinanten.md)
-* [MII PR Mikrobio Virulenzfaktor (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-virulenzfaktor)](StructureDefinition-mii-pr-mikrobio-virulenzfaktor.md)
-* [MII PR Mikrobio Resistenzkategorie Status (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzkategorie-status)](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.md)
-* [MII PR Mikrobio MRGN Klasse (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-mrgn-klasse)](StructureDefinition-mii-pr-mikrobio-mrgn-klasse.md)
-* [MII PR Mikrobio Voraussichtliche Empfindlichkeit (https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit)](StructureDefinition-mii-pr-mikrobio-voraussichtliche-empfindlichkeit.md)
+Diese Struktur ist abgeleitet von [MII_PR_Labor_Laborbefund](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.1/StructureDefinition-mii-pr-labor-laborbefund.html) 
 
  
 
@@ -311,12 +241,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-diagnostic-report",
-  "version" : "2027.0.0-ballot2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Mikrobio_Diagnostic_Report",
   "title" : "MII PR Mikrobio Diagnostic Report",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T18:28:36+00:00",
+  "date" : "2026-11-30",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -348,6 +278,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
   }],
   "purpose" : "Dieses Profil beschreibt den mikrobiologischen DiagnosticReport.",
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  }],
   "kind" : "resource",
   "abstract" : false,
   "type" : "DiagnosticReport",
@@ -357,11 +302,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mikro
     "element" : [{
       "id" : "DiagnosticReport",
       "path" : "DiagnosticReport"
-    },
-    {
-      "id" : "DiagnosticReport.basedOn",
-      "path" : "DiagnosticReport.basedOn",
-      "max" : "1"
     },
     {
       "id" : "DiagnosticReport.category",

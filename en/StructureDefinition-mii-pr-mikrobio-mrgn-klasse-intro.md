@@ -1,6 +1,6 @@
 MRGN class describes the classification of multi-resistant Gram-negative pathogens according to the RKI categorisation.
 
-The profile classifies an already identified Gram-negative isolate and is not a detection test. The negative result of a targeted pathogen detection is not represented here but via specific determination or specific culture. If the isolate was assessed on the basis of the susceptibility findings and cannot be assigned to any class, the value `keine-mrgn-klasse` is used - such a negative value is meaningful here because a concrete classification scheme exists.
+The profile classifies an already identified Gram-negative isolate and is not a detection test. The negative result of a targeted pathogen detection is not represented here but via specific determination, including targeted culture. If the isolate was assessed on the basis of the susceptibility findings and cannot be assigned to any class, the value `keine-mrgn-klasse` is used - such a negative value is meaningful here because a concrete classification scheme exists.
 
 MRGN is a genuine classification with its own scheme: the value is the concrete class.
 
@@ -9,9 +9,9 @@ MRGN is a genuine classification with its own scheme: the value is the concrete 
 ### Position in the diagnostic chain
 
 The MRGN classification stands at the end of the chain and is a derived
-statement: the susceptibility findings it was classified from are referenced
-through `Observation.derivedFrom`, and they should be given so that the basis of
-the classification remains traceable. `triggeredBy` is **not** used for this —
+statement. The basis is referenced through `derivedFrom`; where several organisms
+grew from one specimen this is required unless the same isolate specimen is
+referenced. `triggeredBy` is **not** used for this —
 the classification arises by clinical derivation and not as a triggered follow-up
 investigation. The same applies to
 [Resistance category status](StructureDefinition-mii-pr-mikrobio-resistenzkategorie-status.html).

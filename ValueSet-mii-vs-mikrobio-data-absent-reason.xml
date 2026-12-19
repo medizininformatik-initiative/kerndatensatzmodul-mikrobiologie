@@ -3,15 +3,24 @@
 <ValueSet xmlns="http://hl7.org/fhir">
   <id value="mii-vs-mikrobio-data-absent-reason"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-data-absent-reason</b></p><a name="mii-vs-mikrobio-data-absent-reason"> </a><a name="hcmii-vs-mikrobio-data-absent-reason"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href="http://hl7.org/fhir/R4/valueset-data-absent-reason.html">DataAbsentReason</a></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/900000000000207008/version/20260701"> version &#x1F4CD;http://snomed.info/sct/900000000000207008/version/20260701</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/82334004">82334004</a></td><td>Indeterminate (qualifier value)</td></tr></table></li></ul></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-data-absent-reason</b></p><a name="de-mii-vs-mikrobio-data-absent-reason"> </a><a name="de-hcmii-vs-mikrobio-data-absent-reason"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href="http://hl7.org/fhir/R4/valueset-data-absent-reason.html">DataAbsentReason</a></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/900000000000207008/version/20260701"> version &#x1F4CD;http://snomed.info/sct/900000000000207008/version/20260701</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/82334004">82334004</a></td><td>Indeterminate (qualifier value)</td></tr></table></li></ul></div></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-data-absent-reason</b></p><a name="mii-vs-mikrobio-data-absent-reason"> </a><a name="hcmii-vs-mikrobio-data-absent-reason"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href="http://hl7.org/fhir/R4/valueset-data-absent-reason.html">DataAbsentReason</a></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/82334004">82334004</a></td><td>Indeterminate</td></tr></table></li></ul></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-mikrobio-data-absent-reason</b></p><a name="de-mii-vs-mikrobio-data-absent-reason"> </a><a name="de-hcmii-vs-mikrobio-data-absent-reason"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Import all the codes that are contained in <a href="http://hl7.org/fhir/R4/valueset-data-absent-reason.html">DataAbsentReason</a></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/82334004">82334004</a></td><td>Indeterminate</td></tr></table></li></ul></div></div>
   </text>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://hl7.org/fhir/spdx-license"/>
+        <code value="CC-BY-4.0"/>
+        <display value="Creative Commons Attribution 4.0 International"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-data-absent-reason"/>
-  <version value="2027.0.0-ballot2"/>
+  <version value="2027.0.0"/>
   <name value="MII_VS_Mikrobio_Data_Absent_Reason"/>
   <title value="MII VS Mikrobio Data Absent Reason"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-14T18:28:36+00:00"/>
+  <date value="2026-12-17"/>
   <publisher value="Medizininformatik Initiative">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
       <extension url="lang">
@@ -43,10 +52,10 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <concept>
         <code value="82334004"/>
-        <display value="Indeterminate (qualifier value)"/>
+        <display value="Indeterminate"/>
       </concept>
     </include>
   </compose>

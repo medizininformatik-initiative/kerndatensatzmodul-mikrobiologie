@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0-ballot2</title>
+    <title>Profile Selection and Delimitation - MII Implementation Guide Microbiology v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.4"}
     h3,h4,h5,h6{--heading-prefix:"2.4"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Microbiology</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot2 - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -181,10 +184,11 @@
      only one sub-menu level is supported.
 
      STRUCTURE: this menu implements the TF-KDS-agreed module menu (see
-     docs/page-structure.md for the full structure with cardinalities).
+     mii-kds-module-template/docs/page-structure.md for the full structure with cardinalities).
      Entries marked OPTIONAL (0..1) below may be removed per module — the
-     removal procedure per entry is in docs/optional-pages.md in this
-     repository. Entries without a marker are mandatory (1..1).
+     removal procedure per entry is in
+     mii-kds-module-template/docs/optional-pages.md. Entries without a marker are
+     mandatory (1..1).
 
      LINK-ONLY ENTRIES (no page of their own):
      - "Datasets and Descriptions" points at the Logical Models page
@@ -196,13 +200,13 @@
        (#structures-logical-models) is invisible to the IG Publisher's link
        validator — it injects a marker anchor into the menu (rendered as an
        EMPTY menu entry) and logs a broken-link ERROR on every page's QA.
-       Full analysis: docs/page-structure.md, "Datasets and Descriptions".
+       Full analysis: mii-kds-module-template/docs/page-structure.md, "Datasets and Descriptions".
      - The four Conformance entries point at the KDS-wide conformance rules of
        the Meta module (kerndatensatz-meta). INTERIM: the Meta module has no
        published IG rendering yet (only a CI build with no conformance pages),
        so these link to the authoritative meta-wiki sections; switch them to
        the Meta IG's menu entries once a stable rendering exists (Gate item in
-       docs/page-structure.md). -->
+       mii-kds-module-template/docs/page-structure.md). -->
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
   <li><a href="index.html">Home</a></li>
   <li class="dropdown">
@@ -277,9 +281,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -292,6 +297,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -299,7 +305,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Profile Selection and Delimitation</b></li>
@@ -322,9 +328,10 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Microbiology - Local Development build (v2027.0.0-ballot2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Microbiology (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-mikrobiologie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Profile Selection and Delimitation</h2>
   
+
 
 
 
@@ -351,6 +358,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#resistance-categories" id="markdown-toc-resistance-categories">Resistance categories</a></li>
   <li><a href="#grouping-several-results-the-panel" id="markdown-toc-grouping-several-results-the-panel">Grouping several results: the panel</a></li>
   <li><a href="#diagnostic-chain-on-positive-detection" id="markdown-toc-diagnostic-chain-on-positive-detection">Diagnostic chain on positive detection</a></li>
+  <li><a href="#diagnostic-chain-in-general-culture" id="markdown-toc-diagnostic-chain-in-general-culture">Diagnostic chain in general culture</a></li>
+  <li><a href="#normal-flora" id="markdown-toc-normal-flora">Normal flora</a></li>
 </ul>
 
 </div>
@@ -365,7 +374,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>A profile appears under more than one area on purpose. The model is
 method-neutral: how an investigation was performed is stated in
 <code class="language-plaintext highlighter-rouge">Observation.method</code>, not by choosing a different profile. Specific determination
-therefore serves the molecular bench and the serology bench alike.</p>
+therefore serves the molecular bench and the serology bench alike. Microscopy is
+the one exception; see <a href="#own-profile">below</a>.</p>
 
 <p><strong>Culture</strong></p>
 
@@ -425,6 +435,8 @@ therefore serves the molecular bench and the serology bench alike.</p>
 
 <h3 id="why-some-techniques-get-their-own-profile-and-others-do-not">Why some techniques get their own profile and others do not</h3>
 
+<p><a id="own-profile"></a></p>
+
 <p>A profile is defined by the <strong>question asked and the type of its result</strong>, not by
 the technique. That is why the answer differs between qualitative and
 quantitative results, which can look inconsistent at first sight:</p>
@@ -439,10 +451,17 @@ molecular pathogen load, quantitative antigen/antibody testing and titre are
 separate profiles.</li>
   <li><strong>Culture</strong> is separate again for the same reason: its result is neither an
 organism nor detected/not-detected, but growth or no growth.</li>
+  <li><strong>Microscopy</strong> is the exception. A targeted microscopic detection also answers
+<code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code>, but it carries the stain and an amount related to
+the field of view, and its target is often not a pathogen (leukocytes, clue
+cells). It is therefore specific microscopy even when the code names a
+pathogen, such as <em>Giardia</em> or <em>Plasmodium</em>. Immunofluorescence counts as an
+immunological technique and belongs to specific determination, even though it
+is read under the microscope.</li>
 </ul>
 
-<p>So the rule is the same in each case; only the number of distinct result spaces
-differs.</p>
+<p>Apart from microscopy, the rule is the same in each case; only the number of
+distinct result spaces differs.</p>
 
 <h3 id="one-test-code-two-profiles">One test code, two profiles</h3>
 
@@ -526,8 +545,7 @@ and the <strong>serological use</strong> of
 continues to apply, so the exemption there attaches to the use and not to the
 profile.</p>
 
-<p>A Specimen resource is still expected in every case: ballot question 1 is
-unaffected. What the exemption permits is a test code that names serum; it does
+<p>A Specimen resource is still required in every case. What the exemption permits is a test code that names serum; it does
 not permit leaving <code class="language-plaintext highlighter-rouge">Observation.specimen</code> empty.</p>
 
 <p>One further trait of serological reporting is worth knowing: the diagnosis often
@@ -561,17 +579,6 @@ conformant data that exists today. The one place it is enforced is where the
 statement is otherwise ambiguous: General culture with the method-neutral code
 <code class="language-plaintext highlighter-rouge">41852-5</code>.</p>
 
-<p><a id="ballot-question-5"></a></p>
-
-<p class="bg-warning"><strong>Ballot question 5 — can you supply <code class="language-plaintext highlighter-rouge">Observation.method</code> for every result?</strong>
-The HL7 EU Lab Semantic Workgroup asks for it always; this guide only recommends
-it. Would making it mandatory be deliverable at your site?</p>
-
-<p>Two things follow from a yes. A later version can raise <code class="language-plaintext highlighter-rouge">Observation.method</code> to
-<code class="language-plaintext highlighter-rouge">1..1</code>, and the special-case invariant on General culture becomes unnecessary —
-<code class="language-plaintext highlighter-rouge">41852-5</code> plus a method is then unambiguous everywhere, so the recommendation to
-prefer the method-bearing <code class="language-plaintext highlighter-rouge">11475-1</code> largely falls away.</p>
-
 <h3 id="two-granularities-on-the-same-axis">Two granularities on the same axis</h3>
 
 <p>Microscopy and identification both answer "which organism", but they pin it down
@@ -601,8 +608,79 @@ that filters only on the value will also return morphological groups from
 microscopy. The test codes are disjoint — the microscopy codes against <code class="language-plaintext highlighter-rouge">41852-5</code> — so no ambiguity arises; only a query written carelessly gets more
 than it asked for.</p>
 
-<p>A species identification never belongs in microscopy, even when it was made down
-a microscope.</p>
+<p>An undirected species identification does not belong in general microscopy,
+even when it was made down a microscope: it is a general determination with the
+method microscopy, and the amount is given there in <code class="language-plaintext highlighter-rouge">component[menge]</code>. Where
+the search was targeted and the code names the organism, it is specific
+microscopy.</p>
+
+<h4 id="assigning-microscopy-findings">Assigning microscopy findings</h4>
+
+<p>Whether an amount is present does not change the profile; the amount always goes
+in <code class="language-plaintext highlighter-rouge">component[menge]</code>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Finding</th>
+      <th>Profile</th>
+      <th><code class="language-plaintext highlighter-rouge">code</code></th>
+      <th><code class="language-plaintext highlighter-rouge">value</code></th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gram-negative cocci</td>
+      <td>General microscopy</td>
+      <td><code class="language-plaintext highlighter-rouge">105059-0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">18383003 \|Gram-negative coccus\|</code></td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td>Gram-negative cocci, ++ of +++</td>
+      <td>General microscopy</td>
+      <td><code class="language-plaintext highlighter-rouge">105059-0</code></td>
+      <td><code class="language-plaintext highlighter-rouge">18383003 \|Gram-negative coccus\|</code></td>
+      <td><code class="language-plaintext highlighter-rouge">441517005 \|Present two plus out of three plus\|</code></td>
+    </tr>
+    <tr>
+      <td>Giardia, sought specifically under the microscope</td>
+      <td>Specific microscopy</td>
+      <td><code class="language-plaintext highlighter-rouge">104404-9</code> (cysts), <code class="language-plaintext highlighter-rouge">104405-6</code> (trophozoites)</td>
+      <td><code class="language-plaintext highlighter-rouge">260373001 \|Detected\|</code></td>
+      <td>optional</td>
+    </tr>
+    <tr>
+      <td>Giardia, open investigation</td>
+      <td>General determination</td>
+      <td><code class="language-plaintext highlighter-rouge">41852-5</code></td>
+      <td><code class="language-plaintext highlighter-rouge">78181009 \|Giardia duodenalis\|</code>, method microscopy</td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td><em>P. falciparum</em> in a blood smear, ++</td>
+      <td>General determination</td>
+      <td><code class="language-plaintext highlighter-rouge">41852-5</code></td>
+      <td><code class="language-plaintext highlighter-rouge">30020004 \|Plasmodium falciparum\|</code>, method microscopy</td>
+      <td><code class="language-plaintext highlighter-rouge">441517005 \|Present two plus out of three plus\|</code></td>
+    </tr>
+    <tr>
+      <td>no bacteria</td>
+      <td>General determination</td>
+      <td><code class="language-plaintext highlighter-rouge">23667-9</code></td>
+      <td><code class="language-plaintext highlighter-rouge">260415000 \|Not detected\|</code>, method microscopy</td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td>no yeasts, Gram stain</td>
+      <td>Specific microscopy</td>
+      <td><code class="language-plaintext highlighter-rouge">74759-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">260415000 \|Not detected\|</code></td>
+      <td>–</td>
+    </tr>
+  </tbody>
+</table>
 
 <h3 id="delimitation-of-the-three-statement-types">Delimitation of the three statement types</h3>
 
@@ -617,9 +695,15 @@ a microscope.</p>
   </thead>
   <tbody>
     <tr>
-      <td>Is a predefined target detectable? (non-culture)</td>
+      <td>Is a predefined target detectable? (molecular, immunological or biochemical)</td>
       <td>Specific determination</td>
       <td>LOINC detection test, e.g. <code class="language-plaintext highlighter-rouge">105904-7</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code></td>
+    </tr>
+    <tr>
+      <td>Is a predefined object visible under the microscope?</td>
+      <td>Specific microscopy</td>
+      <td>LOINC presence code with a stain or microscopy, e.g. <code class="language-plaintext highlighter-rouge">104404-9</code></td>
       <td><code class="language-plaintext highlighter-rouge">Detected</code> / <code class="language-plaintext highlighter-rouge">Not detected</code></td>
     </tr>
     <tr>
@@ -638,7 +722,7 @@ a microscope.</p>
       <td>How susceptible is an identified isolate to a substance?</td>
       <td>Susceptibility</td>
       <td>LOINC <code class="language-plaintext highlighter-rouge">[Susceptibility]</code>, e.g. <code class="language-plaintext highlighter-rouge">29258-1</code></td>
-      <td>MIC as <code class="language-plaintext highlighter-rouge">Quantity</code>, assessment in <code class="language-plaintext highlighter-rouge">interpretation</code> (S / I / R)</td>
+      <td>MIC as <code class="language-plaintext highlighter-rouge">Quantity</code>, assessment in <code class="language-plaintext highlighter-rouge">interpretation</code> (S / I / R); without a measured value, the category in <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code></td>
     </tr>
     <tr>
       <td>Which MRGN class does an identified Gram-negative isolate belong to?</td>
@@ -656,6 +740,11 @@ a microscope.</p>
 </table>
 
 <h3 id="negative-results">Negative results</h3>
+
+<p>Negative results are preferably reported explicitly, for example as
+<code class="language-plaintext highlighter-rouge">Not detected</code> or <code class="language-plaintext highlighter-rouge">No growth</code>. A missing Observation is ambiguous: it may mean
+"negative" or "not examined". Reporting negative results is not mandatory,
+however.</p>
 
 <h4 id="negative-targeted-pathogen-detection">Negative targeted pathogen detection</h4>
 
@@ -720,6 +809,9 @@ a microscope.</p>
   </tbody>
 </table>
 
+<p>"No MRGN class" and status <code class="language-plaintext highlighter-rouge">Negative</code> are likewise preferably reported but not
+mandatory: many LIS record them only for resistant organisms.</p>
+
 <h3 id="resistance-categories">Resistance categories</h3>
 
 <p>The resistance category status always assesses <strong>one</strong> named category. Including a category must be justified on domain grounds; not every individual antimicrobial resistance is a resistance category. In particular, no implicit derivation from the SNOMED subtree "antimicrobial resistant organism" takes place.</p>
@@ -774,6 +866,17 @@ extension.</p>
   hasMember   → Observation: Ciprofloxacin [Susceptibility], MIC 4 mg/L, R
 </code></pre></div></div>
 
+<p><code class="language-plaintext highlighter-rouge">hasMember</code> also links an identification to the colony count of its organism:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Organism identified (41852-5): Escherichia coli
+  hasMember → Colony count (49223-1): 10⁵ [CFU]/mL
+</code></pre></div></div>
+
+<p>As a component of the identification the colony count would share its method
+and time, but it is a step of its own. The rule: a component where the amount is
+produced in the same step as the finding (microscopy); an Observation of its own
+linked through <code class="language-plaintext highlighter-rouge">hasMember</code> where it is not (colony count).</p>
+
 <p>The three mechanisms have distinct jobs and should not be substituted for one
 another:</p>
 
@@ -787,7 +890,7 @@ another:</p>
   <tbody>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">hasMember</code></td>
-      <td>grouping — a panel or battery held together by an organizer</td>
+      <td>grouping of findings that belong together: a panel under an organizer, or an identification with its colony count</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">triggeredBy</code></td>
@@ -805,20 +908,23 @@ from the derived result to its basis, not the other way round: a qualitative
 detection carries <code class="language-plaintext highlighter-rouge">derivedFrom</code> pointing at the <a href="StructureDefinition-mii-pr-mikrobio-ct-wert.html">Ct value</a>
 it was read from, never the reverse.</p>
 
-<p>This guide describes the pattern but does not profile it. <code class="language-plaintext highlighter-rouge">Observation.hasMember</code>
+<p>This guide describes the organizer but does not profile it. <code class="language-plaintext highlighter-rouge">Observation.hasMember</code>
 is available unconstrained from the laboratory base profile, and an organizer
 profile would create a canonical of its own for something FHIR already settles.</p>
 
 <h3 id="diagnostic-chain-on-positive-detection">Diagnostic chain on positive detection</h3>
 
-<p>A positive targeted detection can trigger follow-up diagnostics:</p>
+<p>The chain depends on how the target was detected.</p>
 
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Positive targeted detection
-(Specific determination, any technique)
+<p><strong>Direct detection</strong> (molecular, antigen): the result is there first and can
+trigger follow-up diagnostics.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Specific determination, direct detection
+  e.g. 105904-7, real-time PCR: Detected
         │
         │ triggeredBy (reflex)
         ▼
-possibly further identification
+possibly culture and identification of the isolate
         │
         │ triggeredBy (reflex)
         ▼
@@ -833,27 +939,155 @@ Resistance category status
   Positive / Negative
 </code></pre></div></div>
 
-<p>Where the detection is already pathogen-specific, the target is defined in the test code. After <code class="language-plaintext highlighter-rouge">MRSA detected</code> or <code class="language-plaintext highlighter-rouge">VRE detected</code>, no separate identification need follow. If it is omitted, the susceptibility refers directly to the detection and the resistance category status does not list it in <code class="language-plaintext highlighter-rouge">derivedFrom</code>.</p>
+<p>Where the detection is pathogen-specific, such as <code class="language-plaintext highlighter-rouge">MRSA detected</code> by PCR, the
+identification may be omitted; the susceptibility then refers to the detection
+directly.</p>
 
-<p>For the triggering relationship, the R5 backport extension <code class="language-plaintext highlighter-rouge">extension-Observation.triggeredBy</code> with <code class="language-plaintext highlighter-rouge">type = reflex</code> is used, as described under <a href="fhir-profile.html">FHIR Profiles - Modelling Notes</a>. The last step is the exception named there: the resistance category status is <strong>derived</strong> from several investigations and is not a triggered follow-up investigation - here <code class="language-plaintext highlighter-rouge">derivedFrom</code> captures the semantics. Those investigations SHOULD be given so that the basis of the assessment remains traceable.</p>
+<p><strong>Detection by culture</strong> (targeted culture): the follow-up steps refer to the
+culture. Its <code class="language-plaintext highlighter-rouge">Detected</code> is settled only after identification and testing, as the
+final version of the same Observation. Here the identification is not optional.</p>
 
-<p>Complete example of a chain:</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Specific determination, targeted culture
+  e.g. 13316-5 VRE [Presence] … by Organism specific culture
+  final result: Detected, after the two following steps
+        │
+        │ triggeredBy (reflex)
+        ▼
+Identification of the isolate that grew (General determination)
+  e.g. Enterococcus faecium, MALDI-TOF
+        │
+        │ triggeredBy (reflex)
+        ▼
+Susceptibility
+  e.g. vancomycin R
+        │
+        ├── possibly resistance mechanisms / determinants
+        │
+        │ derivedFrom
+        ▼
+Resistance category status
+  e.g. VRE status
+  Positive / Negative
+</code></pre></div></div>
 
-<p>Step 1 - positive VRE detection by pathogen-specific culture:</p>
+<p>Linking the workflow is optional. Where more than one organism was identified
+from a specimen, however, it MUST be recognisable which organism a result belongs
+to: through a shared <a href="probe.html#isolate-specimen">isolate specimen</a>
+or through the reference. With a single organism the reference SHOULD be given.</p>
 
-<p><a href="Observation-mii-exa-mikrobio-workflow-vre-01-kultur.html">mii-exa-mikrobio-workflow-vre-01-kultur</a></p>
+<table>
+  <thead>
+    <tr>
+      <th>Result</th>
+      <th>Reference to the organism</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Colony count</td>
+      <td>the identification carries it through <code class="language-plaintext highlighter-rouge">hasMember</code> (only this way, not through the isolate specimen)</td>
+    </tr>
+    <tr>
+      <td>Susceptibility, resistance mechanisms/determinants</td>
+      <td><code class="language-plaintext highlighter-rouge">triggeredBy</code> to the identification</td>
+    </tr>
+    <tr>
+      <td>MRGN class, resistance category status</td>
+      <td><code class="language-plaintext highlighter-rouge">derivedFrom</code> to their basis; derived, not triggered</td>
+    </tr>
+  </tbody>
+</table>
 
-<p>Step 2 - further identification of the isolate (optional):</p>
+<p>Example chain, detection by culture:</p>
 
-<p><a href="Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.html">mii-exa-mikrobio-workflow-vre-02-identifikation</a></p>
+<ol>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-vre-01-kultur.html">mii-exa-mikrobio-workflow-vre-01-kultur</a> — VRE culture, final result Detected</li>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-vre-02-identifikation.html">mii-exa-mikrobio-workflow-vre-02-identifikation</a> — identification of the isolate</li>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.html">mii-exa-mikrobio-workflow-vre-03-empfindlichkeit</a> — susceptibility</li>
+  <li><a href="Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.html">mii-exa-mikrobio-resistenzkategorie-vre-positiv</a> — VRE status</li>
+</ol>
 
-<p>Step 3 - susceptibility testing:</p>
+<h3 id="diagnostic-chain-in-general-culture">Diagnostic chain in general culture</h3>
 
-<p><a href="Observation-mii-exa-mikrobio-workflow-vre-03-empfindlichkeit.html">mii-exa-mikrobio-workflow-vre-03-empfindlichkeit</a></p>
+<p><a id="chain-general-culture"></a></p>
 
-<p>Step 4 - derived resistance category status:</p>
+<p>The most common workflow: the culture shows growth, the identification names the
+organism, and colony count and susceptibility refer to it.</p>
 
-<p><a href="Observation-mii-exa-mikrobio-resistenzkategorie-vre-positiv.html">mii-exa-mikrobio-resistenzkategorie-vre-positiv</a></p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>General culture
+  e.g. 11475-1: Organism growth
+        │
+        │ triggeredBy (reflex)
+        ▼
+Identification of the isolate that grew (General determination)
+  e.g. Escherichia coli, MALDI-TOF
+        │
+        ├── hasMember: colony count, e.g. 10⁵ [CFU]/mL
+        │
+        │ triggeredBy (reflex)
+        ▼
+Susceptibility, one Observation per antimicrobial
+        │
+        │ derivedFrom (identification and susceptibilities)
+        ▼
+MRGN class
+  e.g. 3MRGN
+</code></pre></div></div>
+
+<p>The rules of the previous section on the link to the organism apply.</p>
+
+<p>Example chain, urine culture with <em>Escherichia coli</em>:</p>
+
+<ul>
+  <li>Specimens: <a href="Specimen-mii-exa-mikrobio-probe-urin.html">urine</a>, <a href="Specimen-mii-exa-mikrobio-probe-urin-isolat.html">isolate</a></li>
+</ul>
+
+<ol>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-urin-01-kultur.html">Culture</a></li>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-urin-02-identifikation.html">Identification</a></li>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-urin-03-keimzahl.html">Colony count</a></li>
+  <li>Susceptibility: <a href="Observation-mii-exa-mikrobio-workflow-urin-04-piperacillin.html">piperacillin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-cefotaxim.html">cefotaxime</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-ciprofloxacin.html">ciprofloxacin</a>, <a href="Observation-mii-exa-mikrobio-workflow-urin-04-meropenem.html">meropenem</a></li>
+  <li><a href="Observation-mii-exa-mikrobio-workflow-urin-05-mrgn-klasse.html">MRGN class</a></li>
+</ol>
+
+<h3 id="normal-flora">Normal flora</h3>
+
+<p>Normal flora is reported by the identification, not by the culture, as in the
+model of the HL7 EU Lab Semantic Workgroup. The value is <code class="language-plaintext highlighter-rouge">23506009 |Normal flora|</code>
+or a more specific child, e.g. <code class="language-plaintext highlighter-rouge">1003772006 |Normal flora of pharynx|</code>;
+<code class="language-plaintext highlighter-rouge">interpretation</code> always carries <code class="language-plaintext highlighter-rouge">23506009</code>. The culture has no <code class="language-plaintext highlighter-rouge">interpretation</code>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Finding</th>
+      <th>General culture</th>
+      <th>General determination</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>only normal flora, e.g. urethral flora in urine</td>
+      <td><code class="language-plaintext highlighter-rouge">365698005 \|Organism growth\|</code></td>
+      <td><code class="language-plaintext highlighter-rouge">value</code> <code class="language-plaintext highlighter-rouge">31021000087105 \|Normal urogenital microbiota\|</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> <code class="language-plaintext highlighter-rouge">23506009</code></td>
+    </tr>
+    <tr>
+      <td><em>S. aureus</em>, besides normal flora</td>
+      <td><code class="language-plaintext highlighter-rouge">365698005 \|Organism growth\|</code></td>
+      <td>one per component: <em>S. aureus</em>; normal flora as above</td>
+    </tr>
+    <tr>
+      <td>organism assessed as normal flora, e.g. <em>S. epidermidis</em> in a wound swab</td>
+      <td><code class="language-plaintext highlighter-rouge">365698005 \|Organism growth\|</code></td>
+      <td><code class="language-plaintext highlighter-rouge">value</code> the organism, <code class="language-plaintext highlighter-rouge">interpretation</code> <code class="language-plaintext highlighter-rouge">23506009</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><code class="language-plaintext highlighter-rouge">23506009</code> is not in the organism hierarchy; a query on <code class="language-plaintext highlighter-rouge">interpretation</code>
+<code class="language-plaintext highlighter-rouge">23506009</code> finds everything assessed as normal flora.</p>
+
+<p>Examples: <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora</a> (only normal flora), <a href="Observation-mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger.html">mii-exa-mikrobio-allgemeine-bestimmung-normalflora-erreger</a> (<em>S. epidermidis</em> assessed as normal flora)</p>
 
 
 
@@ -869,9 +1103,11 @@ Resistance category status
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -879,8 +1115,12 @@ Resistance category status
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0-ballot2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Sep 14, 2026 18:28+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.mikrobiologie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-19 13:51:00 +0000">
+    2026-12-19
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -890,9 +1130,8 @@ Resistance category status
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -903,10 +1142,25 @@ Resistance category status
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>
